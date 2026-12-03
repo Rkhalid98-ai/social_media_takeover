@@ -19,7 +19,7 @@ character bible ─► art (ChatGPT) ─► review ─► cutouts ────�
 | 4 | Narration text | ✅ [narration.md](episodes/01-every-type-of-job-seeker/narration.md): 12 clips now, 2 later |
 | 5 | Voice | 🔶 clip 01 recorded as take 1 ([measurements](brand/voice.md)); voice not finalized; 11 clips to go ([Run 4](prompts/claude-in-chrome/04-episode-1-voiceover.md)) |
 | 6 | Animatic | 🔶 hook done: [hook_animatic_v1.mp4](episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1.mp4) ([key frames](episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1_stills.png)) |
-| 7 | Rough cut (whole episode) | ⬜ extend the renderer to sections 2–12 once the clips exist |
+| 7 | Rough cut (whole episode) | ⬜ extend the renderer to sections 2–12 once the clips exist. Steps 5–9 are bundled in the next-session prompt: [prompts/next-session/01-finish-episode-1.md](prompts/next-session/01-finish-episode-1.md) |
 | 8 | Polish | ⬜ music, sound effects, loudness about −14 LUFS, exact caption timing |
 | 9 | Cover, caption, publish | ⬜ caption template in script.md; publishing waits on the service and the landing page |
 
@@ -39,6 +39,17 @@ character bible ─► art (ChatGPT) ─► review ─► cutouts ────�
 | 10 | **Animatic / rough cut** | `render/` (Python + ffmpeg) | voice + cutouts + set → mp4 | Scene changes follow the clip's pauses. See [render/README.md](render/README.md). A scene renders in about 10 seconds. |
 | 11 | **Polish** | editor or renderer | → final mp4 | Music under the voice, sound effects on every entrance, loudness, exact word-timed captions. |
 | 12 | **Publish and review** | you | → Instagram, YouTube, TikTok | Caption template in the script; numbers at 48 h and 7 days. |
+
+## Direct access (set up 2026-12-03)
+
+The browser runs still work, but Claude Code can now do two steps itself:
+
+| Step | Direct route | Status |
+|---|---|---|
+| Art (step 4) | `tools/gen_image.py` (OpenAI image API, approved art attached as references, optional transparent background, so no cutout step) | **Working** (2026-12-03, after the owner added $10 of API credit; API billing is separate from ChatGPT). Comparison test: [model_comparison_2026-12-03.png](brand/characters/hiro/tests/model_comparison_2026-12-03.png). Both models reproduce Hiro faithfully. **Default: gpt-image-2.6-sunburst**: native transparent background with clean edges, about 25 s per image, 1,372 output tokens. **gpt-image-2**: the closest match to the ChatGPT art, but no transparency and 5,488 output tokens. Use one model per episode so the look stays consistent. |
+| Voice (step 8) and caption timing | The ElevenLabs plugin (official, a remote MCP server) | **Connected** (signed in 2026-12-03). Its tools load in a **new Claude Code session**. |
+
+Sign-in tip: `claude mcp login` needs an interactive terminal. When Claude Code can't provide one, it opens a separate PowerShell window that runs the command, and the owner approves in the browser.
 
 ## How the browser-extension handoff works
 

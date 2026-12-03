@@ -68,6 +68,7 @@ The script writes `research/videos/YYYY-MM-DD_<title-slug>/`. It uses human-writ
 
 | Tool | What it does |
 |---|---|
+| [gen_image.py](tools/gen_image.py) | Generates images with OpenAI's image API, with approved art attached as references; logs token usage to `logs/`. Needs `OPENAI_API_KEY` (see [.env.example](.env.example)) |
 | [cutout.py](tools/cutout.py) | Cuts characters out of plain white backgrounds into transparent PNGs (keeps the white parts inside the lineart) |
 | [fetch_transcript.py](tools/fetch_transcript.py) | Saves a YouTube video's transcript, split by chapter, to `research/videos/` |
 | [ig_capture.py](tools/ig_capture.py) | Teardown step 1: browses an Instagram profile in a separate logged-in Chrome window and saves its raw data (to the temp folder) |

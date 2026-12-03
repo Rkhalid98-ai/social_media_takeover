@@ -6,6 +6,12 @@ This repo is the working space for growing social media pages with AI-generated 
 
 **Status (2026-12-03):** the website and the service are **not finalized**. The plan is a draft, and its §0 lists the open decisions. Don't invent service details (pricing, features, name); use `[Service]` placeholders and ask.
 
+## Direct access to generation tools
+
+- **Python:** use the repo's `.venv` (`.venv/Scripts/python`), which has everything in `tools/requirements.txt` plus `openai`. Don't rely on scratch environments.
+- **OpenAI images:** `tools/gen_image.py`, which attaches approved art as `--ref` images to keep characters consistent, supports `--transparent`, and logs token usage to `logs/image_generations.csv`. Default model `gpt-image-2.6-sunburst` (transparent backgrounds); `gpt-image-2` can't do transparency. Test outputs go to `review/` (git-ignored); copy approved ones into `brand/`. The key comes from `OPENAI_API_KEY` (currently a Windows user environment variable) or a git-ignored `.env`. **Never print or commit the key. Ask the owner before spending on a new kind of batch.**
+- **ElevenLabs:** the official `elevenlabs` plugin is installed (user scope), with a remote MCP server `plugin:elevenlabs:elevenlabs` (OAuth). Once signed in, use it for voice generation and speech-to-text (word timestamps for captions).
+
 ## Keep the docs current
 
 The owner wants everything documented as we go so nothing is lost. After any meaningful step, update **[PIPELINE.md](PIPELINE.md)** (the status table and lessons learned) and **[DECISIONS.md](DECISIONS.md)** (new decisions with the reason; move resolved items out of "Still open"), as well as the file the step belongs to.

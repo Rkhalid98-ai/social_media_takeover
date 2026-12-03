@@ -24,6 +24,12 @@ Newest last. Each entry: what was decided, why, and where the details live. Open
 | 16 | Caption text uses **darker green and gold** on white labels | The brand shades were unreadable as text in the first animatic | [style.md](brand/style.md) |
 | 17 | Brand font **Archivo Black** is stored in the repo | Free (OFL license); keeps renders on-brand on any machine | [brand/fonts/](brand/fonts/) |
 
+| 18 | Give Claude Code **direct access**: the official ElevenLabs plugin (remote MCP, OAuth) and an OpenAI image tool in the repo (`tools/gen_image.py`) | Removes the copy-paste browser runs for generation; the ElevenLabs plugin also gives speech-to-text for exact caption timing | [PIPELINE.md](PIPELINE.md#direct-access-set-up-2026-12-03) |
+
+| 19 | Use the **OpenAI API key already on this computer** (a Windows user variable) for image generation | The owner confirmed it's OK; they'll add credits when needed | [PIPELINE.md](PIPELINE.md#direct-access-set-up-2026-12-03) |
+
+| 20 | Default image model: **gpt-image-2.6-sunburst**, with gpt-image-2 as the fallback | In the side-by-side test both matched Hiro; Sunburst gives transparent backgrounds natively (no cutout step) with about 4× fewer output tokens. One model per episode. | [comparison](brand/characters/hiro/tests/model_comparison_2026-12-03.png) |
+
 ## Still open
 
 | Decision | Blocks |
