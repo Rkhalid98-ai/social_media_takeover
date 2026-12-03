@@ -29,6 +29,20 @@ Made in ChatGPT on 2026-12-03 ([Run 2](../../prompts/claude-in-chrome/02-hiro-ep
 | Perfect-on-Paper | [hiro_perfect_v1.png](hiro/hiro_perfect_v1.png) | `Hiro Perfect` |
 | Level badges | [../assets/level-badges_v1.png](../assets/level-badges_v1.png) | `Badge` |
 
+**Added 2026-12-03 for the full Episode 1 render** (Claude Code with [tools/gen_image.py](../../tools/gen_image.py): gpt-image-2.6-sunburst, transparent background, 1024×1536, with the master sheet and the hands-in-pockets image as references, plus the form's own image for form variants). All seven passed the art checklist on the first try: the face matches, the streak is on the right of the picture in every front view, and there's no text. Cropped versions are in [hiro/cutouts/](hiro/cutouts/).
+
+| Asset | File | Used for |
+|---|---|---|
+| Shocked gulp (sweat drop, hands up) | [hiro_shocked_v1.png](hiro/hiro_shocked_v1.png) | §2 "seven seconds to make sense" |
+| Thinking (hand on chin) | [hiro_thinking_v1.png](hiro/hiro_thinking_v1.png) | §10 track your numbers |
+| Determined, **blue badge** (Lv 2) | [hiro_determined-blue_v1.png](hiro/hiro_determined-blue_v1.png) | After the level-up; §12 |
+| New Grad pressing a button | [hiro_newgrad-apply_v1.png](hiro/hiro_newgrad-apply_v1.png) | §3 "apply anyway" |
+| Career Switcher, back view | [hiro_switcher-back_v1.png](hiro/hiro_switcher-back_v1.png) | §3 "pointing the wrong way" (mirroring the art would put the streak on the wrong side) |
+| Laid-Off Pro on his phone, box on the floor | [hiro_laidoff-phone_v1.png](hiro/hiro_laidoff-phone_v1.png) | §5 "start now… tell your old coworkers" |
+| Silhouettes: recruiter at a desk, hiring manager, friend | [../assets/silhouettes/](../assets/silhouettes/) | §4, §8, §9 (solid ink, no faces) |
+
+Cost: 24.6k input and 9.6k output tokens, about $0.49 (logged in `logs/image_generations.csv`).
+
 **Drift to watch:** compared with the master sheet, the Run 2 images have slightly warmer (tanner) skin and bolder lineart. They match *each other*, which is what matters within an episode. For future batches, treat the **Run 2 look as current**, and attach [hiro_hands-in-pockets_v1.png](hiro/hiro_hands-in-pockets_v1.png) alongside the master sheet as a second reference.
 
 Preview of all six forms on the set: [episodes/01-every-type-of-job-seeker/frames/lineup_preview.png](../../episodes/01-every-type-of-job-seeker/frames/lineup_preview.png).

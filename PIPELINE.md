@@ -15,7 +15,7 @@ character bible ─► art (ChatGPT) ─► review ─► cutouts ────�
 |---|---|---|
 | 1 | Research and script | ✅ [research.md](episodes/01-every-type-of-job-seeker/research.md), [script.md](episodes/01-every-type-of-job-seeker/script.md): 1,104 words, about 5:52. The plug waits on the service. |
 | 2 | Character design | ✅ [brand/characters/hiro.md](brand/characters/hiro.md), [brand/style.md](brand/style.md) |
-| 3 | Character art | ✅ master sheet + 9 assets + cutouts in [brand/characters/hiro/](brand/characters/hiro/) |
+| 3 | Character art | ✅ master sheet + 9 assets + cutouts in [brand/characters/hiro/](brand/characters/hiro/); 6 more poses and 3 silhouettes generated directly by Claude Code for the full render ([list](brand/characters/hiro.md#approved-assets), about $0.49) |
 | 4 | Narration text | ✅ [narration.md](episodes/01-every-type-of-job-seeker/narration.md): 12 clips now, 2 later |
 | 5 | Voice | ✅ draft: all 12 no-plug clips recorded by Claude Code through the ElevenLabs plugin (voice "hiro scripts", speed 0.93; [measurements](brand/voice.md#episode-1-measurements-final-takes-2026-12-03)), 5:24, 189 words per minute, with word timestamps. **Recorded on the Free plan: re-record on a paid plan before publishing.** |
 | 6 | Animatic | 🔶 hook done: [hook_animatic_v1.mp4](episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1.mp4) ([key frames](episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1_stills.png)) |
