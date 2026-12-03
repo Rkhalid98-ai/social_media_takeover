@@ -1,4 +1,5 @@
 youtube-transcript-api>=1.2
 yt-dlp
 playwright>=1.40   # drives your installed Chrome (channel="chrome"); no browser download needed
-pillow             # cutout.py
+pillow             # cutout.py, render/
+numpy              # render/ audio: sound effects, music, mix

@@ -1,6 +1,6 @@
 """Draft animatic of Episode 1's hook (clip 01): the real voice, real art, rough motion.
 
-Sentence timing comes from the pauses in the voice clip (ffmpeg silencedetect); word
+Shared pieces live in render/kit.py. Sentence timing comes from the pauses in the voice clip (ffmpeg silencedetect); word
 timing inside a sentence is spread by character count, so captions are approximate.
 Final captions should use real word timestamps (the editor's auto-captions or ElevenLabs).
 
@@ -15,17 +15,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
-
-ROOT = Path(__file__).resolve().parent.parent
-W, H, FPS = 1920, 1080, 30
-INK, WHITE = (27, 35, 51), (255, 255, 255)
-GREEN, RED, GOLD, BROWN = (31, 181, 107), (229, 72, 77), (242, 179, 61), (140, 96, 64)
-FONT_PATH = str(ROOT / "brand/fonts/ArchivoBlack-Regular.ttf")
-CUTOUTS = ROOT / "brand/characters/hiro/cutouts"
-# Caption text uses darker shades of green and gold: the brand ones are too light to read on white labels.
-GREEN_TEXT, GOLD_TEXT = (17, 140, 79), (176, 112, 0)
-COLORS = {"*": RED, "+": GREEN_TEXT, "^": GOLD_TEXT}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from kit import (CUTOUTS, FPS, GREEN, H, RED, ROOT, W, Image, banner_image, caption_image, card_image, ease,  # noqa: E402
+                 parse_markup, plain, put, put_feet, resume_image, stamp_image)
 
 # The hook, as (sentence -> caption chunks). Markup: *red*, +green+, ^gold^.
 GROUPS = [  # each group is the speech between two pauses in the clip
@@ -37,24 +29,6 @@ GROUPS = [  # each group is the speech between two pauses in the clip
     [["AND STAY FOR", "THE LAST ONE,", "BECAUSE THE", "*HARDEST TYPE*", "TO FIX IS THE ONE", "WHO LOOKS",
       "^PERFECT ON PAPER.^"]],
 ]
-
-_fonts = {}
-
-
-def font(size):
-    if size not in _fonts:
-        _fonts[size] = ImageFont.truetype(FONT_PATH, size)
-    return _fonts[size]
-
-
-def ease(x):
-    x = min(max(x, 0.0), 1.0)
-    return 1 - (1 - x) ** 3
-
-
-def plain(chunk):
-    return re.sub(r"[*+^]", "", chunk)
-
 
 # ---------- timing ----------
 
@@ -104,99 +78,6 @@ def chunk_time(chunks, word):
     return next(c["start"] for c in chunks if word in c["text"])
 
 
-# ---------- drawing pieces ----------
-
-def caption_image(chunk):
-    tokens = re.findall(r"([*+^])(.+?)\1|([^*+^]+)", chunk)
-    parts = [(t[1], COLORS[t[0]]) if t[0] else (t[2], INK) for t in tokens]
-    f = font(56)
-    widths = [f.getlength(p[0]) for p in parts]
-    pad_x, pad_y = 34, 20
-    w, h = int(sum(widths)) + 2 * pad_x, 56 + 2 * pad_y + 10
-    img = Image.new("RGBA", (w + 12, h + 12), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((6, 6, w + 6, h + 6), radius=24, fill=WHITE, outline=INK, width=6)
-    x = 6 + pad_x
-    for (text, color), tw in zip(parts, widths):
-        d.text((x, 6 + pad_y - 6), text, font=f, fill=color)
-        x += tw
-    return img
-
-
-def stamp_image(text, color, size=72, angle=-9):
-    f = font(size)
-    tw = int(f.getlength(text))
-    img = Image.new("RGBA", (tw + 70, size + 60), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((6, 6, tw + 64, size + 54), radius=14, outline=color, width=10)
-    d.text((35, 22), text, font=f, fill=color)
-    return img.rotate(angle, resample=Image.BICUBIC, expand=True)
-
-
-def resume_image(kind):
-    img = Image.new("RGBA", (330, 430), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((5, 5, 325, 425), radius=18, fill=WHITE, outline=INK, width=6)
-    d.rounded_rectangle((35, 40, 210, 62), radius=8, fill=INK)
-    lines = [(35, 95, 290), (35, 125, 230)] if kind == "empty" else \
-        [(35, 95, 290), (35, 125, 250), (35, 175, 290), (35, 205, 270), (35, 255, 290), (35, 285, 240), (35, 335, 280)]
-    for x, y, x2 in lines:
-        d.rounded_rectangle((x, y, x2, y + 12), radius=6, fill=(205, 212, 222))
-    if kind == "wrong":  # a coffee cup: the old job showing through
-        d.rounded_rectangle((235, 30, 285, 80), radius=8, fill=BROWN)
-        d.arc((272, 40, 300, 68), start=270, end=90, fill=BROWN, width=7)
-    return img
-
-
-def card_image(n, outline=None, show_q=True, ghost=None):
-    img = Image.new("RGBA", (260, 320), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((4, 4, 256, 316), radius=22, fill=INK, outline=outline or INK, width=10 if outline else 4)
-    d.text((22, 16), str(n), font=font(34), fill=GOLD)
-    if ghost is not None:
-        img.alpha_composite(ghost, ((260 - ghost.width) // 2, 316 - ghost.height - 10))
-    if show_q:
-        f = font(150)
-        d.text((130, 165), "?", font=f, fill=WHITE, anchor="mm")
-    return img
-
-
-def silhouette(cutout, height, alpha):
-    c = cutout.resize((round(cutout.width * height / cutout.height), height), Image.LANCZOS)
-    a = c.getchannel("A").point(lambda v: int(v * alpha))
-    sil = Image.new("RGBA", c.size, (238, 242, 246, 0))
-    sil.putalpha(a)
-    return sil
-
-
-def banner_image(text):
-    f = font(40)
-    tw = int(f.getlength(text))
-    img = Image.new("RGBA", (tw + 80, 78), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((0, 0, tw + 80, 78), radius=16, fill=INK)
-    d.text((40, 14), text, font=f, fill=GOLD)
-    return img
-
-
-def scaled(img, s):
-    if abs(s - 1) < 0.01:
-        return img
-    return img.resize((max(1, int(img.width * s)), max(1, int(img.height * s))), Image.LANCZOS)
-
-
-def put(canvas, img, cx, cy, s=1.0, alpha=1.0):
-    im = scaled(img, s)
-    if alpha < 1:
-        im = im.copy()
-        im.putalpha(im.getchannel("A").point(lambda v: int(v * alpha)))
-    canvas.alpha_composite(im, (int(cx - im.width / 2), int(cy - im.height / 2)))
-
-
-def put_feet(canvas, img, cx, feet_y):
-    canvas.alpha_composite(img, (int(cx - img.width / 2), int(feet_y - img.height)))
-
-
 # ---------- the scene ----------
 
 def main():
@@ -220,7 +101,6 @@ def main():
         return c.resize((round(c.width * char_h / c.height), char_h), Image.LANCZOS)
 
     grad, switcher = load("newgrad"), load("switcher")
-    perfect_raw = Image.open(CUTOUTS / "hiro_perfect_v1_cutout.png").convert("RGBA")
     res_empty, res_wrong = resume_image("empty"), resume_image("wrong")
     st_empty, st_wrong, st_hard = stamp_image("EMPTY", RED), stamp_image("WRONG JOB", RED), stamp_image("HARDEST", RED, 46, angle=-12)
     st_empty_s, st_wrong_s = stamp_image("EMPTY", RED, 44), stamp_image("WRONG JOB", RED, 44)
@@ -229,7 +109,7 @@ def main():
     cards_hi = [card_image(i + 1, outline=GREEN) for i in range(6)]
     card6_red = card_image(6, outline=RED)
     card6_red_noq = card_image(6, outline=RED, show_q=False)
-    caps = {c["text"]: caption_image(c["text"]) for c in chunks}
+    caps = {c["text"]: caption_image(parse_markup(c["text"])) for c in chunks}
     card_pos = [(530 + 130 + (i % 3) * 300, 150 + 160 + (i // 3) * 360) for i in range(6)]
 
     def frame(t):
@@ -279,13 +159,12 @@ def main():
                         flick = t < S[5] + 0.6 and int((t - S[5]) * 10) % 2 == 1
                         g = ease((t - t_paper) / 0.6)
                         if g > 0:
-                            img = card_image(6, outline=RED, show_q=False, ghost=silhouette(perfect_raw, 280, 0.55 * g))
+                            img = card_image(6, outline=RED, show_q=False, ghost=("perfect", 280, round(0.55 * g, 2)))
                         else:
                             img = card6_red_noq if flick else card6_red
                     else:
                         put(f, img, cx, cy, s=0.6 + 0.4 * k)
-                        dim = Image.new("RGBA", (260, 320), (238, 242, 246, 150))
-                        put(f, dim, cx, cy)
+                        put(f, card_image(i + 1, dim=True), cx, cy, s=0.6 + 0.4 * k)
                         continue
                 put(f, img, cx, cy, s=0.6 + 0.4 * k)
             if t >= t_hard:

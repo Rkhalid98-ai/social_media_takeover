@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .env
 review/
+
+# render outputs (rebuilt by render/ep01_full.py)
+episodes/*/build/
+# exported videos over 25 MB stay out of git; see PIPELINE.md for where they live
+episodes/*/export/*.mp4
