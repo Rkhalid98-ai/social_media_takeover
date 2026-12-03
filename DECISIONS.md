@@ -1,0 +1,35 @@
+# Decisions log
+
+Newest last. Each entry: what was decided, why, and where the details live. Open decisions are at the bottom.
+
+## 2026-12-03
+
+| # | Decision | Why | Details |
+|---|---|---|---|
+| 1 | This repo is the workspace for AI-driven social pages that funnel to our own products; reference material is kept here as transcripts | One place to build up the playbook and refer back to | [README.md](README.md), [CLAUDE.md](CLAUDE.md) |
+| 2 | Model the page on **@animegainzofficial**: long 16:9 animated explainers posted to Instagram | Their long videos got a median of 146K views against 19K for their reels; 137K followers in about 3 weeks | [teardown](research/instagram/animegainzofficial/README.md) |
+| 3 | **Niche: job seekers.** Product: the owner's service that applies to jobs for people | The owner's business; the format fits a high-stakes, much-shared problem | [plan](strategy/instagram-job-seeker-page.md) |
+| 4 | Copy their **structure**, not their look or character. Our world is "a game interface on graph paper" | Their character is Goku-inspired (a legal risk); a distinct look builds our own brand | [style.md](brand/style.md) |
+| 5 | Hero **Hiro** (working name): an original 2D anime character, a 23-year-old job seeker; a lanyard badge shows his level | The viewer's stand-in; the badge is a progress device that runs across episodes | [hiro.md](brand/characters/hiro.md) |
+| 6 | **Episode 1: "Every Type of Job Seeker"**, built on the structure of their 2.5M "Every Body Type" video | A sorting video works for everyone, needs no hard statistics in the hook, and sets up the series | [script.md](episodes/01-every-type-of-job-seeker/script.md) |
+| 7 | Every statistic must have a source and allowed wording; myths are listed and left out | The audience is anxious and the advice affects income | [research.md](episodes/01-every-type-of-job-seeker/research.md) |
+| 8 | **ChatGPT + Gemini first, not Higgsfield** | The format is mostly stills plus graphics; Higgsfield's credits expire monthly and it has billing complaints; the tutorial was affiliate-driven. Buy it only if the pilot hits consistency, video or volume limits, and then monthly. | [plan §0](strategy/instagram-job-seeker-page.md) |
+| 9 | Hiro stays **animated** (no Soul ID, no realistic models) | The brand look; realism drift ruins consistency | [hiro.md](brand/characters/hiro.md) |
+| 10 | **Automate generation with the Claude browser extension**, in runs with checkpoints for human judgment | The owner already has it; checkpoints keep taste decisions with the owner | [PIPELINE.md](PIPELINE.md) |
+| 11 | **Master sheet: the ChatGPT 14:39 try** | The only one that passed all 8 checks (the streak on the specified side, the arrow pin, the side view facing right) | [hiro_sheet_v1.png](brand/characters/hiro/hiro_sheet_v1.png) |
+| 12 | Episode 1 art approved (9 of 9) and cut out with our own tool | Consistent face and streak; clean cutouts verified on dark | [approved assets](brand/characters/hiro.md#approved-assets) |
+| 13 | **Narrator: ElevenLabs with an original Voice Design voice**, an off-screen guide; **Hiro never speaks** | A unique voice rather than the stock voices everyone uses; no lip-sync needed. Audition on free, record on Starter (commercial license) | [voice.md](brand/voice.md) |
+| 14 | **Pace target corrected to about 188 words per minute** (about 205 in hooks) | Measured from AnimeGainz's real narration; the earlier 165 was an assumption. Episode 1 is now about 5:52. | [voice.md](brand/voice.md) |
+| 15 | **Render animatics and rough cuts in code** (`render/`, Python + ffmpeg) before any manual editing | The first hook animatic rendered in about 9 seconds and is easy to change; this is the route to a daily pace | [render/README.md](render/README.md) |
+| 16 | Caption text uses **darker green and gold** on white labels | The brand shades were unreadable as text in the first animatic | [style.md](brand/style.md) |
+| 17 | Brand font **Archivo Black** is stored in the repo | Free (OFL license); keeps renders on-brand on any machine | [brand/fonts/](brand/fonts/) |
+
+## Still open
+
+| Decision | Blocks |
+|---|---|
+| How the service works, its free offer and its name | The product plug (clips 06 and 12b), CTA, landing page, caption |
+| The page's name and handle | Covers, bio, channels |
+| Hiro's final name ("Hiro" is also the *Big Hero 6* lead) | Trademark check, captions that mention him |
+| The final narrator voice and speed (take 1 is 224 words per minute; maybe speed 0.93) | Recording the rest of Episode 1 |
+| Whether to launch before the service is live (a waitlist?) | Launch date |

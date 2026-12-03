@@ -1,0 +1,69 @@
+# Visual style: the "job hunt arc" world
+
+The rules every character, background and episode follows. AnimeGainz taught us the *structure* (one character, plain set, graphics do the explaining). This look is our own, so we don't borrow their trade dress: **a game interface on graph paper**, not manga panels on cream paper.
+
+Status: **draft v1 (2026-12-03).** Colors and fonts are starting points; finalize them once the first character sheets come back from Higgsfield.
+
+## The world in one line
+
+The job hunt is an RPG and the viewer is the hero. Every video is an **episode**, every fix is a **quest**, every obstacle is a **boss**, and the hero's lanyard badge shows their **level**.
+
+## Palette
+
+| Role | Name | Hex | Used for |
+|---|---|---|---|
+| Background | Grid paper | `#EEF2F6` | The studio wall, 70% of shots |
+| Grid lines | Grid line | `#D5DEE8` | Faint 1-px grid on the background |
+| Text, outlines | Ink | `#1B2333` | Captions, UI frames, lineart |
+| Wins, "do this" | Offer green | `#1FB56B` | HIRED stamps, checkmarks, the hero's hair streak and laces |
+| Mistakes, "don't" | Rejection red | `#E5484D` | REJECTED stamps, ✕ marks, warnings |
+| Level up | Hired gold | `#F2B33D` | Gold badge, level-up bursts, final-form moments |
+| Data | Candidate blue | `#3B82F6` | Charts, the funnel gauge, blue badge |
+| Hero outfit | Blazer navy | `#26335C` | The hero's blazer |
+
+## Art style (for every Higgsfield prompt)
+
+> Modern cel-shaded anime illustration, clean confident lineart, flat colors with one soft shadow tone, subtle paper grain, bright even lighting.
+
+- **No text inside generated images.** Every word (badges, signs, captions) is added in the editor, because AI-rendered text comes out garbled and is impossible to change later.
+- Keep characters and locations on **the same image model** (the guide's rule, [31:45](https://www.youtube.com/watch?v=vUr95tjMedQ&t=1905s)).
+- Backgrounds stay empty. The editor adds props and graphics.
+
+## Level badge (the progress device that runs across episodes)
+
+The hero always wears a lanyard ID badge. Its color shows where they are in the hiring funnel:
+
+| Level | Badge | Funnel stage |
+|---|---|---|
+| Lv 1 | Gray, "VISITOR" | Applying, no callbacks yet |
+| Lv 2 | Blue, "CANDIDATE" | Getting screens |
+| Lv 3 | Purple, "FINALIST" | In interviews |
+| Lv 4 | Gold, "HIRED" | Offer accepted (final form) |
+
+Generate the badge **blank**, in the four colors; the label text goes on in the editor.
+
+## On-screen devices
+
+| Device | What it looks like | When |
+|---|---|---|
+| **Character select** | Six game-style cards in a 3×2 grid, each a "?" until revealed | "Every type of…" episodes; open loops |
+| **Quest tracker** | Top-left strip of small icons (1…N); current one highlighted, finished ones ticked green | Every numbered list |
+| **Quest title card** | A game-UI banner sliding in: small "QUEST 3" above, big title below | Start of each technique or type |
+| **Level badge pop** | The badge flips to the next color with a gold burst | When a fix "levels you up" |
+| **Boss health bar** | A red bar over an obstacle character (the ATS robot, the recruiter) | "Boss" episodes and beats |
+| **Stamps** | REJECTED (red) / HIRED (green), slammed onto a resume | Mistake vs fix |
+| **Funnel gauge** | Applied → Screened → Interview → Offer, as a horizontal bar | Diagnosing where someone gets stuck |
+| **Resume heat map** | A resume with an eye-tracking glow over the titles | Recruiter-scan beats |
+| **Quest calendar** | A Mon–Sun grid that fills in | The copyable weekly plan |
+| **Sticky-note captions** | 2–5 words at a time on a white rounded label with an ink outline; key word in green/red/gold | The whole video |
+
+## Type
+
+Suggested free fonts (Google Fonts): **Archivo Black** for titles and stamps, **Inter Tight ExtraBold** for captions and UI. Captions all caps, 2–5 words at a time, timed to the voiceover's word timestamps.
+
+- Archivo Black is in [fonts/](fonts/) (OFL license included) and is used by the renderer for captions, stamps and banners.
+- **Caption text on white labels uses darker shades:** green `#118C4F` and gold `#B07000`. The brand green and gold are too light to read as text on white (found in the first animatic). Red `#E5484D` works as-is.
+
+## Video specs
+
+1920×1080 (16:9), 30 fps. Voiceover around 165 words per minute. Quiet music under the voice, and a sound effect on every graphic entrance (whoosh, pop, stamp).
