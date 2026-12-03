@@ -1,5 +1,7 @@
 # Next session: finish Episode 1
 
+> **Done 2026-12-03** (no-plug cut): see [PIPELINE.md](../../PIPELINE.md) step 7–9. Still to do before publishing: re-record the narration on a paid ElevenLabs plan and re-render. Kept as a template for the next episode's prompt.
+
 **How to use:** start a **new** Claude Code session in this repo (so the ElevenLabs tools load), fill in the three service lines if you can, and paste everything inside the box.
 
 Written 2026-12-03, at the end of the session that built the hook animatic. Status then: art done, clip 01 recorded (take 1), hook animatic rendered, ElevenLabs connected, OpenAI image API working with $10 of credit.

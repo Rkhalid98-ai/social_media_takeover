@@ -1,6 +1,6 @@
 # Episode 1: Every Type of Job Seeker (and How to Get Hired as Each)
 
-Status: **draft v1 (2026-12-03).** Blocked only on the `[Service]` plug (beat 7), which waits on the service decisions in the [plan's §0](../../strategy/instagram-job-seeker-page.md).
+Status: **rendered as the "no-plug" cut (2026-12-03)**: [export/ep01_v1.mp4](export/) (5:38), without beat 6 and the CTA's service line, which wait on the service decisions in the [plan's §0](../../strategy/instagram-job-seeker-page.md). The level-badge pop moved from the plug to the end of type 6 (decision 27). The narration is a Free-plan draft: re-record on a paid plan before publishing (decision 22).
 
 - **Modeled on:** AnimeGainz's "Every Body Type" (2.5M views) structure: sorting into types, a "hardest one" open loop, the plug in the middle, a copyable plan at the end. The words, character and devices are our own.
 - **Facts:** every statistic comes from [research.md](research.md), using its allowed wording.

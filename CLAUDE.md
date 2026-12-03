@@ -4,7 +4,7 @@ This repo is the working space for growing social media pages with AI-generated 
 
 **Current niche and product:** job seekers. The pages funnel to the owner's online service that applies to jobs on people's behalf. The working plan is [strategy/instagram-job-seeker-page.md](strategy/instagram-job-seeker-page.md): long 16:9 animated explainers with one original recurring character, modeled on the teardown in `research/instagram/animegainzofficial/`.
 
-**Status (2026-12-03):** the website and the service are **not finalized**. The plan is a draft, and its §0 lists the open decisions. Don't invent service details (pricing, features, name); use `[Service]` placeholders and ask.
+**Status (2026-12-03):** Episode 1 is rendered as a "no-plug" draft (`episodes/01-every-type-of-job-seeker/export/`); its narration was recorded on ElevenLabs' Free plan and must be re-recorded on a paid plan before publishing. The website and the service are **not finalized**. The plan is a draft, and its §0 lists the open decisions. Don't invent service details (pricing, features, name); use `[Service]` placeholders and ask.
 
 ## Direct access to generation tools
 
@@ -21,7 +21,7 @@ The owner wants everything documented as we go so nothing is lost. After any mea
 - `brand/style.md` holds the visual rules (palette, art style, no text in AI images, on-screen devices). `brand/characters/<name>.md` holds a character bible and its Higgsfield prompts. Keep new characters and episodes consistent with these.
 - Character art is made in **ChatGPT and Gemini** (not Higgsfield, for now), driven by the user's Claude browser extension using the prompts in `prompts/claude-in-chrome/`. Downloads land in the user's Downloads folder; review them there, then move approved images into `brand/characters/<name>/` and make transparent versions with `tools/cutout.py` (into `cutouts/`).
 - The narrator is an off-screen ElevenLabs voice ("Arc Narrator"), not Hiro; Hiro never speaks. Voice, model and settings are recorded in `brand/voice.md` and must stay identical across episodes. Each episode's `narration.md` is generated from its `script.md` (one clip per section, numbers spelled out), and so is the matching voiceover prompt in `prompts/claude-in-chrome/`; regenerate both when the script changes.
-- `render/` holds code that renders video with Pillow + ffmpeg (Python). `ep01_hook_animatic.py` is the first one: it times scenes from the voice clip's pauses and draws the style guide's devices (sticky-note captions, stamps, character-select cards, banner) with Archivo Black from `brand/fonts/`. Reuse its pieces for later scenes rather than starting over.
+- `render/` holds code that renders finished episodes with Pillow + numpy + ffmpeg (Python). `kit.py` has the shared pieces and every style.md device; `sound.py` makes the effects and music (synthesized, in `brand/audio/`) and the −14 LUFS mix; `ep01_full.py` is Episode 1, one Scene per script section, timed by each clip's `<clip>.words.json`. Review with `--stills` before rendering video. For a new episode, copy `ep01_full.py`'s structure and add devices to the kit. Never mirror Hiro's art (the streak would switch sides).
 - `episodes/NN-<slug>/` holds `research.md` (every claim, its source and the allowed wording) and `script.md` (narration lines start with `>`, with directions under each). Any statistic in a script must appear in that episode's research.md.
 
 ## Reference library

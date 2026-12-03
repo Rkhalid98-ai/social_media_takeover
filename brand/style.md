@@ -66,4 +66,4 @@ Suggested free fonts (Google Fonts): **Archivo Black** for titles and stamps, **
 
 ## Video specs
 
-1920×1080 (16:9), 30 fps. Voiceover around 165 words per minute. Quiet music under the voice, and a sound effect on every graphic entrance (whoosh, pop, stamp).
+1920×1080 (16:9), 30 fps, H.264 + AAC. Voiceover about 188 words per minute (about 205 in hooks). Music about 20 dB under the voice, a sound effect on every graphic entrance (whoosh, pop, stamp, flip…), mixed to −14 LUFS with true peaks under −1 dBFS. See [render/README.md](../render/README.md).

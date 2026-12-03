@@ -42,7 +42,7 @@ Newest last. Each entry: what was decided, why, and where the details live. Open
 | 29 | **Shared renderer code lives in render/kit.py; one Scene class per section, timed by word timestamps**; sections render in parallel | A re-recorded clip re-times its graphics and captions automatically; new episodes reuse the devices. The whole episode renders in a few minutes. | [render/README.md](render/README.md) |
 | 30 | Captions show statistics as digits ("12,000", "62%", "10×") while the voice says the words | Digits read faster on screen; the narration still spells them out for the voice (narration.md rule). | [render/README.md](render/README.md) |
 | 31 | Section changes are whip pans in the hold after each clip; holds are 0.6 s, 1.1 s after a type (so the quest tick reads), 3.6 s after type 6 (level-up) and 3.2 s on the end card | In the first stills the quest tick landed 0.2 s before the whip and was invisible. | [render/README.md](render/README.md) |
-| 32 | Exported videos (`episodes/*/export/*.mp4`) and render intermediates (`episodes/*/build/`) are git-ignored | The episode is well over 25 MB; it's rebuilt from the repo with one command. | [.gitignore](.gitignore) |
+| 32 | Exported videos (`episodes/*/export/*.mp4`) and render intermediates (`episodes/*/build/`) are git-ignored | ep01_v1.mp4 is 25.1 MB, over the 25 MB limit, and each version would add that again; it's rebuilt from the repo with one command (`render/ep01_full.py`). The cover, caption and contact sheet are committed. | [.gitignore](.gitignore) |
 
 ## Still open
 

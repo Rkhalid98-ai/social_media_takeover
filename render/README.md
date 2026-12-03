@@ -8,6 +8,7 @@ Code that turns **voice clips + word timestamps + character art + the set** into
 | [ep01_full.py](ep01_full.py) | **Episode 1, the whole thing.** One `Scene` class per script section, timed by the clip's word timestamps; every graphic entrance registers a sound cue. Sections render in parallel, join, and get muxed with the soundtrack. → `episodes/01-…/export/ep01_v1.mp4` |
 | [sound.py](sound.py) | **Soundtrack**: 17 synthesized sound effects, a 16-bar lo-fi music loop (all original, made in code; saved in `brand/audio/`), and `build_mix`: voice + effects on every cue + music ducked under the voice, normalized to −14 LUFS, true peak under −1.5 dBTP |
 | [ep01_cover.py](ep01_cover.py) | The cover: "WHICH ONE ARE YOU?" over the six forms (`export/cover_v1.png`) |
+| [ep01_contact_sheet.py](ep01_contact_sheet.py) | A key-frame contact sheet taken from the exported mp4 (`export/ep01_v1_contact_sheet.jpg`) |
 | [ep01_hook_animatic.py](ep01_hook_animatic.py) | The first test: the hook from take 1, timed by pause detection ([hook_animatic_v1.mp4](../episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1.mp4)). Superseded by ep01_full.py; kept as the simplest example. |
 
 ```sh

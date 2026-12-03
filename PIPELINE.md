@@ -18,10 +18,10 @@ character bible ─► art (ChatGPT) ─► review ─► cutouts ────�
 | 3 | Character art | ✅ master sheet + 9 assets + cutouts in [brand/characters/hiro/](brand/characters/hiro/); 6 more poses and 3 silhouettes generated directly by Claude Code for the full render ([list](brand/characters/hiro.md#approved-assets), about $0.49) |
 | 4 | Narration text | ✅ [narration.md](episodes/01-every-type-of-job-seeker/narration.md): 12 clips now, 2 later |
 | 5 | Voice | ✅ draft: all 12 no-plug clips recorded by Claude Code through the ElevenLabs plugin (voice "hiro scripts", speed 0.93; [measurements](brand/voice.md#episode-1-measurements-final-takes-2026-12-03)), 5:24, 189 words per minute, with word timestamps. **Recorded on the Free plan: re-record on a paid plan before publishing.** |
-| 6 | Animatic | 🔶 hook done: [hook_animatic_v1.mp4](episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1.mp4) ([key frames](episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1_stills.png)) |
-| 7 | Rough cut (whole episode) | ⬜ extend the renderer to sections 2–12 once the clips exist. Steps 5–9 are bundled in the next-session prompt: [prompts/next-session/01-finish-episode-1.md](prompts/next-session/01-finish-episode-1.md) |
-| 8 | Polish | ⬜ music, sound effects, loudness about −14 LUFS, exact caption timing |
-| 9 | Cover, caption, publish | ⬜ caption template in script.md; publishing waits on the service and the landing page |
+| 6 | Animatic | ✅ hook test ([hook_animatic_v1.mp4](episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1.mp4)); superseded by step 7 |
+| 7 | Full render (no-plug cut) | ✅ [render/ep01_full.py](render/ep01_full.py): all 12 recorded sections from script.md's directions, word-timed. **`episodes/01-every-type-of-job-seeker/export/ep01_v1.mp4`**: 5:38.4, 1920×1080, 30 fps, H.264 + AAC, 25 MB (git-ignored; rebuild with one command). [Contact sheet](episodes/01-every-type-of-job-seeker/export/ep01_v1_contact_sheet.jpg) |
+| 8 | Polish | ✅ synthesized music and 224 effect cues (one on every graphic entrance), music 20 dB under the voice, **−14.0 LUFS, true peak −1.3 dBFS**, captions on real word timestamps |
+| 9 | Cover, caption, publish | 🔶 [cover_v1.png](episodes/01-every-type-of-job-seeker/export/cover_v1.png) and [caption.txt](episodes/01-every-type-of-job-seeker/export/caption.txt) done. **Before publishing:** re-record the narration on a paid ElevenLabs plan (decision 22) and re-render (`render/ep01_full.py`, about 2 minutes). Clips 06 and 12b and the plug's scenes wait on the service. |
 
 ## The steps
 
@@ -34,10 +34,10 @@ character bible ─► art (ChatGPT) ─► review ─► cutouts ────�
 | 5 | **Review the art** | Claude Code | Downloads → `brand/characters/<name>/` | Only files downloaded after the run started are opened. Claude Code crops heads next to the master to check the face and streak, checks for text, and saves keepers with clear names. |
 | 6 | **Cutouts** | `tools/cutout.py` | images → `cutouts/*.png` | Removes only the white connected to the edges, so white sneakers, shirts and paper survive. Checked on a dark background. |
 | 7 | **Narration text** | generated from `script.md` | → `narration.md` + the voiceover prompt | One clip per script section; numbers spelled out. Regenerate, never hand-edit. |
-| 8 | **Voice** | Browser extension in **ElevenLabs** ([Run 3](prompts/claude-in-chrome/03-narrator-voice-audition.md): audition; [Run 4](prompts/claude-in-chrome/04-episode-1-voiceover.md): recording) | clip text → Downloads | You listen and approve; the extension can't hear. Record on a paid plan (commercial license). |
-| 9 | **Check the voice** | Claude Code (ffmpeg) | clip → measurements | Pace (words per minute against the target), pauses between sentences, loudness and peaks. Saved under `episodes/NN/audio/`. |
-| 10 | **Animatic / rough cut** | `render/` (Python + ffmpeg) | voice + cutouts + set → mp4 | Scene changes follow the clip's pauses. See [render/README.md](render/README.md). A scene renders in about 10 seconds. |
-| 11 | **Polish** | editor or renderer | → final mp4 | Music under the voice, sound effects on every entrance, loudness, exact word-timed captions. |
+| 8 | **Voice** | **Claude Code with the ElevenLabs plugin** (one flow per episode, one node per clip, settings in [voice.md](brand/voice.md)); the browser runs remain a fallback | clip text → `episodes/NN/audio/*.mp3` + `*.words.json` | You only choose the voice. Record on a paid plan (commercial license). The speech call returns word timestamps. |
+| 9 | **Check the voice** | [tools/narration_qc.py](tools/narration_qc.py) | clips → measurements | Pace against target, real pauses at sentence ends, loudness, peaks. Flagged clips get one re-record; the better take wins. |
+| 10 | **Render** | [render/](render/README.md) (`kit.py` + an episode file) | words + art + set → stills → mp4 | One Scene per section, graphics placed on the words that name them. Review `--stills` first; the full episode renders in about 2 minutes. |
+| 11 | **Sound** | [render/sound.py](render/sound.py) | cues + voice → mix | Synthesized effects on every graphic entrance, music ducked about 20 dB under the voice, −14 LUFS, true peak under −1.5 dBTP. `--audio-only` re-mixes without re-rendering. |
 | 12 | **Publish and review** | you | → Instagram, YouTube, TikTok | Caption template in the script; numbers at 48 h and 7 days. |
 
 ## Direct access (set up 2026-12-03)
@@ -47,7 +47,7 @@ The browser runs still work, but Claude Code can now do two steps itself:
 | Step | Direct route | Status |
 |---|---|---|
 | Art (step 4) | `tools/gen_image.py` (OpenAI image API, approved art attached as references, optional transparent background, so no cutout step) | **Working** (2026-12-03, after the owner added $10 of API credit; API billing is separate from ChatGPT). Comparison test: [model_comparison_2026-12-03.png](brand/characters/hiro/tests/model_comparison_2026-12-03.png). Both models reproduce Hiro faithfully. **Default: gpt-image-2.6-sunburst**: native transparent background with clean edges, about 25 s per image, 1,372 output tokens. **gpt-image-2**: the closest match to the ChatGPT art, but no transparency and 5,488 output tokens. Use one model per episode so the look stays consistent. |
-| Voice (step 8) and caption timing | The ElevenLabs plugin (official, a remote MCP server) | **Connected** (signed in 2026-12-03). Its tools load in a **new Claude Code session**. |
+| Voice (step 8) and caption timing | The ElevenLabs plugin (official, a remote MCP server) | **Used for all of Episode 1** (2026-12-03): auditions, 12 clips, 5 re-records and word timestamps, without the browser. Its tools load in a **new Claude Code session**. |
 
 Sign-in tip: `claude mcp login` needs an interactive terminal. When Claude Code can't provide one, it opens a separate PowerShell window that runs the command, and the owner approves in the browser.
 
@@ -78,6 +78,25 @@ Rules every run includes: only the named sites; never buy, upgrade, change setti
 - **Hugging Face downloads are blocked on this network**, so there's no local speech-to-text. Workarounds: YouTube captions for research, ffmpeg pause detection for timing. Captions inside sentences are approximate until we get word timestamps.
 - **YouTube rate-limits caption requests** after about 60 in a session. The tool resumes.
 
+### Finishing Episode 1 (2026-12-03, second session)
+
+- **The speech call already returns word timestamps.** No speech-to-text pass needed; save them with `narration_qc.py --words`.
+- **ElevenLabs' word end times run into the next silence,** so gaps between timestamps understate pauses (0.04 s where the audio has 0.3 s). Measure pauses from the audio at the sentence boundaries the timestamps point to.
+- **Same settings, different takes: pace varies about ±10%.** One re-record fixed 3 of 5 flagged clips; short clips (under 10 s) swing the most.
+- **The Free plan queues generations** ("concurrency limit… retrying"); all 11 clips still finished in about 2 minutes.
+- **gpt-image-2.6-sunburst with the sheet, the current look and the form's own image as references: 7 of 7 passed first try**, about $0.07 an image. Asking for a **back view** solves "turn around" without mirroring (which would move the streak).
+- **Archivo Black has no ✓ glyph**; draw ticks. The caption markup characters (`* + ^ ~`) can't appear as literal text in cards ("QUEST + 2" lost its plus).
+- **Leave time for a tick to read:** the first cut ticked the quest 0.2 s before the whip pan. Holds are now 1.1 s after a type.
+- **Title cards must avoid the character** (anchored right of Hiro); a level-up banner needs room above the lanyard.
+- **Mixing by numbers:** the first music level measured 23 dB under the voice, likely inaudible on phones; 20 dB is the setting now. An audit of cues against entrances found four silent ones.
+- **The export is about 25 MB at CRF 18** for 5:38 of mostly flat graphics; renders are fast (2 minutes, 8 processes; stills in 5 seconds).
+
 ## Running costs so far
 
-ChatGPT and Gemini (existing subscriptions); ElevenLabs free for the audition, then Starter (about $6/month) for commercial recording. No Higgsfield.
+ChatGPT and Gemini (existing subscriptions); no Higgsfield.
+
+| Episode 1 | Spend |
+|---|---|
+| OpenAI images (API) | Model test 2 images (earlier session) + 7 Episode 1 images: 24.6k input and 9.6k output tokens, about **$0.49** (image input $8/M, output $30/M; [log](logs/image_generations.csv)) |
+| ElevenLabs | **Free plan: 8,681 of 10,000 monthly credits** (auditions 682, clips 5,389, re-records 2,610). $0, but not licensed for commercial use. Starter (about $6/month, 30,000 credits) covers the re-record (about 5,730). |
+| Music and effects | $0 (synthesized in code) |
