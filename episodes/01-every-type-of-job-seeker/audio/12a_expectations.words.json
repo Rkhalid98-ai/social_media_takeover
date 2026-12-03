@@ -1,0 +1,151 @@
+{
+ "clip": "12a",
+ "title": "Expectations",
+ "audio": "12a_expectations.mp3",
+ "text": "And give it a few weeks before you judge it. Job hunts move in weeks, not days. So tonight, find your type and start its quest.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "free (non-commercial draft)",
+ "recorded": "2026-12-03",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "And",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "text": "give",
+   "start": 0.209,
+   "end": 0.348
+  },
+  {
+   "text": "it",
+   "start": 0.383,
+   "end": 0.441
+  },
+  {
+   "text": "a",
+   "start": 0.476,
+   "end": 0.499
+  },
+  {
+   "text": "few",
+   "start": 0.557,
+   "end": 0.708
+  },
+  {
+   "text": "weeks",
+   "start": 0.743,
+   "end": 0.952
+  },
+  {
+   "text": "before",
+   "start": 0.998,
+   "end": 1.277
+  },
+  {
+   "text": "you",
+   "start": 1.324,
+   "end": 1.393
+  },
+  {
+   "text": "judge",
+   "start": 1.463,
+   "end": 1.683
+  },
+  {
+   "text": "it.",
+   "start": 1.718,
+   "end": 1.916
+  },
+  {
+   "text": "Job",
+   "start": 2.055,
+   "end": 2.368
+  },
+  {
+   "text": "hunts",
+   "start": 2.438,
+   "end": 2.682
+  },
+  {
+   "text": "move",
+   "start": 2.752,
+   "end": 2.972
+  },
+  {
+   "text": "in",
+   "start": 3.007,
+   "end": 3.065
+  },
+  {
+   "text": "weeks,",
+   "start": 3.135,
+   "end": 3.657
+  },
+  {
+   "text": "not",
+   "start": 3.75,
+   "end": 3.971
+  },
+  {
+   "text": "days.",
+   "start": 4.029,
+   "end": 4.609
+  },
+  {
+   "text": "So",
+   "start": 4.737,
+   "end": 4.865
+  },
+  {
+   "text": "tonight,",
+   "start": 4.923,
+   "end": 5.364
+  },
+  {
+   "text": "find",
+   "start": 5.457,
+   "end": 5.677
+  },
+  {
+   "text": "your",
+   "start": 5.712,
+   "end": 5.817
+  },
+  {
+   "text": "type",
+   "start": 5.851,
+   "end": 6.188
+  },
+  {
+   "text": "and",
+   "start": 6.235,
+   "end": 6.374
+  },
+  {
+   "text": "start",
+   "start": 6.432,
+   "end": 6.653
+  },
+  {
+   "text": "its",
+   "start": 6.687,
+   "end": 6.792
+  },
+  {
+   "text": "quest.",
+   "start": 6.827,
+   "end": 7.477
+  }
+ ]
+}

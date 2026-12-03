@@ -1,0 +1,281 @@
+{
+ "clip": "10",
+ "title": "Bonus: track your numbers",
+ "audio": "10_bonus-track-your-numbers.mp3",
+ "text": "There's one more thing every type should do, and it has nothing to do with your resume. Track your numbers: applications sent, callbacks, and interviews. No callbacks? It's your resume or who you're applying to. Interviews but no offers? It's how you interview. Your numbers tell you which type you really are.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "free (non-commercial draft)",
+ "recorded": "2026-12-03",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "There's",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "text": "one",
+   "start": 0.337,
+   "end": 0.499
+  },
+  {
+   "text": "more",
+   "start": 0.534,
+   "end": 0.697
+  },
+  {
+   "text": "thing",
+   "start": 0.743,
+   "end": 0.975
+  },
+  {
+   "text": "every",
+   "start": 1.068,
+   "end": 1.335
+  },
+  {
+   "text": "type",
+   "start": 1.393,
+   "end": 1.637
+  },
+  {
+   "text": "should",
+   "start": 1.66,
+   "end": 1.823
+  },
+  {
+   "text": "do,",
+   "start": 1.858,
+   "end": 2.229
+  },
+  {
+   "text": "and",
+   "start": 2.264,
+   "end": 2.392
+  },
+  {
+   "text": "it",
+   "start": 2.45,
+   "end": 2.496
+  },
+  {
+   "text": "has",
+   "start": 2.531,
+   "end": 2.67
+  },
+  {
+   "text": "nothing",
+   "start": 2.798,
+   "end": 3.123
+  },
+  {
+   "text": "to",
+   "start": 3.17,
+   "end": 3.228
+  },
+  {
+   "text": "do",
+   "start": 3.286,
+   "end": 3.379
+  },
+  {
+   "text": "with",
+   "start": 3.425,
+   "end": 3.553
+  },
+  {
+   "text": "your",
+   "start": 3.587,
+   "end": 3.704
+  },
+  {
+   "text": "resume.",
+   "start": 3.738,
+   "end": 4.272
+  },
+  {
+   "text": "Track",
+   "start": 4.4,
+   "end": 4.667
+  },
+  {
+   "text": "your",
+   "start": 4.714,
+   "end": 4.818
+  },
+  {
+   "text": "numbers:",
+   "start": 4.853,
+   "end": 5.375
+  },
+  {
+   "text": "applications",
+   "start": 5.538,
+   "end": 6.188
+  },
+  {
+   "text": "sent,",
+   "start": 6.235,
+   "end": 6.629
+  },
+  {
+   "text": "callbacks,",
+   "start": 6.757,
+   "end": 7.442
+  },
+  {
+   "text": "and",
+   "start": 7.5,
+   "end": 7.686
+  },
+  {
+   "text": "interviews.",
+   "start": 7.744,
+   "end": 8.44
+  },
+  {
+   "text": "No",
+   "start": 8.789,
+   "end": 8.975
+  },
+  {
+   "text": "callbacks?",
+   "start": 9.044,
+   "end": 9.868
+  },
+  {
+   "text": "It's",
+   "start": 9.996,
+   "end": 10.217
+  },
+  {
+   "text": "your",
+   "start": 10.252,
+   "end": 10.368
+  },
+  {
+   "text": "resume",
+   "start": 10.426,
+   "end": 10.913
+  },
+  {
+   "text": "or",
+   "start": 10.971,
+   "end": 11.146
+  },
+  {
+   "text": "who",
+   "start": 11.215,
+   "end": 11.32
+  },
+  {
+   "text": "you're",
+   "start": 11.378,
+   "end": 11.529
+  },
+  {
+   "text": "applying",
+   "start": 11.552,
+   "end": 11.923
+  },
+  {
+   "text": "to.",
+   "start": 11.97,
+   "end": 12.307
+  },
+  {
+   "text": "Interviews",
+   "start": 12.469,
+   "end": 12.992
+  },
+  {
+   "text": "but",
+   "start": 13.061,
+   "end": 13.189
+  },
+  {
+   "text": "no",
+   "start": 13.235,
+   "end": 13.328
+  },
+  {
+   "text": "offers?",
+   "start": 13.421,
+   "end": 14.002
+  },
+  {
+   "text": "It's",
+   "start": 14.187,
+   "end": 14.408
+  },
+  {
+   "text": "how",
+   "start": 14.443,
+   "end": 14.571
+  },
+  {
+   "text": "you",
+   "start": 14.64,
+   "end": 14.722
+  },
+  {
+   "text": "interview.",
+   "start": 14.814,
+   "end": 15.383
+  },
+  {
+   "text": "Your",
+   "start": 15.546,
+   "end": 15.708
+  },
+  {
+   "text": "numbers",
+   "start": 15.755,
+   "end": 16.033
+  },
+  {
+   "text": "tell",
+   "start": 16.068,
+   "end": 16.219
+  },
+  {
+   "text": "you",
+   "start": 16.277,
+   "end": 16.347
+  },
+  {
+   "text": "which",
+   "start": 16.417,
+   "end": 16.614
+  },
+  {
+   "text": "type",
+   "start": 16.66,
+   "end": 16.916
+  },
+  {
+   "text": "you",
+   "start": 16.951,
+   "end": 17.032
+  },
+  {
+   "text": "really",
+   "start": 17.102,
+   "end": 17.334
+  },
+  {
+   "text": "are.",
+   "start": 17.392,
+   "end": 17.926
+  }
+ ]
+}

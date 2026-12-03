@@ -1,0 +1,271 @@
+{
+ "clip": "11",
+ "title": "A week you can copy",
+ "audio": "11_a-week-you-can-copy.mp3",
+ "text": "So here's a week you can copy. Monday, do your type's quest. Tuesday to Thursday, send your applications plus two messages a day to real people. Friday, check your numbers and adjust. Busy week? Just do your quest and the two messages a day. That's about twenty minutes a day.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "free (non-commercial draft)",
+ "recorded": "2026-12-03",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "So",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "text": "here's",
+   "start": 0.232,
+   "end": 0.441
+  },
+  {
+   "text": "a",
+   "start": 0.476,
+   "end": 0.499
+  },
+  {
+   "text": "week",
+   "start": 0.546,
+   "end": 0.697
+  },
+  {
+   "text": "you",
+   "start": 0.731,
+   "end": 0.801
+  },
+  {
+   "text": "can",
+   "start": 0.848,
+   "end": 0.952
+  },
+  {
+   "text": "copy.",
+   "start": 0.998,
+   "end": 1.544
+  },
+  {
+   "text": "Monday,",
+   "start": 1.765,
+   "end": 2.241
+  },
+  {
+   "text": "do",
+   "start": 2.334,
+   "end": 2.438
+  },
+  {
+   "text": "your",
+   "start": 2.508,
+   "end": 2.612
+  },
+  {
+   "text": "type's",
+   "start": 2.647,
+   "end": 2.891
+  },
+  {
+   "text": "quest.",
+   "start": 2.937,
+   "end": 3.471
+  },
+  {
+   "text": "Tuesday",
+   "start": 3.657,
+   "end": 4.098
+  },
+  {
+   "text": "to",
+   "start": 4.145,
+   "end": 4.203
+  },
+  {
+   "text": "Thursday,",
+   "start": 4.261,
+   "end": 4.865
+  },
+  {
+   "text": "send",
+   "start": 4.957,
+   "end": 5.166
+  },
+  {
+   "text": "your",
+   "start": 5.213,
+   "end": 5.329
+  },
+  {
+   "text": "applications",
+   "start": 5.375,
+   "end": 5.968
+  },
+  {
+   "text": "plus",
+   "start": 6.026,
+   "end": 6.258
+  },
+  {
+   "text": "two",
+   "start": 6.327,
+   "end": 6.455
+  },
+  {
+   "text": "messages",
+   "start": 6.513,
+   "end": 6.943
+  },
+  {
+   "text": "a",
+   "start": 6.989,
+   "end": 7.012
+  },
+  {
+   "text": "day",
+   "start": 7.07,
+   "end": 7.291
+  },
+  {
+   "text": "to",
+   "start": 7.361,
+   "end": 7.43
+  },
+  {
+   "text": "real",
+   "start": 7.523,
+   "end": 7.709
+  },
+  {
+   "text": "people.",
+   "start": 7.767,
+   "end": 8.243
+  },
+  {
+   "text": "Friday,",
+   "start": 8.429,
+   "end": 8.963
+  },
+  {
+   "text": "check",
+   "start": 9.033,
+   "end": 9.253
+  },
+  {
+   "text": "your",
+   "start": 9.3,
+   "end": 9.392
+  },
+  {
+   "text": "numbers",
+   "start": 9.439,
+   "end": 9.822
+  },
+  {
+   "text": "and",
+   "start": 9.868,
+   "end": 10.019
+  },
+  {
+   "text": "adjust.",
+   "start": 10.077,
+   "end": 10.704
+  },
+  {
+   "text": "Busy",
+   "start": 10.925,
+   "end": 11.169
+  },
+  {
+   "text": "week?",
+   "start": 11.227,
+   "end": 11.656
+  },
+  {
+   "text": "Just",
+   "start": 11.877,
+   "end": 12.098
+  },
+  {
+   "text": "do",
+   "start": 12.144,
+   "end": 12.225
+  },
+  {
+   "text": "your",
+   "start": 12.295,
+   "end": 12.399
+  },
+  {
+   "text": "quest",
+   "start": 12.446,
+   "end": 12.748
+  },
+  {
+   "text": "and",
+   "start": 12.806,
+   "end": 12.899
+  },
+  {
+   "text": "the",
+   "start": 12.934,
+   "end": 13.003
+  },
+  {
+   "text": "two",
+   "start": 13.026,
+   "end": 13.154
+  },
+  {
+   "text": "messages",
+   "start": 13.224,
+   "end": 13.665
+  },
+  {
+   "text": "a",
+   "start": 13.711,
+   "end": 13.746
+  },
+  {
+   "text": "day.",
+   "start": 13.804,
+   "end": 14.199
+  },
+  {
+   "text": "That's",
+   "start": 14.303,
+   "end": 14.547
+  },
+  {
+   "text": "about",
+   "start": 14.571,
+   "end": 14.768
+  },
+  {
+   "text": "twenty",
+   "start": 14.803,
+   "end": 15.058
+  },
+  {
+   "text": "minutes",
+   "start": 15.093,
+   "end": 15.348
+  },
+  {
+   "text": "a",
+   "start": 15.383,
+   "end": 15.406
+  },
+  {
+   "text": "day.",
+   "start": 15.464,
+   "end": 16.022
+  }
+ ]
+}

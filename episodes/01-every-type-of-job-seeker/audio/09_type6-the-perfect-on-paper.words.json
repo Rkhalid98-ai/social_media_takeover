@@ -1,0 +1,681 @@
+{
+ "clip": "09",
+ "title": "Type 6: The Perfect-on-Paper",
+ "audio": "09_type6-the-perfect-on-paper.mp3",
+ "text": "Now, remember how I said the hardest type looks perfect on paper? This is it. Type six, the Perfect-on-Paper. Great experience, clean resume, the right skills, and almost no callbacks. It's the hardest because nothing looks broken. Usually, you're just invisible. Your resume says \"Client Success Lead\" when every posting says \"Account Manager,\" so you never show up when they search. Jobscan, a resume software company, found that applicants whose resume used the exact job title from the posting got about ten times the interview rate. That's a link, not a guarantee, but it costs you nothing. So mirror the title and the top keywords from each posting, as long as they're true for you. Your quest this week: put the exact title you're applying for at the top of your resume.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "free (non-commercial draft)",
+ "recorded": "2026-12-03",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "Now,",
+   "start": 0.0,
+   "end": 0.499
+  },
+  {
+   "text": "remember",
+   "start": 0.848,
+   "end": 1.149
+  },
+  {
+   "text": "how",
+   "start": 1.196,
+   "end": 1.277
+  },
+  {
+   "text": "I",
+   "start": 1.335,
+   "end": 1.358
+  },
+  {
+   "text": "said",
+   "start": 1.451,
+   "end": 1.73
+  },
+  {
+   "text": "the",
+   "start": 1.834,
+   "end": 1.962
+  },
+  {
+   "text": "hardest",
+   "start": 2.032,
+   "end": 2.345
+  },
+  {
+   "text": "type",
+   "start": 2.38,
+   "end": 2.682
+  },
+  {
+   "text": "looks",
+   "start": 2.752,
+   "end": 2.984
+  },
+  {
+   "text": "perfect",
+   "start": 3.042,
+   "end": 3.355
+  },
+  {
+   "text": "on",
+   "start": 3.402,
+   "end": 3.471
+  },
+  {
+   "text": "paper?",
+   "start": 3.529,
+   "end": 4.029
+  },
+  {
+   "text": "This",
+   "start": 4.296,
+   "end": 4.481
+  },
+  {
+   "text": "is",
+   "start": 4.54,
+   "end": 4.621
+  },
+  {
+   "text": "it.",
+   "start": 4.679,
+   "end": 5.062
+  },
+  {
+   "text": "Type",
+   "start": 5.329,
+   "end": 5.608
+  },
+  {
+   "text": "six,",
+   "start": 5.642,
+   "end": 6.165
+  },
+  {
+   "text": "the",
+   "start": 6.258,
+   "end": 6.351
+  },
+  {
+   "text": "Perfect-on-Paper.",
+   "start": 6.409,
+   "end": 7.465
+  },
+  {
+   "text": "Great",
+   "start": 7.732,
+   "end": 7.953
+  },
+  {
+   "text": "experience,",
+   "start": 7.999,
+   "end": 8.684
+  },
+  {
+   "text": "clean",
+   "start": 8.812,
+   "end": 9.067
+  },
+  {
+   "text": "resume,",
+   "start": 9.137,
+   "end": 9.694
+  },
+  {
+   "text": "the",
+   "start": 9.752,
+   "end": 9.857
+  },
+  {
+   "text": "right",
+   "start": 9.915,
+   "end": 10.089
+  },
+  {
+   "text": "skills,",
+   "start": 10.136,
+   "end": 10.553
+  },
+  {
+   "text": "and",
+   "start": 10.588,
+   "end": 10.704
+  },
+  {
+   "text": "almost",
+   "start": 10.762,
+   "end": 11.076
+  },
+  {
+   "text": "no",
+   "start": 11.262,
+   "end": 11.447
+  },
+  {
+   "text": "callbacks.",
+   "start": 11.517,
+   "end": 12.26
+  },
+  {
+   "text": "It's",
+   "start": 12.527,
+   "end": 12.736
+  },
+  {
+   "text": "the",
+   "start": 12.783,
+   "end": 12.852
+  },
+  {
+   "text": "hardest",
+   "start": 12.91,
+   "end": 13.363
+  },
+  {
+   "text": "because",
+   "start": 13.456,
+   "end": 13.746
+  },
+  {
+   "text": "nothing",
+   "start": 13.804,
+   "end": 14.106
+  },
+  {
+   "text": "looks",
+   "start": 14.153,
+   "end": 14.338
+  },
+  {
+   "text": "broken.",
+   "start": 14.373,
+   "end": 14.895
+  },
+  {
+   "text": "Usually,",
+   "start": 15.197,
+   "end": 15.766
+  },
+  {
+   "text": "you're",
+   "start": 15.859,
+   "end": 16.044
+  },
+  {
+   "text": "just",
+   "start": 16.091,
+   "end": 16.288
+  },
+  {
+   "text": "invisible.",
+   "start": 16.335,
+   "end": 16.927
+  },
+  {
+   "text": "Your",
+   "start": 17.403,
+   "end": 17.565
+  },
+  {
+   "text": "resume",
+   "start": 17.6,
+   "end": 17.96
+  },
+  {
+   "text": "says",
+   "start": 18.007,
+   "end": 18.239
+  },
+  {
+   "text": "\"Client",
+   "start": 18.401,
+   "end": 18.993
+  },
+  {
+   "text": "Success",
+   "start": 19.051,
+   "end": 19.435
+  },
+  {
+   "text": "Lead\"",
+   "start": 19.493,
+   "end": 19.887
+  },
+  {
+   "text": "when",
+   "start": 19.934,
+   "end": 20.12
+  },
+  {
+   "text": "every",
+   "start": 20.212,
+   "end": 20.503
+  },
+  {
+   "text": "posting",
+   "start": 20.561,
+   "end": 20.932
+  },
+  {
+   "text": "says",
+   "start": 20.99,
+   "end": 21.269
+  },
+  {
+   "text": "\"Account",
+   "start": 21.455,
+   "end": 21.896
+  },
+  {
+   "text": "Manager,\"",
+   "start": 21.942,
+   "end": 22.488
+  },
+  {
+   "text": "so",
+   "start": 22.546,
+   "end": 22.662
+  },
+  {
+   "text": "you",
+   "start": 22.72,
+   "end": 22.79
+  },
+  {
+   "text": "never",
+   "start": 22.883,
+   "end": 23.08
+  },
+  {
+   "text": "show",
+   "start": 23.138,
+   "end": 23.312
+  },
+  {
+   "text": "up",
+   "start": 23.37,
+   "end": 23.475
+  },
+  {
+   "text": "when",
+   "start": 23.521,
+   "end": 23.637
+  },
+  {
+   "text": "they",
+   "start": 23.661,
+   "end": 23.765
+  },
+  {
+   "text": "search.",
+   "start": 23.823,
+   "end": 24.322
+  },
+  {
+   "text": "Jobscan,",
+   "start": 24.973,
+   "end": 25.681
+  },
+  {
+   "text": "a",
+   "start": 25.727,
+   "end": 25.774
+  },
+  {
+   "text": "resume",
+   "start": 25.867,
+   "end": 26.203
+  },
+  {
+   "text": "software",
+   "start": 26.25,
+   "end": 26.656
+  },
+  {
+   "text": "company,",
+   "start": 26.691,
+   "end": 27.19
+  },
+  {
+   "text": "found",
+   "start": 27.283,
+   "end": 27.492
+  },
+  {
+   "text": "that",
+   "start": 27.527,
+   "end": 27.643
+  },
+  {
+   "text": "applicants",
+   "start": 27.713,
+   "end": 28.212
+  },
+  {
+   "text": "whose",
+   "start": 28.235,
+   "end": 28.409
+  },
+  {
+   "text": "resume",
+   "start": 28.455,
+   "end": 28.873
+  },
+  {
+   "text": "used",
+   "start": 28.943,
+   "end": 29.152
+  },
+  {
+   "text": "the",
+   "start": 29.175,
+   "end": 29.256
+  },
+  {
+   "text": "exact",
+   "start": 29.314,
+   "end": 29.721
+  },
+  {
+   "text": "job",
+   "start": 29.779,
+   "end": 30.023
+  },
+  {
+   "text": "title",
+   "start": 30.081,
+   "end": 30.348
+  },
+  {
+   "text": "from",
+   "start": 30.371,
+   "end": 30.475
+  },
+  {
+   "text": "the",
+   "start": 30.51,
+   "end": 30.58
+  },
+  {
+   "text": "posting",
+   "start": 30.615,
+   "end": 31.021
+  },
+  {
+   "text": "got",
+   "start": 31.16,
+   "end": 31.358
+  },
+  {
+   "text": "about",
+   "start": 31.393,
+   "end": 31.578
+  },
+  {
+   "text": "ten",
+   "start": 31.625,
+   "end": 31.845
+  },
+  {
+   "text": "times",
+   "start": 31.915,
+   "end": 32.217
+  },
+  {
+   "text": "the",
+   "start": 32.252,
+   "end": 32.321
+  },
+  {
+   "text": "interview",
+   "start": 32.368,
+   "end": 32.646
+  },
+  {
+   "text": "rate.",
+   "start": 32.693,
+   "end": 33.018
+  },
+  {
+   "text": "That's",
+   "start": 33.088,
+   "end": 33.378
+  },
+  {
+   "text": "a",
+   "start": 33.413,
+   "end": 33.436
+  },
+  {
+   "text": "link,",
+   "start": 33.506,
+   "end": 33.877
+  },
+  {
+   "text": "not",
+   "start": 34.005,
+   "end": 34.167
+  },
+  {
+   "text": "a",
+   "start": 34.202,
+   "end": 34.225
+  },
+  {
+   "text": "guarantee,",
+   "start": 34.272,
+   "end": 34.876
+  },
+  {
+   "text": "but",
+   "start": 34.922,
+   "end": 35.061
+  },
+  {
+   "text": "it",
+   "start": 35.096,
+   "end": 35.154
+  },
+  {
+   "text": "costs",
+   "start": 35.201,
+   "end": 35.479
+  },
+  {
+   "text": "you",
+   "start": 35.514,
+   "end": 35.595
+  },
+  {
+   "text": "nothing.",
+   "start": 35.665,
+   "end": 36.106
+  },
+  {
+   "text": "So",
+   "start": 36.292,
+   "end": 36.478
+  },
+  {
+   "text": "mirror",
+   "start": 36.605,
+   "end": 36.884
+  },
+  {
+   "text": "the",
+   "start": 36.931,
+   "end": 37.0
+  },
+  {
+   "text": "title",
+   "start": 37.047,
+   "end": 37.488
+  },
+  {
+   "text": "and",
+   "start": 37.511,
+   "end": 37.662
+  },
+  {
+   "text": "the",
+   "start": 37.708,
+   "end": 37.778
+  },
+  {
+   "text": "top",
+   "start": 37.813,
+   "end": 38.045
+  },
+  {
+   "text": "keywords",
+   "start": 38.115,
+   "end": 38.533
+  },
+  {
+   "text": "from",
+   "start": 38.556,
+   "end": 38.672
+  },
+  {
+   "text": "each",
+   "start": 38.765,
+   "end": 38.962
+  },
+  {
+   "text": "posting,",
+   "start": 39.02,
+   "end": 39.554
+  },
+  {
+   "text": "as",
+   "start": 39.601,
+   "end": 39.775
+  },
+  {
+   "text": "long",
+   "start": 39.868,
+   "end": 40.088
+  },
+  {
+   "text": "as",
+   "start": 40.135,
+   "end": 40.205
+  },
+  {
+   "text": "they're",
+   "start": 40.239,
+   "end": 40.425
+  },
+  {
+   "text": "true",
+   "start": 40.448,
+   "end": 40.657
+  },
+  {
+   "text": "for",
+   "start": 40.692,
+   "end": 40.797
+  },
+  {
+   "text": "you.",
+   "start": 40.866,
+   "end": 41.25
+  },
+  {
+   "text": "Your",
+   "start": 41.412,
+   "end": 41.609
+  },
+  {
+   "text": "quest",
+   "start": 41.679,
+   "end": 41.958
+  },
+  {
+   "text": "this",
+   "start": 42.004,
+   "end": 42.143
+  },
+  {
+   "text": "week:",
+   "start": 42.202,
+   "end": 42.515
+  },
+  {
+   "text": "put",
+   "start": 42.561,
+   "end": 42.747
+  },
+  {
+   "text": "the",
+   "start": 42.794,
+   "end": 42.863
+  },
+  {
+   "text": "exact",
+   "start": 42.956,
+   "end": 43.351
+  },
+  {
+   "text": "title",
+   "start": 43.386,
+   "end": 43.688
+  },
+  {
+   "text": "you're",
+   "start": 43.722,
+   "end": 43.873
+  },
+  {
+   "text": "applying",
+   "start": 43.897,
+   "end": 44.257
+  },
+  {
+   "text": "for",
+   "start": 44.303,
+   "end": 44.442
+  },
+  {
+   "text": "at",
+   "start": 44.489,
+   "end": 44.547
+  },
+  {
+   "text": "the",
+   "start": 44.582,
+   "end": 44.651
+  },
+  {
+   "text": "top",
+   "start": 44.698,
+   "end": 44.93
+  },
+  {
+   "text": "of",
+   "start": 44.976,
+   "end": 45.023
+  },
+  {
+   "text": "your",
+   "start": 45.081,
+   "end": 45.185
+  },
+  {
+   "text": "resume.",
+   "start": 45.243,
+   "end": 45.882
+  }
+ ]
+}

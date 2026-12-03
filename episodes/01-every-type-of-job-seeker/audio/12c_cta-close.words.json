@@ -1,0 +1,156 @@
+{
+ "clip": "12c",
+ "title": "CTA close",
+ "audio": "12c_cta-close.mp3",
+ "text": "Comment which type you are, and follow so you catch the next episode, where we take on the first boss: the seven-second scan. Your arc starts now.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "free (non-commercial draft)",
+ "recorded": "2026-12-03",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "Comment",
+   "start": 0.0,
+   "end": 0.406
+  },
+  {
+   "text": "which",
+   "start": 0.464,
+   "end": 0.662
+  },
+  {
+   "text": "type",
+   "start": 0.708,
+   "end": 0.94
+  },
+  {
+   "text": "you",
+   "start": 0.975,
+   "end": 1.057
+  },
+  {
+   "text": "are,",
+   "start": 1.184,
+   "end": 1.509
+  },
+  {
+   "text": "and",
+   "start": 1.579,
+   "end": 1.718
+  },
+  {
+   "text": "follow",
+   "start": 1.811,
+   "end": 2.136
+  },
+  {
+   "text": "so",
+   "start": 2.206,
+   "end": 2.299
+  },
+  {
+   "text": "you",
+   "start": 2.357,
+   "end": 2.426
+  },
+  {
+   "text": "catch",
+   "start": 2.496,
+   "end": 2.728
+  },
+  {
+   "text": "the",
+   "start": 2.786,
+   "end": 2.856
+  },
+  {
+   "text": "next",
+   "start": 2.902,
+   "end": 3.1
+  },
+  {
+   "text": "episode,",
+   "start": 3.146,
+   "end": 3.715
+  },
+  {
+   "text": "where",
+   "start": 3.75,
+   "end": 3.936
+  },
+  {
+   "text": "we",
+   "start": 3.971,
+   "end": 4.052
+  },
+  {
+   "text": "take",
+   "start": 4.11,
+   "end": 4.296
+  },
+  {
+   "text": "on",
+   "start": 4.342,
+   "end": 4.423
+  },
+  {
+   "text": "the",
+   "start": 4.47,
+   "end": 4.54
+  },
+  {
+   "text": "first",
+   "start": 4.574,
+   "end": 4.795
+  },
+  {
+   "text": "boss:",
+   "start": 4.841,
+   "end": 5.329
+  },
+  {
+   "text": "the",
+   "start": 5.468,
+   "end": 5.573
+  },
+  {
+   "text": "seven-second",
+   "start": 5.619,
+   "end": 6.235
+  },
+  {
+   "text": "scan.",
+   "start": 6.281,
+   "end": 6.815
+  },
+  {
+   "text": "Your",
+   "start": 6.943,
+   "end": 7.117
+  },
+  {
+   "text": "arc",
+   "start": 7.175,
+   "end": 7.384
+  },
+  {
+   "text": "starts",
+   "start": 7.43,
+   "end": 7.755
+  },
+  {
+   "text": "now.",
+   "start": 7.814,
+   "end": 8.359
+  }
+ ]
+}

@@ -17,7 +17,7 @@ character bible ─► art (ChatGPT) ─► review ─► cutouts ────�
 | 2 | Character design | ✅ [brand/characters/hiro.md](brand/characters/hiro.md), [brand/style.md](brand/style.md) |
 | 3 | Character art | ✅ master sheet + 9 assets + cutouts in [brand/characters/hiro/](brand/characters/hiro/) |
 | 4 | Narration text | ✅ [narration.md](episodes/01-every-type-of-job-seeker/narration.md): 12 clips now, 2 later |
-| 5 | Voice | 🔶 clip 01 recorded as take 1 ([measurements](brand/voice.md)); voice not finalized; 11 clips to go ([Run 4](prompts/claude-in-chrome/04-episode-1-voiceover.md)) |
+| 5 | Voice | ✅ draft: all 12 no-plug clips recorded by Claude Code through the ElevenLabs plugin (voice "hiro scripts", speed 0.93; [measurements](brand/voice.md#episode-1-measurements-final-takes-2026-12-03)), 5:24, 189 words per minute, with word timestamps. **Recorded on the Free plan: re-record on a paid plan before publishing.** |
 | 6 | Animatic | 🔶 hook done: [hook_animatic_v1.mp4](episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1.mp4) ([key frames](episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1_stills.png)) |
 | 7 | Rough cut (whole episode) | ⬜ extend the renderer to sections 2–12 once the clips exist. Steps 5–9 are bundled in the next-session prompt: [prompts/next-session/01-finish-episode-1.md](prompts/next-session/01-finish-episode-1.md) |
 | 8 | Polish | ⬜ music, sound effects, loudness about −14 LUFS, exact caption timing |

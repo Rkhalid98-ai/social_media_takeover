@@ -30,6 +30,12 @@ Newest last. Each entry: what was decided, why, and where the details live. Open
 
 | 20 | Default image model: **gpt-image-2.6-sunburst**, with gpt-image-2 as the fallback | In the side-by-side test both matched Hiro; Sunburst gives transparent backgrounds natively (no cutout step) with about 4× fewer output tokens. One model per episode. | [comparison](brand/characters/hiro/tests/model_comparison_2026-12-03.png) |
 
+| 21 | **Narrator: "hiro scripts", Multilingual v2, speed 0.93**, stability 0.5, similarity 0.75, style 0, speaker boost on | The owner picked it from two clip 01 auditions: speed 0.93 gave 211 words per minute with real pauses, close to the 205 hook target; 1.00 gave 228 with almost none. Episode 1 overall came out at 189 (target 188). | [voice.md](brand/voice.md#the-chosen-voice) |
+| 22 | **Episode 1 narration recorded on the Free plan as a draft** | The owner's choice, so the episode could be finished now. Free-plan audio isn't licensed for commercial use, and upgrading later doesn't license it, so the clips get re-recorded on a paid plan (same flow, same settings, about 5,730 credits) before publishing. | [voice.md](brand/voice.md#the-chosen-voice) |
+| 23 | **"No-plug" Episode 1**: clips 06 and 12b skipped; the CTA says only "the link is in our bio", on screen and in the caption, with no new narration | The service isn't defined, and we don't invent service details. Adding a narrated line would change the script and need its own recording; the on-screen line can be swapped once the service exists. | [script.md](episodes/01-every-type-of-job-seeker/script.md) |
+| 24 | **Word timestamps come from the speech call itself**, not a separate speech-to-text pass | ElevenLabs returns per-word alignment with every generation: exact for that audio, and free. Saved as `<clip>.words.json` next to each clip. | [tools/narration_qc.py](tools/narration_qc.py) |
+| 25 | **Voice QC rule:** flag a clip if its pace is more than 8% off target, a sentence pause is under 0.12 s or over 0.9 s, or a peak is above −1 dBFS; re-record a flagged clip once and keep whichever take measures better | Takes vary about ±10% in pace at identical settings, so one retry fixes most problems without chasing perfection. Episode 1: 5 flagged, 3 fixed by the retry, 2 kept as take 1 (09 at −8%, 12a at +11%, both close). | [voice.md](brand/voice.md#episode-1-measurements-final-takes-2026-12-03) |
+
 ## Still open
 
 | Decision | Blocks |
@@ -37,5 +43,5 @@ Newest last. Each entry: what was decided, why, and where the details live. Open
 | How the service works, its free offer and its name | The product plug (clips 06 and 12b), CTA, landing page, caption |
 | The page's name and handle | Covers, bio, channels |
 | Hiro's final name ("Hiro" is also the *Big Hero 6* lead) | Trademark check, captions that mention him |
-| The final narrator voice and speed (take 1 is 224 words per minute; maybe speed 0.93) | Recording the rest of Episode 1 |
+| Upgrading ElevenLabs to a paid plan (Starter or higher) and re-recording Episode 1's narration | Publishing Episode 1 commercially |
 | Whether to launch before the service is live (a waitlist?) | Launch date |

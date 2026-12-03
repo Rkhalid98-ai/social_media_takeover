@@ -1,0 +1,641 @@
+{
+ "clip": "05",
+ "title": "Type 3: The Laid-Off Pro",
+ "audio": "05_type3-the-laid-off-pro.mp3",
+ "text": "Type three, the Laid-Off Pro. You were doing good work, and then the company cut your team. You've got real experience, but you haven't job hunted in years. The big thing here is speed. Researchers sent about twelve thousand fake resumes to real job postings, and the longer a resume showed someone out of work, the fewer callbacks it got, with most of that drop in the first eight months. So start now, before you feel ready. Tell your old coworkers first, because they already know your work. And explain the layoff in one calm sentence: \"My team was cut in a restructuring. Here's what I built before that.\" Your quest this week: send that sentence to ten people from your last two jobs.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "free (non-commercial draft)",
+ "recorded": "2026-12-03",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "Type",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "text": "three,",
+   "start": 0.348,
+   "end": 0.813
+  },
+  {
+   "text": "the",
+   "start": 0.94,
+   "end": 1.057
+  },
+  {
+   "text": "Laid-Off",
+   "start": 1.126,
+   "end": 1.486
+  },
+  {
+   "text": "Pro.",
+   "start": 1.556,
+   "end": 2.09
+  },
+  {
+   "text": "You",
+   "start": 2.74,
+   "end": 2.868
+  },
+  {
+   "text": "were",
+   "start": 2.902,
+   "end": 3.019
+  },
+  {
+   "text": "doing",
+   "start": 3.042,
+   "end": 3.239
+  },
+  {
+   "text": "good",
+   "start": 3.286,
+   "end": 3.448
+  },
+  {
+   "text": "work,",
+   "start": 3.495,
+   "end": 3.982
+  },
+  {
+   "text": "and",
+   "start": 4.087,
+   "end": 4.238
+  },
+  {
+   "text": "then",
+   "start": 4.284,
+   "end": 4.412
+  },
+  {
+   "text": "the",
+   "start": 4.458,
+   "end": 4.528
+  },
+  {
+   "text": "company",
+   "start": 4.574,
+   "end": 4.876
+  },
+  {
+   "text": "cut",
+   "start": 4.923,
+   "end": 5.062
+  },
+  {
+   "text": "your",
+   "start": 5.108,
+   "end": 5.201
+  },
+  {
+   "text": "team.",
+   "start": 5.248,
+   "end": 5.712
+  },
+  {
+   "text": "You've",
+   "start": 6.188,
+   "end": 6.409
+  },
+  {
+   "text": "got",
+   "start": 6.432,
+   "end": 6.583
+  },
+  {
+   "text": "real",
+   "start": 6.641,
+   "end": 6.803
+  },
+  {
+   "text": "experience,",
+   "start": 6.861,
+   "end": 7.605
+  },
+  {
+   "text": "but",
+   "start": 7.697,
+   "end": 7.837
+  },
+  {
+   "text": "you",
+   "start": 7.86,
+   "end": 7.93
+  },
+  {
+   "text": "haven't",
+   "start": 7.988,
+   "end": 8.22
+  },
+  {
+   "text": "job",
+   "start": 8.266,
+   "end": 8.522
+  },
+  {
+   "text": "hunted",
+   "start": 8.58,
+   "end": 8.835
+  },
+  {
+   "text": "in",
+   "start": 8.87,
+   "end": 8.928
+  },
+  {
+   "text": "years.",
+   "start": 8.998,
+   "end": 9.509
+  },
+  {
+   "text": "The",
+   "start": 9.985,
+   "end": 10.101
+  },
+  {
+   "text": "big",
+   "start": 10.147,
+   "end": 10.286
+  },
+  {
+   "text": "thing",
+   "start": 10.333,
+   "end": 10.507
+  },
+  {
+   "text": "here",
+   "start": 10.577,
+   "end": 10.797
+  },
+  {
+   "text": "is",
+   "start": 10.867,
+   "end": 11.029
+  },
+  {
+   "text": "speed.",
+   "start": 11.088,
+   "end": 11.703
+  },
+  {
+   "text": "Researchers",
+   "start": 12.179,
+   "end": 12.713
+  },
+  {
+   "text": "sent",
+   "start": 12.748,
+   "end": 12.934
+  },
+  {
+   "text": "about",
+   "start": 12.968,
+   "end": 13.177
+  },
+  {
+   "text": "twelve",
+   "start": 13.212,
+   "end": 13.491
+  },
+  {
+   "text": "thousand",
+   "start": 13.526,
+   "end": 13.874
+  },
+  {
+   "text": "fake",
+   "start": 13.932,
+   "end": 14.176
+  },
+  {
+   "text": "resumes",
+   "start": 14.211,
+   "end": 14.698
+  },
+  {
+   "text": "to",
+   "start": 14.756,
+   "end": 14.826
+  },
+  {
+   "text": "real",
+   "start": 14.931,
+   "end": 15.105
+  },
+  {
+   "text": "job",
+   "start": 15.174,
+   "end": 15.383
+  },
+  {
+   "text": "postings,",
+   "start": 15.43,
+   "end": 15.999
+  },
+  {
+   "text": "and",
+   "start": 16.022,
+   "end": 16.138
+  },
+  {
+   "text": "the",
+   "start": 16.184,
+   "end": 16.254
+  },
+  {
+   "text": "longer",
+   "start": 16.301,
+   "end": 16.602
+  },
+  {
+   "text": "a",
+   "start": 16.66,
+   "end": 16.684
+  },
+  {
+   "text": "resume",
+   "start": 16.753,
+   "end": 17.218
+  },
+  {
+   "text": "showed",
+   "start": 17.264,
+   "end": 17.508
+  },
+  {
+   "text": "someone",
+   "start": 17.566,
+   "end": 17.845
+  },
+  {
+   "text": "out",
+   "start": 17.868,
+   "end": 17.961
+  },
+  {
+   "text": "of",
+   "start": 17.996,
+   "end": 18.042
+  },
+  {
+   "text": "work,",
+   "start": 18.1,
+   "end": 18.402
+  },
+  {
+   "text": "the",
+   "start": 18.437,
+   "end": 18.53
+  },
+  {
+   "text": "fewer",
+   "start": 18.588,
+   "end": 18.808
+  },
+  {
+   "text": "callbacks",
+   "start": 18.878,
+   "end": 19.284
+  },
+  {
+   "text": "it",
+   "start": 19.319,
+   "end": 19.389
+  },
+  {
+   "text": "got,",
+   "start": 19.435,
+   "end": 19.702
+  },
+  {
+   "text": "with",
+   "start": 19.725,
+   "end": 19.865
+  },
+  {
+   "text": "most",
+   "start": 19.923,
+   "end": 20.097
+  },
+  {
+   "text": "of",
+   "start": 20.132,
+   "end": 20.178
+  },
+  {
+   "text": "that",
+   "start": 20.213,
+   "end": 20.341
+  },
+  {
+   "text": "drop",
+   "start": 20.387,
+   "end": 20.608
+  },
+  {
+   "text": "in",
+   "start": 20.654,
+   "end": 20.712
+  },
+  {
+   "text": "the",
+   "start": 20.747,
+   "end": 20.817
+  },
+  {
+   "text": "first",
+   "start": 20.863,
+   "end": 21.084
+  },
+  {
+   "text": "eight",
+   "start": 21.119,
+   "end": 21.27
+  },
+  {
+   "text": "months.",
+   "start": 21.304,
+   "end": 21.804
+  },
+  {
+   "text": "So",
+   "start": 22.28,
+   "end": 22.593
+  },
+  {
+   "text": "start",
+   "start": 22.814,
+   "end": 23.104
+  },
+  {
+   "text": "now,",
+   "start": 23.15,
+   "end": 23.51
+  },
+  {
+   "text": "before",
+   "start": 23.673,
+   "end": 23.952
+  },
+  {
+   "text": "you",
+   "start": 23.986,
+   "end": 24.056
+  },
+  {
+   "text": "feel",
+   "start": 24.102,
+   "end": 24.265
+  },
+  {
+   "text": "ready.",
+   "start": 24.323,
+   "end": 24.787
+  },
+  {
+   "text": "Tell",
+   "start": 25.194,
+   "end": 25.368
+  },
+  {
+   "text": "your",
+   "start": 25.414,
+   "end": 25.519
+  },
+  {
+   "text": "old",
+   "start": 25.565,
+   "end": 25.681
+  },
+  {
+   "text": "coworkers",
+   "start": 25.739,
+   "end": 26.239
+  },
+  {
+   "text": "first,",
+   "start": 26.285,
+   "end": 26.761
+  },
+  {
+   "text": "because",
+   "start": 26.831,
+   "end": 27.133
+  },
+  {
+   "text": "they",
+   "start": 27.156,
+   "end": 27.272
+  },
+  {
+   "text": "already",
+   "start": 27.319,
+   "end": 27.586
+  },
+  {
+   "text": "know",
+   "start": 27.621,
+   "end": 27.748
+  },
+  {
+   "text": "your",
+   "start": 27.806,
+   "end": 27.911
+  },
+  {
+   "text": "work.",
+   "start": 27.957,
+   "end": 28.34
+  },
+  {
+   "text": "And",
+   "start": 28.433,
+   "end": 28.573
+  },
+  {
+   "text": "explain",
+   "start": 28.631,
+   "end": 29.014
+  },
+  {
+   "text": "the",
+   "start": 29.06,
+   "end": 29.13
+  },
+  {
+   "text": "layoff",
+   "start": 29.176,
+   "end": 29.559
+  },
+  {
+   "text": "in",
+   "start": 29.618,
+   "end": 29.699
+  },
+  {
+   "text": "one",
+   "start": 29.792,
+   "end": 29.989
+  },
+  {
+   "text": "calm",
+   "start": 30.047,
+   "end": 30.326
+  },
+  {
+   "text": "sentence:",
+   "start": 30.395,
+   "end": 30.999
+  },
+  {
+   "text": "\"My",
+   "start": 31.301,
+   "end": 31.545
+  },
+  {
+   "text": "team",
+   "start": 31.603,
+   "end": 31.777
+  },
+  {
+   "text": "was",
+   "start": 31.823,
+   "end": 31.928
+  },
+  {
+   "text": "cut",
+   "start": 31.986,
+   "end": 32.125
+  },
+  {
+   "text": "in",
+   "start": 32.16,
+   "end": 32.207
+  },
+  {
+   "text": "a",
+   "start": 32.253,
+   "end": 32.276
+  },
+  {
+   "text": "restructuring.",
+   "start": 32.334,
+   "end": 33.1
+  },
+  {
+   "text": "Here's",
+   "start": 33.24,
+   "end": 33.46
+  },
+  {
+   "text": "what",
+   "start": 33.484,
+   "end": 33.6
+  },
+  {
+   "text": "I",
+   "start": 33.635,
+   "end": 33.658
+  },
+  {
+   "text": "built",
+   "start": 33.716,
+   "end": 33.878
+  },
+  {
+   "text": "before",
+   "start": 33.925,
+   "end": 34.157
+  },
+  {
+   "text": "that.\"",
+   "start": 34.192,
+   "end": 34.587
+  },
+  {
+   "text": "Your",
+   "start": 34.993,
+   "end": 35.155
+  },
+  {
+   "text": "quest",
+   "start": 35.214,
+   "end": 35.446
+  },
+  {
+   "text": "this",
+   "start": 35.481,
+   "end": 35.62
+  },
+  {
+   "text": "week:",
+   "start": 35.666,
+   "end": 36.061
+  },
+  {
+   "text": "send",
+   "start": 36.247,
+   "end": 36.456
+  },
+  {
+   "text": "that",
+   "start": 36.502,
+   "end": 36.618
+  },
+  {
+   "text": "sentence",
+   "start": 36.676,
+   "end": 37.001
+  },
+  {
+   "text": "to",
+   "start": 37.048,
+   "end": 37.118
+  },
+  {
+   "text": "ten",
+   "start": 37.187,
+   "end": 37.361
+  },
+  {
+   "text": "people",
+   "start": 37.431,
+   "end": 37.721
+  },
+  {
+   "text": "from",
+   "start": 37.768,
+   "end": 37.895
+  },
+  {
+   "text": "your",
+   "start": 37.942,
+   "end": 38.058
+  },
+  {
+   "text": "last",
+   "start": 38.104,
+   "end": 38.325
+  },
+  {
+   "text": "two",
+   "start": 38.348,
+   "end": 38.476
+  },
+  {
+   "text": "jobs.",
+   "start": 38.546,
+   "end": 39.289
+  }
+ ]
+}
