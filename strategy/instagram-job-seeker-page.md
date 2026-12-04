@@ -124,7 +124,7 @@ About 188 words per minute (AnimeGainz's measured pace) → **1,000–1,250 word
 
 ## 6. Production pipeline (per episode)
 
-> **The pipeline actually in use is in [PIPELINE.md](../PIPELINE.md)** (ChatGPT art driven by the browser extension, our own cutout tool, ElevenLabs voice, and a code renderer). The table below is the original Higgsfield-based sketch, kept for reference in case we move to Higgsfield later.
+> **The pipeline actually in use is in [PIPELINE.md](../PIPELINE.md)**, and **characters are animated in code, not with AI video** (decision 50, 2026-12-04). (ChatGPT art driven by the browser extension, our own cutout tool, ElevenLabs voice, and a code renderer). The table below is the original Higgsfield-based sketch, kept for reference in case we move to Higgsfield later.
 
 | Step | Tool | Output |
 |---|---|---|

@@ -34,6 +34,8 @@ An original anime video-game boss monster called The Scan, front view, full body
 - Episode 2 draws it bobbing (`draw_boss`), knocked back on each hit, glitching sideways below 20 HP, and in the corner (`BOSS_AWAY`) while a move is being taught.
 - The HP bar is `kit.hp_bar(hp, chip, title)`, titled "BOSS 1 · THE 7-SECOND SCAN".
 
-## In video (ElevenLabs, Seedance 2.5)
+## In video (ElevenLabs, Seedance 2.5): Episode 2 only
+
+> Retired: future fights animate The Scan in code (bob, knockback, glitch, `boss(hurt=True)`); no AI video (decision 50).
 
 The start frames are composed in code (arena + this cutout), so the design stays exact. V1 (the reveal) and V4 (the shatter) kept it on-model; see [Episode 2's script](../../episodes/02-beat-the-7-second-scan/script.md).

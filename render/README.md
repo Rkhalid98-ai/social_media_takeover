@@ -64,7 +64,13 @@ This is the look approved on 2026-12-03. New scenes should follow it.
 
 **Sound:** `hit`, `slash`, `charge`, `glitch`, `shatter`, `victory`, and `battle_loop_v1.wav` (128 BPM, A minor). `build_mix(..., battle_spans=, limit_db=)`: the battle loop plays under arena time (computed from the scenes), and Episode 2 adds a −3 dBFS limiter because sharp impacts overshoot about 2 dB in the AAC encode (lesson in PIPELINE.md).
 
-**Video clips:** start frames are composed **in code** (arena + cutouts; `episodes/02-…/frames/v*_start.png`), so characters stay exact, then animated by Seedance 2.5 through ElevenLabs. Clips live in `episodes/02-…/video/` (committed; they cost credits). A clip can start mid-way (`video(name, t0, t1, start=1.0)`) to land its best moment on a beat.
+**Video clips (Episode 2 only; retired by decision 50, don't use for new episodes):** start frames were composed **in code** (arena + cutouts; `episodes/02-…/frames/v*_start.png`), so characters stay exact, then animated by Seedance 2.5 through ElevenLabs. Clips live in `episodes/02-…/video/` (committed; they cost credits). A clip can start mid-way (`video(name, t0, t1, start=1.0)`) to land its best moment on a beat.
+
+## Limited animation (2026-12-04)
+
+[motion_demo.py](motion_demo.py) is the reference: Hiro idle → anticipation → smear → strike with afterimages → hair whip → smear back → landing, 6 s rendered in 8 s, $0. Kit: `on_twos`, `mesh_warp` (Pillow MESH transform; no SciPy needed), `wind` (hair sway + body lean + whip, cached per 1/12 s), `smear`, `tinted_ghost`. Rules in [style.md](../brand/style.md#limited-animation-from-episode-3).
+
+**v2 (quality pass):** `alive` (breathing, weight shift, root-to-tip hair, blazer flutter; uses `mesh_warp2` with 2-D displacement), `impact_aa`, `focus_lines_aa`, `aa_beam`, `ground_shadow`, `bloom`, and `HQ` encoder settings. Output: `review/motion/motion_demo_v2.mp4` (6 s in about 35 s on one core).
 
 ## Next
 

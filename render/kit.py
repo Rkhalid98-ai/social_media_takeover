@@ -1119,10 +1119,13 @@ def whip_blur(img, amount):
 class Encoder:
     """Pipes RGB frames into ffmpeg (H.264, yuv420p). Audio is muxed later."""
 
-    def __init__(self, out, crf=18, preset="medium"):
+    def __init__(self, out, crf=18, preset="medium", tune=None):
+        """tune="animation" (x264's setting for flat cartoon art) with crf 16 / preset slow is the HQ setting
+        (from Episode 3); the defaults keep Episodes 1-2 reproducible."""
+        extra = ["-tune", tune] if tune else []
         self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24",
                                    "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", preset,
-                                   "-crf", str(crf), "-pix_fmt", "yuv420p", "-r", str(FPS), str(out)],
+                                   *extra, "-crf", str(crf), "-pix_fmt", "yuv420p", "-r", str(FPS), str(out)],
                                   stdin=subprocess.PIPE)
 
     def write(self, frame):
@@ -1674,3 +1677,225 @@ def scan_path(w=RES_W, h=RES_H):
             pts.append((40 + (w - 80) * reach * k / 13, y))
         pts.append((40, y + 50))
     return tuple(pts)
+
+
+# ---------- limited animation (code-only character motion, no AI video) ----------
+# TV anime moves characters with a few strong key poses, held frames, smear frames between poses, and
+# secondary motion (hair, cloth) on top. These helpers do that with the approved cutouts, for free.
+
+def on_twos(t, fps=12):
+    """Quantize time to anime's 'on twos' (12 drawings a second): snappier, and halves warp renders."""
+    return math.floor(t * fps) / fps
+
+
+def mesh_warp(img, dx_fn, cols=12, rows=24):
+    """Warp img by a horizontal displacement field dx_fn(x, y) (pixels, in img coordinates)."""
+    w, h = img.size
+    cw, ch = w / cols, h / rows
+    mesh = []
+    for j in range(rows):
+        for i in range(cols):
+            x0, y0, x1, y1 = i * cw, j * ch, (i + 1) * cw, (j + 1) * ch
+            box = (int(x0), int(y0), int(x1), int(y1))
+            quad = (x0 - dx_fn(x0, y0), y0, x0 - dx_fn(x0, y1), y1, x1 - dx_fn(x1, y1), y1, x1 - dx_fn(x1, y0), y0)
+            mesh.append((box, quad))
+    return img.transform(img.size, Image.MESH, mesh, Image.BICUBIC)
+
+
+@lru_cache(maxsize=512)
+def wind(name, height, tq, amp=9.0, hair=0.17, lean=4.0, whip=0.0, lit=False):
+    """A character cutout with hair swaying (top `hair` of the figure, strongest at the tips) and a gentle
+    whole-body lean, at quantized time tq. whip > 0 throws the hair back (to the left) after a lunge."""
+    c = rim_lit(name, height) if lit else character(name, height)
+    h = c.height
+    hy = hair * h
+
+    def dx(x, y):
+        k = clamp((hy - y) / hy) ** 1.3                       # 1 at the top of the hair, 0 at the forehead
+        sway = amp * k * math.sin(2 * math.pi * 0.9 * tq - y / 55)
+        flick = 0.35 * amp * k * math.sin(2 * math.pi * 2.3 * tq + x / 40)
+        body = lean * (1 - y / h) * math.sin(2 * math.pi * 0.45 * tq)
+        return sway + flick + body - whip * k
+    pad = int(amp + abs(whip) + lean + 4)
+    big = Image.new("RGBA", (c.width + 2 * pad, h), (0, 0, 0, 0))
+    big.alpha_composite(c, (pad, 0))
+    return mesh_warp(big, lambda x, y: dx(x - pad, y))
+
+
+def smear(img, dx, dy=0, copies=7, fade=0.7):
+    """An anime smear: the drawing moved by (dx, dy) this frame; fading copies trail behind it.
+    Returns (image, (ox, oy)): paste the image so that (ox, oy) lands where img's top-left would."""
+    w, h = img.width + abs(int(dx)), img.height + abs(int(dy))
+    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    fx, fy = max(int(dx), 0), max(int(dy), 0)          # the sharp drawing's top-left in `out`
+    for k in range(copies, 0, -1):
+        f = k / copies
+        out.alpha_composite(faded(img, (1 - f) * fade + 0.05), (int(fx - dx * f), int(fy - dy * f)))
+    out.alpha_composite(img, (fx, fy))
+    return out, (fx, fy)
+
+
+@lru_cache(maxsize=64)
+def tinted_ghost(name, height, color, alpha):
+    """A flat-colored ghost of a cutout, for afterimages."""
+    c = character(name, height)
+    g = Image.new("RGBA", c.size, color + (0,))
+    g.putalpha(c.getchannel("A").point(lambda v: v * alpha // 255))
+    return g
+
+
+
+# ---------- quality pass (from Episode 3): anti-aliasing, grounding, glow, a living idle ----------
+
+HQ = dict(crf=16, preset="slow", tune="animation")   # Encoder(out, **HQ)
+
+
+@lru_cache(None)
+def impact_aa(color, k20, r=300, spikes=14, seed=3):
+    """impact() drawn at 2x and scaled down: smooth edges instead of Pillow's jaggies."""
+    big = impact(color, k20, r * 2, spikes, seed)
+    return big.resize((big.width // 2, big.height // 2), Image.LANCZOS)
+
+
+@lru_cache(None)
+def focus_lines_aa(seed=0, color=(255, 255, 255), alpha=120, cx=960, cy=540, inner=430):
+    """focus_lines() drawn at 2x and scaled down."""
+    import random
+    rnd = random.Random(seed)
+    img = Image.new("RGBA", (W * 2, H * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    R = 2800
+    for i in range(90):
+        a = rnd.uniform(0, 2 * math.pi)
+        r0 = inner * 2 * rnd.uniform(0.9, 1.4)
+        wdt = rnd.uniform(0.004, 0.014)
+        d.polygon([(2 * cx + r0 * math.cos(a), 2 * cy + r0 * 0.62 * math.sin(a)),
+                   (2 * cx + R * math.cos(a - wdt), 2 * cy + R * math.sin(a - wdt)),
+                   (2 * cx + R * math.cos(a + wdt), 2 * cy + R * math.sin(a + wdt))],
+                  fill=color + (int(alpha * rnd.uniform(0.5, 1)),))
+    return img.resize((W, H), Image.LANCZOS)
+
+
+def aa_beam(canvas, p0, p1, color, widths=(40, 20, 8), cap=True):
+    """An energy beam from p0 to p1 (glow, color, white core), drawn at 2x on its bounding box: smooth edges."""
+    pad = max(widths) + 40
+    x0, y0 = min(p0[0], p1[0]) - pad, min(p0[1], p1[1]) - pad
+    x1, y1 = max(p0[0], p1[0]) + pad, max(p0[1], p1[1]) + pad
+    w, h = int(x1 - x0), int(y1 - y0)
+    big = Image.new("RGBA", (w * 2, h * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(big)
+    a = ((p0[0] - x0) * 2, (p0[1] - y0) * 2)
+    b = ((p1[0] - x0) * 2, (p1[1] - y0) * 2)
+    glow = Image.new("RGBA", big.size, (0, 0, 0, 0))
+    ImageDraw.Draw(glow).line((a, b), fill=color + (150,), width=widths[0] * 3)
+    big.alpha_composite(glow.filter(ImageFilter.GaussianBlur(18)))
+    for wdt, col in ((widths[1] * 2, color + (240,)), (widths[2] * 2, (255, 255, 255, 255))):
+        d.line((a, b), fill=col, width=wdt)
+        if cap:
+            for c in (a, b):
+                d.ellipse((c[0] - wdt / 2, c[1] - wdt / 2, c[0] + wdt / 2, c[1] + wdt / 2), fill=col)
+    canvas.alpha_composite(big.resize((w, h), Image.LANCZOS), (int(x0), int(y0)))
+
+
+@lru_cache(None)
+def _shadow_blob(w, h, alpha):
+    img = Image.new("L", (w * 2, h * 4), 0)
+    ImageDraw.Draw(img).ellipse((w * 0.5, h * 1.5, w * 1.5, h * 2.5), fill=alpha)
+    img = img.filter(ImageFilter.GaussianBlur(h * 0.35))
+    out = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    out.putalpha(img)
+    return out
+
+
+def ground_shadow(canvas, cx, width=300, alpha=110, feet_y=FEET_Y, lift=0.0):
+    """A soft contact shadow under a character's feet; lift (0-1) shrinks and fades it for a jump."""
+    k = 1 - 0.5 * clamp(lift)
+    w, h = int(width * k), int(width * 0.16 * k)
+    put(canvas, _shadow_blob(max(w, 4), max(h, 2), int(alpha * (1 - 0.6 * clamp(lift)))), cx, feet_y - 4)
+
+
+def bloom(f, threshold=170, strength=0.55, radius=10):
+    """A glow pass: bright parts of the frame bleed light (computed at half size). Returns a new frame."""
+    import numpy as np
+    small = f.convert("RGB").resize((W // 2, H // 2), Image.BILINEAR)
+    a = np.asarray(small).astype(np.float32)
+    lum = a.max(axis=2, keepdims=True)
+    bright = a * np.clip((lum - threshold) / (255 - threshold), 0, 1)
+    glow = Image.fromarray(bright.astype(np.uint8)).filter(ImageFilter.GaussianBlur(radius)).resize((W, H), Image.BILINEAR)
+    base = np.asarray(f.convert("RGB")).astype(np.float32)
+    g = np.asarray(glow).astype(np.float32) * strength
+    out = 255 - (255 - base) * (255 - g) / 255                # screen blend
+    return Image.fromarray(out.clip(0, 255).astype(np.uint8)).convert("RGBA")
+
+
+def mesh_warp2(img, fn, cols=14, rows=28):
+    """Warp img by a displacement field fn(x, y) -> (dx, dy) in img pixels (where each point moves to)."""
+    w, h = img.size
+    cw, ch = w / cols, h / rows
+    mesh = []
+    for j in range(rows):
+        for i in range(cols):
+            x0, y0, x1, y1 = i * cw, j * ch, (i + 1) * cw, (j + 1) * ch
+            q = []
+            for (x, y) in ((x0, y0), (x0, y1), (x1, y1), (x1, y0)):
+                dx, dy = fn(x, y)
+                q += [x - dx, y - dy]
+            mesh.append(((int(x0), int(y0), int(x1), int(y1)), tuple(q)))
+    return img.transform(img.size, Image.MESH, mesh, Image.BICUBIC)
+
+
+def _noise(t, seed=0.0):
+    """Smooth organic motion: incommensurate sines, roughly -1..1."""
+    return (0.55 * math.sin(2 * math.pi * 0.47 * t + seed) + 0.3 * math.sin(2 * math.pi * 0.83 * t + 1.7 + seed)
+            + 0.15 * math.sin(2 * math.pi * 1.71 * t + 4.1 + seed))
+
+
+@lru_cache(None)
+def _figure_bounds(name, height):
+    """Per-row left/right extent of a cutout's silhouette, and its center column."""
+    import numpy as np
+    a = np.asarray(character(name, height).getchannel("A")) > 64
+    cols = np.where(a.any(0))[0]
+    return int((cols.min() + cols.max()) / 2), a.shape[1]
+
+
+def alive(name, height, t, wind_amp=8.0, breath=3.0, shift=3.0, cloth=5.0, whip=0.0, lit=False,
+          hair=0.17, hips=0.52):
+    """A held pose that looks alive (smooth, 30 fps): breathing lifts the chest and shoulders, a slow weight
+    shift sways the hips with the head following (feet planted), hair waves root to tip with the tips
+    lagging and lifting, the blazer's edges flutter in the same wind. whip > 0 throws the hair back."""
+    c = rim_lit(name, height) if lit else character(name, height)
+    h, w = c.height, c.width
+    cx, _ = _figure_bounds(name, height)
+    hy, py = hair * h, hips * h
+    b = 0.5 + 0.5 * math.sin(2 * math.pi * t / 3.4)            # breath cycle, about 3.4 s
+    sh = _noise(t * 0.6, 0.3)                                    # weight shift
+
+    def fn(x, y):
+        dx = dy = 0.0
+        # weight shift: 0 at the feet, full at the hips, 0.7 at the head
+        if y > py:
+            k = (h - y) / (h - py)
+        else:
+            k = 1 - 0.3 * (py - y) / py
+        dx += shift * sh * clamp(k) ** 1.2
+        # breathing: the chest and shoulders rise (strongest at the shoulders, nothing below the waist)
+        if y < py:
+            kb = clamp(1 - abs(y - 0.25 * h) / (0.27 * h))
+            dy -= breath * b * kb
+        # hair: a wave travelling from the roots to the tips, tips lagging and lifting
+        if y < hy:
+            k = clamp((hy - y) / hy) ** 1.4
+            lag = 0.35 * k
+            wv = _noise(t - lag, 1.1) + 0.35 * math.sin(2 * math.pi * 2.1 * (t - lag) + x / 35)
+            dx += wind_amp * k * wv - whip * k
+            dy -= 0.25 * abs(wind_amp * k * wv) + 0.15 * whip * k
+        # cloth: the blazer's outer edges (beyond the torso) flutter, between the shoulders and the hem
+        if 0.24 * h < y < 0.58 * h:
+            ke = clamp((abs(x - cx) - 0.16 * w) / (0.18 * w)) * clamp(1 - abs(y - 0.45 * h) / (0.16 * h))
+            dx += cloth * ke * (_noise(t * 1.6, 2.2) + 0.3 * math.sin(2 * math.pi * 3.0 * t + y / 20))
+        return dx, dy
+    pad = int(wind_amp + abs(whip) + shift + cloth + 6)
+    big = Image.new("RGBA", (w + 2 * pad, h + pad), (0, 0, 0, 0))
+    big.alpha_composite(c, (pad, pad))
+    return mesh_warp2(big, lambda x, y: fn(x - pad, y - pad))   # feet stay on the bottom edge (put_feet)

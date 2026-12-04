@@ -100,7 +100,7 @@ Colors: blazer `#26335C`, hoodie `#D9DCE1`, hair `#1A1F33` with a `#1FB56B` stre
 | **Character sheet** | **ChatGPT Images** (gpt-image-2, the same model Higgsfield uses by default) **and Gemini** (Nano Banana; use "Redo with Pro" for the stronger model) | Paste the step 1 prompt below into both, 2–3 tries each. Keep the best as `hiro_sheet_v1.png` in this folder. |
 | **Every other image** (expressions, poses, the six forms) | Whichever made the better sheet | **A new chat each time**, attach `hiro_sheet_v1.png`, and start with the reference line below |
 | **Background** | **No AI** | [../assets/grid-studio-1920x1080.png](../assets/grid-studio-1920x1080.png), built from the palette |
-| **Motion** | **Gemini (Veo)**: limited clips a day | Only 3–5 key shots per episode. Animate the rest in the editor (slow zoom, small bounce, slide-in). |
+| **Motion** | **Code (limited animation)**, since 2026-12-04 | No AI video (decision 50): animate approved poses in `render/` with `alive`, `smear`, afterimages and squash/stretch ([style.md](../style.md#limited-animation-from-episode-3)). Missing a pose? Generate the still, not a clip. |
 | **Putting Hiro on the set** | The editor's background remover (e.g. CapCut) | Generate Hiro on a plain flat background, cut him out, place him on the grid background |
 
 **Reference line** (start every prompt after the sheet exists with this, and attach the sheet):
@@ -111,7 +111,7 @@ Use the attached character sheet as the exact reference for Hiro: same face, hai
 
 Then describe the shot. The Higgsfield prompts below translate directly: replace `@Hiro` with the reference line, skip the location element (use the background file instead), and keep everything else.
 
-**For Veo clips**, attach the still you want to animate and write: "Animate this image: [the motion]. Camera still. 2D cel-shaded anime animation; keep the flat illustrated style, no realistic or 3D shading. No text."
+**(Retired 2026-12-04, kept for reference: we don't use AI video.)** For Veo clips, attach the still you want to animate and write: "Animate this image: [the motion]. Camera still. 2D cel-shaded anime animation; keep the flat illustrated style, no realistic or 3D shading. No text."
 
 **Tips**
 - Long chats drift, so start a new one per image, with the sheet attached.
@@ -119,6 +119,8 @@ Then describe the shot. The Higgsfield prompts below translate directly: replace
 - Save every approved image into `brand/characters/hiro/` with a clear name (`hiro_newgrad_v1.png` and so on), so episodes reuse the same art.
 
 ## Making him in Higgsfield (the guide's Level 2 casting workflow)
+
+> Reference only: we don't use Higgsfield, and its video steps (Seedance) are replaced by code animation (decision 50).
 
 Use this section if and when we buy Higgsfield (see the pilot section above).
 

@@ -55,6 +55,26 @@ Generate the badge **blank**, in the four colors; the label text goes on in the 
 - Hiro gets a red rim light from the boss's side (`kit.rim_lit`); in the light studio he doesn't.
 - Keep it to about half the runtime or less. Contrast is what makes it feel big.
 
+## Limited animation (from Episode 3)
+
+Characters move the way TV anime moves them, **in code, from approved poses**: no AI video (decision 50). The pieces are in `render/kit.py`; the reference is [render/motion_demo.py](../render/motion_demo.py) (`review/motion/motion_demo_v2.mp4`). **Don't use AI video** (ElevenLabs/Seedance, Veo, Higgsfield) for episodes: a missing pose is generated as a still (about $0.07) and animated here.
+
+| Technique | Kit | Use |
+|---|---|---|
+| **Key poses** | a cutout per pose (~$0.07 each, reused) | Every action is 2–3 strong poses (stance → strike → stance), never a slide |
+| **Anticipation** | squash (`sx`, `sy`) + pull back, then release | Before every attack or big move (0.3–0.4 s) |
+| **Smear frames** | `smear(img, dx, dy)` | The 2–4 frames between two poses; reads as speed, hides the pose swap |
+| **Afterimages** | `tinted_ghost(name, h, color, alpha)` | Trailing the strike in the move's color, fading over 0.35 s |
+| **A living idle** (v2, preferred) | `alive(name, h, t, ...)` | Any held pose, at full 30 fps: breathing lifts the chest and shoulders, a slow weight shift (feet planted), hair waving root to tip with lagging, lifting tips, the blazer's edges fluttering; `whip` throws the hair back after a lunge |
+| Secondary motion (v1) | `wind(name, h, tq, amp, lean, whip)` | Simpler hair sway on twos; superseded by `alive` |
+| **Overshoot and springs** | scale 1.05 → 1; `spring()` in motion_demo.py | Landing a pose, landing a jump |
+| **On twos** | `on_twos(t)` | Character motion updates 12 times a second (the anime look); camera and effects stay at 30 |
+| **Breathing** | `put_char` / `breathing` | Any held pose |
+
+**Quality pass (every frame from Episode 3):** effects drawn at 2× and scaled down (`impact_aa`, `focus_lines_aa`, `aa_beam`), a soft contact shadow under every standing character (`ground_shadow`), a bloom pass so glows actually glow (`bloom`), and the HQ encode (`Encoder(out, **HQ)`: x264 `tune=animation`, crf 16, preset slow).
+
+Ask for a new pose when an action needs one (an "anticipation" crouch, a turn, a blink). Don't fake a pose by mirroring or heavy warping.
+
 ## On-screen devices
 
 | Device | What it looks like | When |
