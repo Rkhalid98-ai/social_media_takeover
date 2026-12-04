@@ -22,3 +22,9 @@ Written 2026-12-04. The page name and handle are still open (DECISIONS.md); thes
 `https://landedby.com/?utm_source=<instagram|tiktok|youtube>&utm_medium=<bio|description|dm>&utm_campaign=<bio|ep01|ep02…>&utm_content=<optional>`
 
 All lowercase. The site should store these on landing and send them with the waitlist form (hidden fields), so every signup records where it came from.
+
+## Covers (per episode, in `episodes/NN/export/`)
+
+- **Instagram and TikTok:** `cover_vertical_v1.png` (1080x1920). Upload it as the cover; Instagram's profile grid shows the middle 3:4, so everything important sits between y=240 and y=1680.
+- **YouTube:** `thumb_youtube_v1.png` (1280x720): a big reaction face, four words, six small faces. It has to read at thumbnail size.
+- Made with `render/ep01_covers.py` from approved art; text is added in code, never by the image model.
