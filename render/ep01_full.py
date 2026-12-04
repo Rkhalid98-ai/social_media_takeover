@@ -15,6 +15,7 @@ usage:
 Needs Pillow, numpy and ffmpeg on PATH.
 """
 import argparse
+import os
 import json
 import math
 import subprocess
@@ -642,6 +643,12 @@ class S05LaidOff(TypeScene):
 # ---------- 6. The plug: LandedBy ----------
 
 WAITLIST = "JOIN THE WAITLIST · LANDEDBY.COM"
+COMMENT_CTA = "COMMENT “LANDED” · WE'LL DM YOU THE LINK"
+
+
+def instagram():
+    """The Instagram cut adds a comment-to-DM prompt (an auto-DM tool answers "LANDED" with the link)."""
+    return os.environ.get("EP_PLATFORM") == "instagram"
 
 
 class S06Plug(Scene):
@@ -722,7 +729,8 @@ class S06Plug(Scene):
                     put(f, step_pill(txt, t >= ts + 0.45), 1250, 590 + i * 82, s=ease_back(prog(t, ts, 0.3)) * 0.85)
         if t >= self.t_wait:
             k2 = ease_back(prog(t, self.t_wait, 0.35))
-            put(f, banner_image(WAITLIST, 46), 1250, 870 - 60 * (1 - k2), alpha=min(1.0, k2 + 0.0))
+            text = COMMENT_CTA if instagram() and t >= self.t("the link is in") else WAITLIST
+            put(f, banner_image(text, 46 if text == WAITLIST else 40), 1250, 870 - 60 * (1 - k2))
 
     def hud(self, f, t):  # the steps sit where the corner counter would; captions as usual
         Scene.hud(self, f, t)
@@ -747,6 +755,8 @@ class S12bWaitlist(Scene):
         put_feet(f, character("determined-blue"), 520)
         put(f, toggle_image(t >= 0.35), 1250, 380, s=ease_back(prog(t, 0.0, 0.3)))
         put(f, banner_image(WAITLIST, 46), 1250, 600, s=ease_back(prog(t, self.t("waitlist"), 0.3)))
+        if instagram():
+            put(f, banner_image(COMMENT_CTA, 38, WHITE, RED), 1250, 700, s=ease_back(prog(t, self.t("waitlist") + 0.4, 0.3)))
 
     def stills(self):
         return [1.0, self.span - 0.3]
@@ -1175,6 +1185,8 @@ class S12cClose(Scene):
             put_feet(f, character("determined-blue"), lerp(2300, 1480, ease(prog(t, self.t_arc, 0.45))))
             put(f, speech_bubble("COMMENT YOUR TYPE", 64, tail="right"), 760, 380, s=ease_back(prog(t, self.t_arc + 0.3, 0.35)))
             put(f, banner_image(WAITLIST, 40), 760, 600, s=ease_back(prog(t, self.t_arc + 0.7, 0.35)))
+            if instagram():
+                put(f, banner_image(COMMENT_CTA, 34, WHITE, RED), 760, 690, s=ease_back(prog(t, self.t_arc + 1.1, 0.35)))
 
     def stills(self):
         return [1.2, self.t_scan + 0.8, self.span - 1.0]
@@ -1218,10 +1230,17 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--sections", help="comma-separated section ids (01,02,…,12c); default all")
     ap.add_argument("--stills", help="save key-frame PNGs here instead of rendering video")
-    ap.add_argument("--out", default=str(EP / "export/ep01_v2.mp4"))
+    ap.add_argument("--out", default=None, help="default: export/ep01_v2.mp4 (export/ep01_v2_instagram.mp4 for --platform instagram)")
+    ap.add_argument("--platform", choices=["all", "instagram"], default="all",
+                    help="instagram adds the 'Comment LANDED' prompt (only where an auto-DM tool answers it)")
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--audio-only", action="store_true", help="rebuild the soundtrack and re-mux build/video.mp4")
     args = ap.parse_args()
+    os.environ["EP_PLATFORM"] = args.platform  # the section workers inherit it
+    args.out = args.out or str(EP / ("export/ep01_v2_instagram.mp4" if args.platform == "instagram" else "export/ep01_v2.mp4"))
+    if args.platform == "instagram":
+        global BUILD
+        BUILD = BUILD / "instagram"
 
     scenes, total = timeline()
     want = set(args.sections.split(",")) if args.sections else None

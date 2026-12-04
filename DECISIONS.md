@@ -48,12 +48,15 @@ Newest last. Each entry: what was decided, why, and where the details live. Open
 | 34 | **Episode 1 re-recorded on ElevenLabs Creator** (all 14 clips, licensed); the Free-plan draft and ep01_v1 export deleted | Commercial license for publishing. Same voice and settings; 6 flagged clips re-recorded once, better takes kept. | [voice.md](brand/voice.md) |
 | 35 | The voice says "Landed By" (two words); screen and caption say "LandedBy" | Spelled as one word, the voice could run it together. | [narration.md](episodes/01-every-type-of-job-seeker/narration.md) |
 
+| 36 | **Two cuts of each episode:** the Instagram cut adds "COMMENT “LANDED” · WE'LL DM YOU THE LINK" (render with `--platform instagram`); TikTok and YouTube get the standard cut | Comment-to-DM only works where an auto-DM tool answers (Instagram); elsewhere the prompt would promise a DM that never comes. YouTube gets the clickable link in its description instead. | [strategy/social-profiles.md](strategy/social-profiles.md) |
+
 ## Still open
 
 | Decision | Blocks |
 |---|---|
 | The landing page (landedby.com) going live, and a tagged bio link (`?utm_source=instagram&utm_campaign=ep01`) | Measuring this video's conversion |
 | The page's name and handle | Covers, bio, channels |
+| An Instagram auto-DM tool (ManyChat or similar) answering "LANDED" with the tagged waitlist link | The Instagram cut's comment prompt |
 | Hiro's final name ("Hiro" is also the *Big Hero 6* lead) | Trademark check, captions that mention him |
 | What the LandedBy waitlist offers beyond "be first in" (early access, a free batch, a founding price?) | A stronger reason to sign up now in Episode 2's plug |
 | Whether to launch before the service is live (a waitlist?) | Launch date |
