@@ -1,0 +1,433 @@
+{
+ "clip": "01",
+ "title": "Hook",
+ "audio": "01_hook.mp3",
+ "text": "Seven seconds. In one eye-tracking study by the job site Ladders, that's about how long recruiters spent on their first look at a résumé. That's not a read. It's a scan. This is the first boss of the job hunt: the Seven-Second Scan. And today, we beat it. We've got five moves, and each one takes a chunk out of its health bar. And stay for the finishing move, because it only changes one line, right at the top of your page.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "otYcsKiZ1WxPxlzgSczX",
+ "note": "re-recorded with 'résumé' spelled with accents so the voice says the noun",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "Seven",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "text": "seconds.",
+   "start": 0.43,
+   "end": 1.091
+  },
+  {
+   "text": "In",
+   "start": 1.846,
+   "end": 2.009
+  },
+  {
+   "text": "one",
+   "start": 2.078,
+   "end": 2.264
+  },
+  {
+   "text": "eye-tracking",
+   "start": 2.322,
+   "end": 2.844
+  },
+  {
+   "text": "study",
+   "start": 2.902,
+   "end": 3.158
+  },
+  {
+   "text": "by",
+   "start": 3.228,
+   "end": 3.332
+  },
+  {
+   "text": "the",
+   "start": 3.39,
+   "end": 3.46
+  },
+  {
+   "text": "job",
+   "start": 3.506,
+   "end": 3.727
+  },
+  {
+   "text": "site",
+   "start": 3.796,
+   "end": 4.052
+  },
+  {
+   "text": "Ladders,",
+   "start": 4.098,
+   "end": 4.748
+  },
+  {
+   "text": "that's",
+   "start": 4.795,
+   "end": 5.062
+  },
+  {
+   "text": "about",
+   "start": 5.097,
+   "end": 5.317
+  },
+  {
+   "text": "how",
+   "start": 5.364,
+   "end": 5.48
+  },
+  {
+   "text": "long",
+   "start": 5.55,
+   "end": 5.759
+  },
+  {
+   "text": "recruiters",
+   "start": 5.828,
+   "end": 6.258
+  },
+  {
+   "text": "spent",
+   "start": 6.281,
+   "end": 6.536
+  },
+  {
+   "text": "on",
+   "start": 6.583,
+   "end": 6.653
+  },
+  {
+   "text": "their",
+   "start": 6.687,
+   "end": 6.827
+  },
+  {
+   "text": "first",
+   "start": 6.885,
+   "end": 7.14
+  },
+  {
+   "text": "look",
+   "start": 7.198,
+   "end": 7.407
+  },
+  {
+   "text": "at",
+   "start": 7.454,
+   "end": 7.512
+  },
+  {
+   "text": "a",
+   "start": 7.546,
+   "end": 7.57
+  },
+  {
+   "text": "résumé.",
+   "start": 7.628,
+   "end": 8.173
+  },
+  {
+   "text": "That's",
+   "start": 8.208,
+   "end": 8.452
+  },
+  {
+   "text": "not",
+   "start": 8.51,
+   "end": 8.649
+  },
+  {
+   "text": "a",
+   "start": 8.696,
+   "end": 8.719
+  },
+  {
+   "text": "read.",
+   "start": 8.789,
+   "end": 9.253
+  },
+  {
+   "text": "It's",
+   "start": 9.311,
+   "end": 9.543
+  },
+  {
+   "text": "a",
+   "start": 9.578,
+   "end": 9.601
+  },
+  {
+   "text": "scan.",
+   "start": 9.648,
+   "end": 10.252
+  },
+  {
+   "text": "This",
+   "start": 10.437,
+   "end": 10.635
+  },
+  {
+   "text": "is",
+   "start": 10.681,
+   "end": 10.762
+  },
+  {
+   "text": "the",
+   "start": 10.809,
+   "end": 10.879
+  },
+  {
+   "text": "first",
+   "start": 10.925,
+   "end": 11.157
+  },
+  {
+   "text": "boss",
+   "start": 11.215,
+   "end": 11.494
+  },
+  {
+   "text": "of",
+   "start": 11.529,
+   "end": 11.587
+  },
+  {
+   "text": "the",
+   "start": 11.622,
+   "end": 11.691
+  },
+  {
+   "text": "job",
+   "start": 11.738,
+   "end": 11.981
+  },
+  {
+   "text": "hunt:",
+   "start": 12.04,
+   "end": 12.399
+  },
+  {
+   "text": "the",
+   "start": 12.539,
+   "end": 12.643
+  },
+  {
+   "text": "Seven-Second",
+   "start": 12.701,
+   "end": 13.409
+  },
+  {
+   "text": "Scan.",
+   "start": 13.455,
+   "end": 14.036
+  },
+  {
+   "text": "And",
+   "start": 14.199,
+   "end": 14.384
+  },
+  {
+   "text": "today,",
+   "start": 14.454,
+   "end": 15.069
+  },
+  {
+   "text": "we",
+   "start": 15.197,
+   "end": 15.325
+  },
+  {
+   "text": "beat",
+   "start": 15.383,
+   "end": 15.557
+  },
+  {
+   "text": "it.",
+   "start": 15.603,
+   "end": 15.905
+  },
+  {
+   "text": "We've",
+   "start": 16.172,
+   "end": 16.404
+  },
+  {
+   "text": "got",
+   "start": 16.428,
+   "end": 16.59
+  },
+  {
+   "text": "five",
+   "start": 16.66,
+   "end": 16.997
+  },
+  {
+   "text": "moves,",
+   "start": 17.055,
+   "end": 17.612
+  },
+  {
+   "text": "and",
+   "start": 17.635,
+   "end": 17.774
+  },
+  {
+   "text": "each",
+   "start": 17.844,
+   "end": 18.007
+  },
+  {
+   "text": "one",
+   "start": 18.076,
+   "end": 18.25
+  },
+  {
+   "text": "takes",
+   "start": 18.285,
+   "end": 18.529
+  },
+  {
+   "text": "a",
+   "start": 18.575,
+   "end": 18.61
+  },
+  {
+   "text": "chunk",
+   "start": 18.703,
+   "end": 18.97
+  },
+  {
+   "text": "out",
+   "start": 19.017,
+   "end": 19.11
+  },
+  {
+   "text": "of",
+   "start": 19.144,
+   "end": 19.191
+  },
+  {
+   "text": "its",
+   "start": 19.237,
+   "end": 19.342
+  },
+  {
+   "text": "health",
+   "start": 19.377,
+   "end": 19.574
+  },
+  {
+   "text": "bar.",
+   "start": 19.62,
+   "end": 20.073
+  },
+  {
+   "text": "And",
+   "start": 20.294,
+   "end": 20.445
+  },
+  {
+   "text": "stay",
+   "start": 20.503,
+   "end": 20.712
+  },
+  {
+   "text": "for",
+   "start": 20.758,
+   "end": 20.863
+  },
+  {
+   "text": "the",
+   "start": 20.897,
+   "end": 20.967
+  },
+  {
+   "text": "finishing",
+   "start": 21.025,
+   "end": 21.42
+  },
+  {
+   "text": "move,",
+   "start": 21.478,
+   "end": 21.931
+  },
+  {
+   "text": "because",
+   "start": 21.977,
+   "end": 22.256
+  },
+  {
+   "text": "it",
+   "start": 22.291,
+   "end": 22.349
+  },
+  {
+   "text": "only",
+   "start": 22.395,
+   "end": 22.558
+  },
+  {
+   "text": "changes",
+   "start": 22.616,
+   "end": 23.045
+  },
+  {
+   "text": "one",
+   "start": 23.15,
+   "end": 23.394
+  },
+  {
+   "text": "line,",
+   "start": 23.44,
+   "end": 23.963
+  },
+  {
+   "text": "right",
+   "start": 24.102,
+   "end": 24.346
+  },
+  {
+   "text": "at",
+   "start": 24.404,
+   "end": 24.508
+  },
+  {
+   "text": "the",
+   "start": 24.543,
+   "end": 24.613
+  },
+  {
+   "text": "top",
+   "start": 24.659,
+   "end": 24.891
+  },
+  {
+   "text": "of",
+   "start": 24.938,
+   "end": 24.984
+  },
+  {
+   "text": "your",
+   "start": 25.031,
+   "end": 25.135
+  },
+  {
+   "text": "page.",
+   "start": 25.17,
+   "end": 25.913
+  }
+ ]
+}

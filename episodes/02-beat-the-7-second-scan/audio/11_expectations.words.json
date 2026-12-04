@@ -1,0 +1,193 @@
+{
+ "clip": "11",
+ "title": "Expectations",
+ "audio": "11_expectations.mp3",
+ "text": "And be realistic. A résumé that's easy to scan gets you a fair seven seconds. It doesn't guarantee a callback. If the callbacks still don't come, check your numbers, like last episode, and adjust.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "IDPWKZJGjukfKCrxcuv5",
+ "note": "re-recorded with 'résumé' spelled with accents so the voice says the noun",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "And",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "text": "be",
+   "start": 0.209,
+   "end": 0.302
+  },
+  {
+   "text": "realistic.",
+   "start": 0.372,
+   "end": 0.987
+  },
+  {
+   "text": "A",
+   "start": 1.08,
+   "end": 1.173
+  },
+  {
+   "text": "résumé",
+   "start": 1.265,
+   "end": 1.672
+  },
+  {
+   "text": "that's",
+   "start": 1.718,
+   "end": 1.904
+  },
+  {
+   "text": "easy",
+   "start": 1.962,
+   "end": 2.183
+  },
+  {
+   "text": "to",
+   "start": 2.229,
+   "end": 2.276
+  },
+  {
+   "text": "scan",
+   "start": 2.322,
+   "end": 2.635
+  },
+  {
+   "text": "gets",
+   "start": 2.728,
+   "end": 2.891
+  },
+  {
+   "text": "you",
+   "start": 2.926,
+   "end": 3.007
+  },
+  {
+   "text": "a",
+   "start": 3.065,
+   "end": 3.1
+  },
+  {
+   "text": "fair",
+   "start": 3.17,
+   "end": 3.413
+  },
+  {
+   "text": "seven",
+   "start": 3.483,
+   "end": 3.785
+  },
+  {
+   "text": "seconds.",
+   "start": 3.855,
+   "end": 4.447
+  },
+  {
+   "text": "It",
+   "start": 4.505,
+   "end": 4.621
+  },
+  {
+   "text": "doesn't",
+   "start": 4.656,
+   "end": 4.888
+  },
+  {
+   "text": "guarantee",
+   "start": 4.923,
+   "end": 5.294
+  },
+  {
+   "text": "a",
+   "start": 5.329,
+   "end": 5.352
+  },
+  {
+   "text": "callback.",
+   "start": 5.399,
+   "end": 5.968
+  },
+  {
+   "text": "If",
+   "start": 5.991,
+   "end": 6.13
+  },
+  {
+   "text": "the",
+   "start": 6.177,
+   "end": 6.246
+  },
+  {
+   "text": "callbacks",
+   "start": 6.281,
+   "end": 6.687
+  },
+  {
+   "text": "still",
+   "start": 6.711,
+   "end": 6.92
+  },
+  {
+   "text": "don't",
+   "start": 6.978,
+   "end": 7.14
+  },
+  {
+   "text": "come,",
+   "start": 7.187,
+   "end": 7.616
+  },
+  {
+   "text": "check",
+   "start": 7.686,
+   "end": 7.895
+  },
+  {
+   "text": "your",
+   "start": 7.93,
+   "end": 8.034
+  },
+  {
+   "text": "numbers,",
+   "start": 8.081,
+   "end": 8.557
+  },
+  {
+   "text": "like",
+   "start": 8.661,
+   "end": 8.882
+  },
+  {
+   "text": "last",
+   "start": 8.94,
+   "end": 9.183
+  },
+  {
+   "text": "episode,",
+   "start": 9.242,
+   "end": 9.868
+  },
+  {
+   "text": "and",
+   "start": 9.961,
+   "end": 10.112
+  },
+  {
+   "text": "adjust.",
+   "start": 10.159,
+   "end": 10.913
+  }
+ ]
+}

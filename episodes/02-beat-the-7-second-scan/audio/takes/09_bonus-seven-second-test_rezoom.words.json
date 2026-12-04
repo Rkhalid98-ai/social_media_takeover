@@ -1,0 +1,342 @@
+{
+ "clip": "09",
+ "title": "Bonus: the seven-second test",
+ "audio": "09_bonus-seven-second-test.mp3",
+ "text": "But before you send it, there's one more check, and you don't need a recruiter for it. Hand your resume to a friend. Give them seven seconds, then take it away and ask two questions: what job do I do, and what's my best win? If they can answer both, you'd beat the scan. If they can't, go back to moves one and five.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "8PM8xQpecOjtX0DY7HGL",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "But",
+   "start": 0,
+   "end": 0.186
+  },
+  {
+   "text": "before",
+   "start": 0.221,
+   "end": 0.522
+  },
+  {
+   "text": "you",
+   "start": 0.557,
+   "end": 0.639
+  },
+  {
+   "text": "send",
+   "start": 0.708,
+   "end": 0.929
+  },
+  {
+   "text": "it,",
+   "start": 0.987,
+   "end": 1.184
+  },
+  {
+   "text": "there's",
+   "start": 1.231,
+   "end": 1.486
+  },
+  {
+   "text": "one",
+   "start": 1.544,
+   "end": 1.695
+  },
+  {
+   "text": "more",
+   "start": 1.73,
+   "end": 1.881
+  },
+  {
+   "text": "check,",
+   "start": 1.916,
+   "end": 2.287
+  },
+  {
+   "text": "and",
+   "start": 2.31,
+   "end": 2.438
+  },
+  {
+   "text": "you",
+   "start": 2.485,
+   "end": 2.554
+  },
+  {
+   "text": "don't",
+   "start": 2.601,
+   "end": 2.775
+  },
+  {
+   "text": "need",
+   "start": 2.81,
+   "end": 2.949
+  },
+  {
+   "text": "a",
+   "start": 2.972,
+   "end": 2.995
+  },
+  {
+   "text": "recruiter",
+   "start": 3.053,
+   "end": 3.413
+  },
+  {
+   "text": "for",
+   "start": 3.471,
+   "end": 3.622
+  },
+  {
+   "text": "it.",
+   "start": 3.692,
+   "end": 3.947
+  },
+  {
+   "text": "Hand",
+   "start": 4.133,
+   "end": 4.342
+  },
+  {
+   "text": "your",
+   "start": 4.377,
+   "end": 4.47
+  },
+  {
+   "text": "resume",
+   "start": 4.505,
+   "end": 4.853
+  },
+  {
+   "text": "to",
+   "start": 4.899,
+   "end": 4.957
+  },
+  {
+   "text": "a",
+   "start": 5.027,
+   "end": 5.05
+  },
+  {
+   "text": "friend.",
+   "start": 5.108,
+   "end": 5.596
+  },
+  {
+   "text": "Give",
+   "start": 5.735,
+   "end": 5.909
+  },
+  {
+   "text": "them",
+   "start": 5.944,
+   "end": 6.06
+  },
+  {
+   "text": "seven",
+   "start": 6.153,
+   "end": 6.432
+  },
+  {
+   "text": "seconds,",
+   "start": 6.49,
+   "end": 7.082
+  },
+  {
+   "text": "then",
+   "start": 7.152,
+   "end": 7.314
+  },
+  {
+   "text": "take",
+   "start": 7.372,
+   "end": 7.546
+  },
+  {
+   "text": "it",
+   "start": 7.581,
+   "end": 7.639
+  },
+  {
+   "text": "away",
+   "start": 7.663,
+   "end": 7.976
+  },
+  {
+   "text": "and",
+   "start": 8.034,
+   "end": 8.139
+  },
+  {
+   "text": "ask",
+   "start": 8.197,
+   "end": 8.359
+  },
+  {
+   "text": "two",
+   "start": 8.406,
+   "end": 8.545
+  },
+  {
+   "text": "questions:",
+   "start": 8.603,
+   "end": 9.3
+  },
+  {
+   "text": "what",
+   "start": 9.567,
+   "end": 9.752
+  },
+  {
+   "text": "job",
+   "start": 9.799,
+   "end": 10.019
+  },
+  {
+   "text": "do",
+   "start": 10.066,
+   "end": 10.124
+  },
+  {
+   "text": "I",
+   "start": 10.228,
+   "end": 10.252
+  },
+  {
+   "text": "do,",
+   "start": 10.356,
+   "end": 10.728
+  },
+  {
+   "text": "and",
+   "start": 10.751,
+   "end": 10.879
+  },
+  {
+   "text": "what's",
+   "start": 10.925,
+   "end": 11.099
+  },
+  {
+   "text": "my",
+   "start": 11.146,
+   "end": 11.215
+  },
+  {
+   "text": "best",
+   "start": 11.273,
+   "end": 11.447
+  },
+  {
+   "text": "win?",
+   "start": 11.505,
+   "end": 11.958
+  },
+  {
+   "text": "If",
+   "start": 12.307,
+   "end": 12.434
+  },
+  {
+   "text": "they",
+   "start": 12.48,
+   "end": 12.608
+  },
+  {
+   "text": "can",
+   "start": 12.643,
+   "end": 12.748
+  },
+  {
+   "text": "answer",
+   "start": 12.794,
+   "end": 13.026
+  },
+  {
+   "text": "both,",
+   "start": 13.084,
+   "end": 13.514
+  },
+  {
+   "text": "you'd",
+   "start": 13.676,
+   "end": 13.85
+  },
+  {
+   "text": "beat",
+   "start": 13.885,
+   "end": 14.036
+  },
+  {
+   "text": "the",
+   "start": 14.071,
+   "end": 14.141
+  },
+  {
+   "text": "scan.",
+   "start": 14.176,
+   "end": 14.721
+  },
+  {
+   "text": "If",
+   "start": 14.768,
+   "end": 14.895
+  },
+  {
+   "text": "they",
+   "start": 14.93,
+   "end": 15.046
+  },
+  {
+   "text": "can't,",
+   "start": 15.093,
+   "end": 15.522
+  },
+  {
+   "text": "go",
+   "start": 15.627,
+   "end": 15.731
+  },
+  {
+   "text": "back",
+   "start": 15.801,
+   "end": 15.94
+  },
+  {
+   "text": "to",
+   "start": 15.987,
+   "end": 16.033
+  },
+  {
+   "text": "moves",
+   "start": 16.103,
+   "end": 16.347
+  },
+  {
+   "text": "one",
+   "start": 16.405,
+   "end": 16.544
+  },
+  {
+   "text": "and",
+   "start": 16.567,
+   "end": 16.637
+  },
+  {
+   "text": "five.",
+   "start": 16.695,
+   "end": 17.368
+  }
+ ]
+}

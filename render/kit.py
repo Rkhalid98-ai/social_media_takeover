@@ -87,8 +87,14 @@ def parse_markup(text):
 
 # ---------- word timestamps ----------
 
+def deaccent(w):
+    """'résumé' → 'resume' (the narration spells it with accents so the voice says the noun)."""
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", w) if not unicodedata.combining(c))
+
+
 def norm(w):
-    return re.sub(r"[^a-z0-9'\-]", "", w.lower().replace("’", "'")).strip("-'")
+    return re.sub(r"[^a-z0-9'\-]", "", deaccent(w).lower().replace("’", "'")).strip("-'")
 
 
 class Words:
@@ -125,7 +131,7 @@ def build_captions(words, highlights=(), subs=(), max_words=4, max_chars=22, cle
     A chunk ends at punctuation, at max_words, or before max_chars. A chunk shows from its
     first word until the next chunk starts, or clears during a pause longer than clear_gap."""
     ws = words.words
-    toks = [{"text": w["text"].upper(), "start": w["start"], "end": w["end"], "color": INK} for w in ws]
+    toks = [{"text": deaccent(w["text"]).upper(), "start": w["start"], "end": w["end"], "color": INK} for w in ws]
     nrm = words.norm
 
     def matches(phrase):
@@ -988,8 +994,9 @@ DAY_COLORS = (GOLD, BLUE, BLUE, BLUE, GREEN, LIGHT, LIGHT)
 
 
 @lru_cache(None)
-def calendar_image(filled):
-    """Quest calendar Mon-Sun; filled = how many days are filled in."""
+def calendar_image(filled, plan=None, colors=None):
+    """Quest calendar Mon-Sun; filled = how many days are filled in. plan/colors default to Episode 1's week."""
+    plan, colors = plan or DAY_PLAN, colors or DAY_COLORS
     cw, gap = 214, 18
     w, h = 7 * cw + 6 * gap + 60, 420
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -1001,9 +1008,9 @@ def calendar_image(filled):
         d.rectangle((x0 + 3, 70, x0 + cw - 3, 96), fill=INK)
         d.text((x0 + cw / 2, 58), day, font=font(38), fill=GOLD if i < 5 else GRAY, anchor="mm")
         if i < filled:
-            col = DAY_COLORS[i]
+            col = colors[i]
             d.rounded_rectangle((x0 + 16, 116, x0 + cw - 16, h - 40), radius=16, fill=col, outline=INK, width=4)
-            lines = DAY_PLAN[i]
+            lines = plan[i]
             fg = INK if col in (GOLD, LIGHT) else WHITE
             y = (116 + h - 40) / 2 - (len(lines) - 1) * 26
             for ln in lines:
@@ -1160,3 +1167,510 @@ def step_pill(text, done):
         check_mark(d, 43, 43, 28, WHITE)
     d.text((84, h / 2), text, font=f, fill=INK, anchor="lm")
     return img
+
+
+# ---------- Episode 2: arena mode (the studio at night) ----------
+
+ARENA_WALL, ARENA_FLOOR, ARENA_LINE = (19, 25, 42), (12, 16, 28), (59, 130, 246)
+PURPLE = (139, 92, 246)
+BOSS_DIR = ROOT / "brand/characters/the-scan"
+
+
+def _radial(w, h, cx, cy, r):
+    import numpy as np
+    y, x = np.mgrid[0:h, 0:w]
+    d = np.sqrt((x - cx) ** 2 + (y - cy) ** 2) / r
+    return np.clip(1 - d, 0, 1) ** 1.6
+
+
+@lru_cache(None)
+def arena_background(red10=6, gx=1380, gy=430):
+    """The grid studio at night: ink-navy wall, glowing blue grid, a perspective grid on the floor,
+    red light from the boss at (gx, gy) at strength red10/10, and a vignette."""
+    import numpy as np
+    img = Image.new("RGB", (W, H), ARENA_WALL)
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, FLOOR_Y, W, H), fill=ARENA_FLOOR)
+    lines = Image.new("RGB", (W, H), (0, 0, 0))
+    ld = ImageDraw.Draw(lines)
+    for x in range(0, W + 1, 48):
+        ld.line((x, 0, x, FLOOR_Y), fill=(28, 62, 118), width=1)
+    for y in range(0, FLOOR_Y, 48):
+        ld.line((0, y, W, y), fill=(28, 62, 118), width=1)
+    # floor: lines converging on a vanishing point above the horizon, and receding cross lines
+    vx, vy = W / 2, FLOOR_Y - 260
+    for k in range(-24, 25):
+        x1 = W / 2 + k * 160
+        x0 = vx + (x1 - vx) * (FLOOR_Y - vy) / (H + 400 - vy)
+        ld.line((x0, FLOOR_Y, x1, H + 400), fill=(34, 74, 140), width=2)
+    for i in range(1, 9):
+        y = FLOOR_Y + (H - FLOOR_Y) * (i / 8) ** 1.8
+        ld.line((0, y, W, y), fill=(34, 74, 140), width=2)
+    ld.line((0, FLOOR_Y, W, FLOOR_Y), fill=ARENA_LINE, width=4)
+    glow = lines.filter(ImageFilter.GaussianBlur(6))
+    a = np.asarray(img).astype(np.float32)
+    a += np.asarray(lines).astype(np.float32) * 0.9 + np.asarray(glow).astype(np.float32) * 1.6
+    # boss light (red) and a cool fill from the left
+    red = _radial(W, H, gx, gy, 1100)[..., None] * np.array([150, 20, 30], np.float32) * (red10 / 10)
+    blue = _radial(W, H, 300, 500, 1000)[..., None] * np.array([10, 30, 70], np.float32)
+    a += red + blue
+    vig = 1 - 0.55 * (1 - _radial(W, H, W / 2, H / 2, 1250)) ** 1.2
+    a *= vig[..., None]
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+
+
+@lru_cache(None)
+def studio_arena(k20, red10=6):
+    """Cross-fade between the grid studio (0) and the arena (20)."""
+    if k20 <= 0:
+        return background()
+    if k20 >= 20:
+        return arena_background(red10)
+    return Image.blend(background(), arena_background(red10), k20 / 20)
+
+
+def outer_glow(img, color, radius=24, strength=1.0):
+    """img with a soft colored glow around its alpha."""
+    pad = radius * 2
+    big = Image.new("RGBA", (img.width + 2 * pad, img.height + 2 * pad), (0, 0, 0, 0))
+    a = Image.new("L", big.size, 0)
+    a.paste(img.getchannel("A"), (pad, pad))
+    a = a.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(radius))
+    a = a.point(lambda v: min(255, int(v * 1.6 * strength)))
+    g = Image.new("RGBA", big.size, color + (0,))
+    g.putalpha(a)
+    g.alpha_composite(img, (pad, pad))
+    return g
+
+
+@lru_cache(None)
+def boss(height=520, glow10=10, hurt=False):
+    """The Scan (brand/characters/the-scan), with its red glow. hurt: a white-hot tint for the hit frame."""
+    c = Image.open(BOSS_DIR / "the-scan_v1_cutout.png").convert("RGBA")
+    c = c.resize((round(c.width * height / c.height), height), Image.LANCZOS)
+    if hurt:
+        white = Image.new("RGBA", c.size, (255, 255, 255, 0))
+        white.putalpha(c.getchannel("A").point(lambda v: v * 180 // 255))
+        c = c.copy()
+        c.alpha_composite(white)
+    return outer_glow(c, RED, 28, glow10 / 10) if glow10 else c
+
+
+@lru_cache(None)
+def rim_lit(name, height=CHAR_H, color=RED, dx=-7, strength=0.85, cool=0.12):
+    """A Hiro cutout lit for the arena: a colored rim on the side facing the light (dx < 0: light from
+    the right), and a slight cool tint overall."""
+    import numpy as np
+    c = character(name, height)
+    a = np.asarray(c.getchannel("A")).astype(np.float32) / 255
+    shifted = np.zeros_like(a)
+    if dx < 0:
+        shifted[:, :dx] = a[:, -dx:]
+    else:
+        shifted[:, dx:] = a[:, :-dx]
+    rim = np.clip(a - shifted, 0, 1)
+    rim = np.asarray(Image.fromarray((rim * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.5))).astype(np.float32) / 255
+    rgb = np.asarray(c.convert("RGB")).astype(np.float32)
+    rgb = rgb * (1 - cool) + np.array([40, 60, 110], np.float32) * cool
+    k = (rim * strength)[..., None]
+    rgb = rgb * (1 - k) + np.array(color, np.float32) * k + 60 * k
+    out = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8)).convert("RGBA")
+    out.putalpha(c.getchannel("A"))
+    return out
+
+
+# ---------- Episode 2: fight devices ----------
+
+BOSS_TITLE = "BOSS 1 · THE 7-SECOND SCAN"
+
+
+@lru_cache(None)
+def hp_bar(hp, chip=None, title=BOSS_TITLE, flash=False, w=1040):
+    """The boss health bar: title, ink frame, red fill to hp (0-100), a white 'chip' from hp up to chip
+    (the damage just taken, catching up), the percentage on the right. flash: the frame lights white."""
+    chip = hp if chip is None else max(chip, hp)
+    h = 128
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.text((4, 20), title, font=font(34), fill=WHITE, anchor="lm", stroke_width=4, stroke_fill=INK)
+    d.rounded_rectangle((0, 46, w - 1, 120), radius=20, fill=INK, outline=WHITE if flash else GOLD, width=5)
+    x0, x1, y0, y1 = 96, w - 130, 60, 106
+    d.rounded_rectangle((x0, y0, x1, y1), radius=12, fill=(70, 26, 34))
+    span = x1 - x0
+    if chip > hp:
+        d.rounded_rectangle((x0, y0, x0 + span * chip / 100, y1), radius=12, fill=WHITE)
+    if hp > 0:
+        d.rounded_rectangle((x0, y0, x0 + max(24, span * hp / 100), y1), radius=12, fill=RED)
+        d.rounded_rectangle((x0 + 8, y0 + 6, x0 + max(24, span * hp / 100) - 8, y0 + 14), radius=4, fill=(255, 140, 140))
+    d.text((48, 83), "HP", font=font(30), fill=GOLD, anchor="mm")
+    d.text((w - 66, 83), f"{hp}%", font=font(32), fill=WHITE, anchor="mm")
+    return img
+
+
+@lru_cache(None)
+def move_tracker(done=(), current=None, finisher_q=True):
+    """Top-left strip: MOVES 1-5. Done moves tick green; 5 is the gold FINISHER (a '?' until it lands)."""
+    slot, gap = 64, 12
+    w = 150 + 5 * (slot + gap)
+    img = Image.new("RGBA", (w, 96), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((0, 8, w - 1, 88), radius=20, fill=INK, outline=WHITE, width=4)
+    d.text((22, 48), "MOVES", font=font(28), fill=GOLD, anchor="lm")
+    for i in range(5):
+        n = i + 1
+        x = 140 + i * (slot + gap)
+        fin = n == 5
+        col = GREEN if n in done and not fin else GOLD if n in done else (GOLD if fin else (60, 70, 92))
+        fill = col if n in done else (36, 45, 66)
+        out = WHITE if n == current else (GOLD if fin else (90, 100, 122))
+        d.rounded_rectangle((x, 16, x + slot, 80), radius=14, fill=fill, outline=out, width=5 if n == current else 3)
+        if n in done:
+            check_mark(d, x + slot / 2, 48, 34, WHITE, 7)
+        else:
+            d.text((x + slot / 2, 49), "?" if fin and finisher_q else str(n), font=font(32), fill=GOLD if fin else WHITE,
+                   anchor="mm")
+    return img
+
+
+@lru_cache(None)
+def impact(color, k20, r=300, spikes=14, seed=3):
+    """An anime impact star at expansion k20/20: jagged spikes in color with a white core, fading out."""
+    import random
+    rnd = random.Random(seed)
+    k = k20 / 20
+    R = int(r * (0.35 + 0.65 * ease(k)))
+    img = Image.new("RGBA", (2 * r + 20, 2 * r + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    c = r + 10
+    pts, pts2 = [], []
+    for i in range(spikes * 2):
+        a = math.pi * i / spikes + rnd.uniform(-0.08, 0.08)
+        rr = R * (1.0 if i % 2 == 0 else 0.45) * rnd.uniform(0.8, 1.1)
+        pts.append((c + rr * math.cos(a), c + rr * math.sin(a)))
+        pts2.append((c + rr * 0.6 * math.cos(a), c + rr * 0.6 * math.sin(a)))
+    alpha = int(255 * (1 - max(0, k - 0.45) / 0.55))
+    d.polygon(pts, fill=color + (alpha,))
+    d.polygon(pts2, fill=(255, 255, 255, alpha))
+    if k < 0.6:  # a shock ring
+        rr = R * 1.15
+        d.ellipse((c - rr, c - rr, c + rr, c + rr), outline=(255, 255, 255, int(alpha * 0.8)), width=8)
+    return img
+
+
+@lru_cache(None)
+def focus_lines(seed=0, color=(255, 255, 255), alpha=120, cx=960, cy=540, inner=430):
+    """Anime focus (speed) lines converging on (cx, cy), full frame; vary seed per frame for flicker."""
+    import random
+    rnd = random.Random(seed)
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    R = 1400
+    for i in range(90):
+        a = rnd.uniform(0, 2 * math.pi)
+        r0 = inner * rnd.uniform(0.9, 1.4)
+        wdt = rnd.uniform(0.004, 0.014)
+        p = [(cx + r0 * math.cos(a), cy + r0 * 0.62 * math.sin(a)),
+             (cx + R * math.cos(a - wdt), cy + R * math.sin(a - wdt)),
+             (cx + R * math.cos(a + wdt), cy + R * math.sin(a + wdt))]
+        d.polygon(p, fill=color + (int(alpha * rnd.uniform(0.5, 1)),))
+    return img
+
+
+@lru_cache(None)
+def dmg_text(text, color=RED, size=110):
+    f = font(size)
+    l, t, r, b = f.getbbox(text, stroke_width=8)
+    img = Image.new("RGBA", (r - l + 20, b - t + 20), (0, 0, 0, 0))
+    ImageDraw.Draw(img).text((10 - l, 10 - t), text, font=f, fill=color, stroke_width=8, stroke_fill=INK)
+    return img
+
+
+@lru_cache(None)
+def big_text(text, size=120, color=WHITE, stroke=INK, sw=10):
+    """Big stroked title text (BOSS DEFEATED, the countdown digits)."""
+    f = font(size)
+    l, t, r, b = f.getbbox(text, stroke_width=sw)
+    img = Image.new("RGBA", (r - l + 20, b - t + 20), (0, 0, 0, 0))
+    ImageDraw.Draw(img).text((10 - l, 10 - t), text, font=f, fill=color, stroke_width=sw, stroke_fill=stroke)
+    return img
+
+
+def shake(t, t0, amp=26, dur=0.45, freq=31):
+    """Screen-shake offset (dx, dy) for a hit at t0, decaying over dur."""
+    if t < t0 or t > t0 + dur:
+        return 0, 0
+    k = 1 - (t - t0) / dur
+    return int(amp * k * math.sin((t - t0) * freq * 2 * math.pi / 3)), int(amp * 0.6 * k * math.cos((t - t0) * freq * 1.7))
+
+
+def offset_frame(f, dx, dy, fill=ARENA_FLOOR):
+    if not dx and not dy:
+        return f
+    out = Image.new("RGBA", f.size, fill + (255,))
+    out.alpha_composite(f, (dx, dy)) if dx >= 0 and dy >= 0 else out.paste(f, (dx, dy))
+    return out
+
+
+def flash(f, a, color=(255, 255, 255)):
+    """Blend the frame toward a color by a (0-1): hit flashes."""
+    if a <= 0.01:
+        return f
+    return Image.blend(f, Image.new("RGBA", f.size, color + (255,)), min(1.0, a))
+
+
+def camera(f, zoom=1.0, cx=W / 2, cy=H / 2):
+    """Zoom into (cx, cy) by zoom (>= 1), keeping the frame filled."""
+    if zoom <= 1.002:
+        return f
+    w, h = W / zoom, H / zoom
+    x0 = clamp(cx - w / 2, 0, W - w)
+    y0 = clamp(cy - h / 2, 0, H - h)
+    return f.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + w, y0 + h))
+
+
+def confetti(canvas, t, t0, n=140, seed=5, colors=None, burst_xy=(960, 420)):
+    """Gold/green/blue confetti bursting from burst_xy at t0, then falling and fluttering."""
+    import random
+    if t < t0:
+        return
+    colors = colors or (GOLD, GREEN, BLUE, WHITE, PURPLE, RED)
+    rnd = random.Random(seed)
+    d = ImageDraw.Draw(canvas)
+    dt = t - t0
+    for i in range(n):
+        a = rnd.uniform(-math.pi, 0)
+        v = rnd.uniform(500, 1300)
+        x = burst_xy[0] + math.cos(a) * v * dt * 0.9 + 40 * math.sin(dt * 5 + i)
+        y = burst_xy[1] + math.sin(a) * v * dt + 520 * dt * dt
+        if y > H + 40:
+            continue
+        s = rnd.uniform(9, 18)
+        rot = dt * rnd.uniform(4, 12) + i
+        cw = abs(math.cos(rot)) * s + 2
+        col = colors[i % len(colors)]
+        d.polygon([(x - cw, y - s / 2), (x + cw, y - s / 2 + 3), (x + cw, y + s / 2), (x - cw, y + s / 2 - 3)], fill=col)
+
+
+def sparkles(canvas, t, cx, cy, r=260, n=18, seed=2, color=GOLD):
+    """Twinkling four-point stars around (cx, cy)."""
+    import random
+    rnd = random.Random(seed)
+    d = ImageDraw.Draw(canvas)
+    for i in range(n):
+        a = rnd.uniform(0, 2 * math.pi)
+        rr = r * rnd.uniform(0.4, 1.0)
+        x, y = cx + rr * math.cos(a), cy + rr * math.sin(a) * 0.8
+        tw = max(0.0, math.sin(t * rnd.uniform(3, 6) + i))
+        s = 4 + 18 * tw
+        if s < 6:
+            continue
+        d.polygon([(x, y - s), (x + s * 0.25, y - s * 0.25), (x + s, y), (x + s * 0.25, y + s * 0.25), (x, y + s),
+                   (x - s * 0.25, y + s * 0.25), (x - s, y), (x - s * 0.25, y - s * 0.25)], fill=color)
+
+
+@lru_cache(None)
+def breathing(img_key, phase12, height=CHAR_H, lit=False):
+    """A character cutout with a subtle breathing scale (phase 0-11 of a ~3 s cycle)."""
+    c = rim_lit(img_key, height) if lit else character(img_key, height)
+    k = 1 + 0.012 * math.sin(2 * math.pi * phase12 / 12)
+    return c.resize((int(c.width * (2 - k)), int(c.height * k)), Image.BILINEAR)
+
+
+def put_char(canvas, name, cx, t, feet_y=FEET_Y, height=CHAR_H, lit=False, land_t=None, alpha=1.0):
+    """Place a character with idle breathing; land_t: a squash-and-stretch landing at that time."""
+    img = breathing(name, int(t / 3 * 12) % 12, height, lit)
+    if land_t is not None and land_t <= t < land_t + 0.3:
+        k = (t - land_t) / 0.3
+        sy = 1 - 0.1 * math.sin(math.pi * k) * (1 - k)
+        img = img.resize((int(img.width * (2 - sy)), int(img.height * sy)), Image.BILINEAR)
+    put_feet(canvas, img, cx, feet_y, alpha=alpha)
+
+
+class VideoClip:
+    """An AI video clip, decoded once to JPEG frames at 1920x1080 / 30 fps; frame(t) holds the last frame."""
+
+    def __init__(self, mp4, cache_dir):
+        self.dir = Path(cache_dir)
+        if not (self.dir / "0001.jpg").exists():
+            self.dir.mkdir(parents=True, exist_ok=True)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-vf",
+                            f"scale={W}:{H}:flags=lanczos,fps={FPS}", "-q:v", "2", str(self.dir / "%04d.jpg")], check=True)
+        self.n = len(list(self.dir.glob("*.jpg")))
+        self.duration = self.n / FPS
+
+    def frame(self, t, speed=1.0):
+        i = min(self.n, max(1, int(t * speed * FPS) + 1))
+        return Image.open(self.dir / f"{i:04d}.jpg").convert("RGBA")
+
+
+# --- the resume that levels up through Episode 2 ---
+
+RES_W, RES_H = 600, 800
+JOB_TITLES = ("ACCOUNT COORDINATOR", "CUSTOMER SUPPORT SPECIALIST", "SALES INTERN")
+HEADLINE = "ACCOUNT MANAGER · SOFTWARE RENEWALS · CLIENT ONBOARDING"
+
+
+@lru_cache(None)
+def fight_resume(cols=2, decor=True, gap=0, bold=0, headers=0, bullets=False, star=False, headline=0,
+                 glow_top=False, edu_first=False, top_line_gold=False):
+    """The Episode 2 resume, one flag per move:
+    cols 2 → 1 (move 2), decor: skill bars, stars, icons, photo (move 2), gap 0-10: white space (move 2),
+    bold: how many job titles are bold on their own line (move 1), headers 0/1: standard section names
+    (move 3; 0 = vague 'MY JOURNEY' style labels), bullets: short bullets instead of paragraphs (move 4),
+    star: a gold star on the first bullet (move 4), headline: characters of HEADLINE typed under the
+    name (move 5), glow_top / top_line_gold: the top line glows (the open loop)."""
+    pad = 34
+    img = Image.new("RGBA", (RES_W + 16, RES_H + 16), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((10, 12, RES_W + 10, RES_H + 12), radius=20, fill=(0, 0, 0, 60))
+    d.rounded_rectangle((0, 0, RES_W, RES_H), radius=20, fill=WHITE, outline=INK, width=6)
+    # name + headline
+    d.rounded_rectangle((pad, 30, pad + 300, 62), radius=8, fill=INK)
+    hl_y = 76
+    if headline:
+        txt = HEADLINE[:headline]
+        if glow_top or top_line_gold:
+            d.rounded_rectangle((pad - 10, hl_y - 8, RES_W - pad + 10, hl_y + 32), radius=10, fill=(255, 240, 190),
+                                outline=GOLD, width=3)
+        d.text((pad, hl_y + 12), txt, font=font(15), fill=GOLD_TEXT if top_line_gold else INK, anchor="lm")
+    else:
+        if glow_top:
+            d.rounded_rectangle((pad - 10, hl_y - 8, RES_W - pad + 10, hl_y + 32), radius=10, fill=(255, 240, 190),
+                                outline=GOLD, width=4)
+        d.rounded_rectangle((pad, hl_y + 4, pad + 220, hl_y + 20), radius=6, fill=LIGHT)
+    y = 128 + gap * 3
+    x0, x1 = pad, RES_W - pad
+    layout = {}
+    if cols == 2:  # sidebar on the left
+        sx1 = 210
+        d.rectangle((6, 112, sx1, RES_H - 6), fill=(232, 238, 246))
+        if decor:
+            d.ellipse((50, 128, 150, 228), fill=LIGHT, outline=INK, width=4)
+            img.alpha_composite(person_icon(GRAY, 50), (75, 150))
+        sy = 250
+        d.text((24, sy), "MY SUPERPOWERS" if not headers else "SKILLS", font=font(17), fill=MUTED, anchor="lm")
+        sy += 28
+        for i in range(5):
+            d.rounded_rectangle((24, sy, 120, sy + 10), radius=4, fill=LIGHT)
+            if decor:
+                d.rounded_rectangle((24, sy + 16, 190, sy + 26), radius=5, fill=LIGHT)
+                d.rounded_rectangle((24, sy + 16, 24 + 166 * (0.5 + 0.1 * ((i * 3) % 5)), sy + 26), radius=5, fill=BLUE)
+                for k in range(5):
+                    cx = 30 + k * 22
+                    col = GOLD if k < 3 + (i % 2) else LIGHT
+                    d.regular_polygon((cx, sy + 44, 9), 5, rotation=-18, fill=col)
+            sy += 62 if decor else 30
+        if decor:
+            for k in range(4):
+                d.ellipse((24 + k * 44, RES_H - 70, 60 + k * 44, RES_H - 34), fill=[BLUE, GREEN, RED, PURPLE][k])
+        x0 = sx1 + 20
+        layout["sidebar"] = (6, 112, sx1, RES_H - 6)
+
+    def header(label_std, label_vague):
+        nonlocal y
+        if headers:
+            d.text((x0, y), label_std, font=font(22), fill=INK, anchor="lm")
+            d.line((x0, y + 16, x1, y + 16), fill=INK, width=3)
+        else:
+            d.text((x0, y), label_vague, font=font(16), fill=GRAY, anchor="lm")
+        layout[label_std] = y
+        y += 34 + gap * 2
+
+    def experience():
+        nonlocal y
+        header("EXPERIENCE", "MY JOURNEY")
+        for j, title in enumerate(JOB_TITLES[:3 if cols == 1 else 2]):
+            if j < bold:
+                d.text((x0, y + 8), title if cols == 1 or len(title) < 20 else title.replace("CUSTOMER ", "CUST. "),
+                       font=font(21 if cols == 1 else 17), fill=INK, anchor="lm")
+                y += 28
+                d.rounded_rectangle((x0, y, x0 + 150, y + 10), radius=4, fill=GRAY)
+                d.rounded_rectangle((x1 - 90, y, x1, y + 10), radius=4, fill=LIGHT)
+                y += 22
+            else:
+                d.rounded_rectangle((x0, y, x0 + 120, y + 10), radius=4, fill=GRAY)
+                d.text((x0 + 130, y + 5), title.title()[:22 if cols == 2 else 40], font=font(13), fill=LIGHT, anchor="lm")
+                y += 22
+            layout[f"job{j}"] = y
+            if bullets:
+                for b in range(3):
+                    lw = (x1 - x0 - 30) * (0.92 - 0.18 * ((b + j) % 3))
+                    d.ellipse((x0 + 2, y + 2, x0 + 12, y + 12), fill=INK)
+                    if star and j == 0 and b == 0:
+                        d.regular_polygon((x0 + 7, y + 7, 13), 5, rotation=-18, fill=GOLD, outline=INK)
+                        d.rounded_rectangle((x0 + 24, y + 1, x0 + 24 + lw, y + 13), radius=5, fill=GREEN)
+                    else:
+                        d.rounded_rectangle((x0 + 24, y + 1, x0 + 24 + lw, y + 13), radius=5, fill=LIGHT if b else GRAY)
+                    y += 22
+            else:
+                for b in range(4):
+                    d.rounded_rectangle((x0, y + 1, x1 - (60 if b == 3 else 0), y + 9), radius=4, fill=LIGHT)
+                    y += 13
+            y += 14 + gap * 2
+
+    def education():
+        nonlocal y
+        header("EDUCATION", "WHERE I LEARNED")
+        d.rounded_rectangle((x0, y, x0 + 220, y + 12), radius=5, fill=GRAY)
+        d.rounded_rectangle((x1 - 90, y, x1, y + 10), radius=4, fill=LIGHT)
+        y += 40 + gap * 2
+
+    def skills():
+        nonlocal y
+        header("SKILLS", "WHAT I BRING")
+        sx = x0
+        for k, wdt in enumerate((110, 90, 130, 80)):
+            d.rounded_rectangle((sx, y, sx + wdt, y + 24), radius=12, fill=(226, 236, 250), outline=BLUE, width=2)
+            sx += wdt + 12
+        y += 40
+
+    if edu_first:
+        education()
+        experience()
+    else:
+        experience()
+        education()
+    if cols == 1:
+        skills()
+    elif decor and y < RES_H - 120:  # a crammed decorative footer in the main column
+        for k in range(3):
+            d.rounded_rectangle((x0, y + k * 14, x1, y + k * 14 + 8), radius=4, fill=(242, 214, 220))
+    return img, layout
+
+
+def fight_resume_img(**kw):
+    return fight_resume(**kw)[0]
+
+
+@lru_cache(None)
+def heat_overlay(k20, w=RES_W, h=RES_H):
+    """An eye-tracking style heat glow following a skim path (across the top, down the left, shorter and
+    shorter lines), revealed up to k20/20. An illustration, not real data."""
+    import numpy as np
+    path = scan_path(w, h)
+    n = max(1, int(len(path) * k20 / 20))
+    heat = np.zeros((h // 4, w // 4), np.float32)
+    yy, xx = np.mgrid[0:h // 4, 0:w // 4]
+    for (x, y) in path[:n]:
+        heat += np.exp(-(((xx - x / 4) ** 2) + ((yy - y / 4) ** 2)) / (2 * 9 ** 2))
+    heat = np.clip(heat / 6, 0, 1)
+    col = np.zeros((h // 4, w // 4, 4), np.float32)
+    # green → yellow → red
+    col[..., 0] = np.clip(heat * 2, 0, 1) * 255
+    col[..., 1] = np.clip(2 - heat * 2, 0, 1) * 220
+    col[..., 2] = 40
+    col[..., 3] = np.clip(heat * 1.4, 0, 0.75) * 255
+    im = Image.fromarray(col.astype(np.uint8), "RGBA").resize((w, h), Image.BILINEAR)
+    return im.filter(ImageFilter.GaussianBlur(6))
+
+
+@lru_cache(None)
+def scan_path(w=RES_W, h=RES_H):
+    """Points of a top-down skim: a full sweep across the top, then down the left with shrinking sweeps."""
+    pts = []
+    rows = [(60, 0.95), (110, 0.85), (200, 0.6), (300, 0.45), (400, 0.35), (500, 0.25), (600, 0.2), (700, 0.12)]
+    for y, reach in rows:
+        for k in range(14):
+            pts.append((40 + (w - 80) * reach * k / 13, y))
+        pts.append((40, y + 50))
+    return tuple(pts)

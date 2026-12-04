@@ -194,6 +194,8 @@ About 188 words per minute (AnimeGainz's measured pace) → **1,000–1,250 word
 
 Progress (2026-12-03): the hero is designed ([Hiro](../brand/characters/hiro.md), with Higgsfield prompts), the [style guide](../brand/style.md) exists, and the [Episode 1 script](../episodes/01-every-type-of-job-seeker/script.md) is drafted and sourced. Hiro's master sheet was generated in ChatGPT and approved ([hiro_sheet_v1.png](../brand/characters/hiro/hiro_sheet_v1.png)). Run 2 produced all Episode 1 character art (9 of 9 approved, plus transparent cutouts). Next: the voiceover, then assembling the pilot in the editor.
 
+Progress (2026-12-04): Episode 1 is finished with the LandedBy plug, and **Episode 2 ("Beat the 7-Second Scan", plan topic #7, as a boss fight) is finished**, with arena mode and four AI video clips. Two of the 6–10 launch backlog are done; Episode 3 is teased as Boss 2, "Tell me about yourself" (topic #9).
+
 
 1. **Decide the inputs:** page name and handle; the service's name, how it works, and the free offer, so scripts can plug it truthfully.
 2. **Design the cast** in Higgsfield: the hero's character sheet (several batch-of-4 rounds), the ATS robot, the recruiter, and the paper-studio location. Save each as an element.

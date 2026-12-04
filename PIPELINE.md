@@ -23,6 +23,20 @@ character bible ─► art (ChatGPT) ─► review ─► cutouts ────�
 | 8 | Polish | ✅ synthesized music and 224 effect cues (one on every graphic entrance), music 20 dB under the voice, **−14.0 LUFS, true peak −1.3 dBFS**, captions on real word timestamps |
 | 9 | Cover, caption, publish | ✅ **v2 with the LandedBy waitlist plug, licensed voice (Creator plan): `export/ep01_v2.mp4`, 6:14.5, −14.0 LUFS** ([contact sheet](episodes/01-every-type-of-job-seeker/export/ep01_v2_contact_sheet.jpg)); caption updated. Publish once landedby.com is live. Earlier note: 🔶 [cover_v1.png](episodes/01-every-type-of-job-seeker/export/cover_v1.png) and [caption.txt](episodes/01-every-type-of-job-seeker/export/caption.txt) done. **Before publishing:** re-record the narration on a paid ElevenLabs plan (decision 22) and re-render (`render/ep01_full.py`, about 2 minutes). Clips 06 and 12b and the plug's scenes wait on the service. |
 
+## Episode 2 status (2026-12-04)
+
+"Beat the 7-Second Scan (Boss Fight #1)": the first episode with **arena mode, hit combos and AI video**, made end to end by Claude Code in one session.
+
+| # | Step | Status |
+|---|---|---|
+| 1 | Research and script | ✅ [research.md](episodes/02-beat-the-7-second-scan/research.md) (Ladders 2018 via HR Dive; the original PDF link is dead), [script.md](episodes/02-beat-the-7-second-scan/script.md): 834 words, five moves + plug at 43% |
+| 2 | Character design | ✅ The boss: [brand/characters/the-scan.md](brand/characters/the-scan.md) |
+| 3 | Character art | ✅ The Scan + 6 Hiro poses with the blue badge, all first try ($0.61) |
+| 4–5 | Narration text, voice | ✅ 12 clips, 4:38, 180 words per minute; 8 re-records, better takes kept ([measurements](brand/voice.md#episode-2-measurements-final-takes-2026-12-04)) |
+| 6 | **Video clips** | ✅ 4 Seedance 2.5 clips through ElevenLabs (720p, 5 s, no audio), start frames composed in code: V1 boss reveal, V2 Hiro close-up, V3 the finishing beam, V4 the shatter. All on-model. [Flow](https://elevenlabs.io/app/flows/5bc1uwpfWwMdLAk5sHNy) |
+| 7–8 | Render and sound | ✅ [render/ep02_full.py](render/ep02_full.py): **`export/ep02_v1.mp4`, 5:01.4, −14.1 LUFS, true peak −1.9 dBFS** (re-rendered after the "résumé" fix, 320k audio); Instagram cut `ep02_v1_instagram.mp4`. Battle music under the arena. [Contact sheet](episodes/02-beat-the-7-second-scan/export/ep02_v1_contact_sheet.jpg) |
+| 9 | Covers, captions | ✅ [cover_vertical_v1.png](episodes/02-beat-the-7-second-scan/export/cover_vertical_v1.png), [thumb_youtube_v1.png](episodes/02-beat-the-7-second-scan/export/thumb_youtube_v1.png), captions for Instagram, TikTok and YouTube (with chapters). **Publish after Episode 1**, once landedby.com is live. |
+
 ## The steps
 
 | # | Step | Who and tool | In → out | Notes |
@@ -34,6 +48,7 @@ character bible ─► art (ChatGPT) ─► review ─► cutouts ────�
 | 5 | **Review the art** | Claude Code | Downloads → `brand/characters/<name>/` | Only files downloaded after the run started are opened. Claude Code crops heads next to the master to check the face and streak, checks for text, and saves keepers with clear names. |
 | 6 | **Cutouts** | `tools/cutout.py` | images → `cutouts/*.png` | Removes only the white connected to the edges, so white sneakers, shirts and paper survive. Checked on a dark background. |
 | 7 | **Narration text** | generated from `script.md` | → `narration.md` + the voiceover prompt | One clip per script section; numbers spelled out. Regenerate, never hand-edit. |
+| 7b | **Video clips** (from Episode 2) | Claude Code: compose start frames in code (set + cutouts), upload, Seedance 2.5 through the ElevenLabs plugin | frame → 5 s clip in `episodes/NN/video/` | Price with `estimate_only` first; **test one clip** before the batch. 720p is enough (flat art scales up cleanly). Describe motion only; end with the style lock. |
 | 8 | **Voice** | **Claude Code with the ElevenLabs plugin** (one flow per episode, one node per clip, settings in [voice.md](brand/voice.md)); the browser runs remain a fallback | clip text → `episodes/NN/audio/*.mp3` + `*.words.json` | You only choose the voice. Record on a paid plan (commercial license). The speech call returns word timestamps. |
 | 9 | **Check the voice** | [tools/narration_qc.py](tools/narration_qc.py) | clips → measurements | Pace against target, real pauses at sentence ends, loudness, peaks. Flagged clips get one re-record; the better take wins. |
 | 10 | **Render** | [render/](render/README.md) (`kit.py` + an episode file) | words + art + set → stills → mp4 | One Scene per section, graphics placed on the words that name them. Review `--stills` first; the full episode renders in about 2 minutes. |
@@ -91,6 +106,20 @@ Rules every run includes: only the named sites; never buy, upgrade, change setti
 - **Mixing by numbers:** the first music level measured 23 dB under the voice, likely inaudible on phones; 20 dB is the setting now. An audit of cues against entrances found four silent ones.
 - **The export is about 25 MB at CRF 18** for 5:38 of mostly flat graphics; renders are fast (2 minutes, 8 processes; stills in 5 seconds).
 
+### Episode 2 (2026-12-04)
+
+- **Compose video start frames in code, not with an image model.** Set + approved cutouts + rim light → Seedance only adds motion, so the design stays exact. 4 of 4 clips were on-model on the first take.
+- **Price video first.** Seedance 2.5 through ElevenLabs: **1080p ≈ 37.6K credits per 5 s clip, 720p ≈ 16.8K.** Four clips at 1080p (150K) were more than the month's balance; 720p upscaled to 1080p looks clean for flat cel art.
+- **Test one clip before the batch** (V2, Hiro, the riskiest), then run the rest.
+- **AI clips have their own timing.** V4's burst landed 3.5 s in; start the clip mid-way (`start=1.0`) so the moment lands on the beat. Tile frames (`fps=1.2,tile=3x2`) to find it.
+- **A sharp impact sound overshoots in AAC.** The mix measured −1.3 dBFS but the AAC export +0.7 dBTP. A 0.5 ms noise attack was the cause; softening it to 3 ms plus a −3 dBFS limiter gave −1.9.
+- **Listen for pronunciation, not just pace.** The QC numbers can't hear "re-ZOOM" vs "REZ-oo-may"; the owner caught it. Write "résumé" in narration (now automatic in `tools/make_narration.py`), and A/B a doubtful word in a ~130-credit test clip before re-recording.
+- **The AAC encoder can overshoot one transient by 3 dB at 192k** even when the mix is clean (−1.9 dBTP in the WAV, +1.1 in the mp4). 320k fixed it. Check `sound.measure` on the export, not just the mix.
+- **Short labeled lists slow the voice down** ("Experience. Education. Skills." → 154 words per minute). Join list items with commas when pace matters.
+- **The caption markup eats "+"** in `text_card` lines; write "&" in plain text.
+- **Exports are bigger now:** 71.5 MB for 5:00 (Episode 1 was 25 MB for 6:14) because of the dark gradients, the glowing grid and the video clips. Still far under the platforms' limits; mp4s stay git-ignored.
+- **Contrast makes the arena feel big.** Returning to the light studio for the plug, the test and the CTA keeps the fight from getting tiring.
+
 ## Running costs so far
 
 ChatGPT and Gemini (existing subscriptions); no Higgsfield.
@@ -99,4 +128,12 @@ ChatGPT and Gemini (existing subscriptions); no Higgsfield.
 |---|---|
 | OpenAI images (API) | Model test 2 images (earlier session) + 7 Episode 1 images: 24.6k input and 9.6k output tokens, about **$0.49** (image input $8/M, output $30/M; [log](logs/image_generations.csv)) |
 | ElevenLabs | **Free plan: 8,681 of 10,000 monthly credits** (auditions 682, clips 5,389, re-records 2,610). $0, but not licensed for commercial use. Starter (about $6/month, 30,000 credits) covers the re-record (about 5,730). |
+| Music and effects | $0 (synthesized in code) |
+
+| Episode 2 | Spend |
+|---|---|
+| OpenAI images (API) | The Scan (2 designs) + 6 Hiro poses: 32.2k input and 11.7k output tokens, about **$0.61** |
+| ElevenLabs voice | 12 clips 4,697 + 8 re-records 3,259 = 7,956 credits, plus the "résumé" fix: 2 test clips 280 + 6 clips 2,248 + 4 retakes 1,538 = 3,822 → **11,778 credits** (Creator) |
+| ElevenLabs video | 4 Seedance 2.5 clips at 720p, 16,803 each = **67,211 credits** (about $12 at the API rate shown) |
+| Left this month | **about 35,100 of 122,319 credits** (resets about 2027-01-04): enough for about 4 more episodes' voice, **not** for another four-clip batch |
 | Music and effects | $0 (synthesized in code) |

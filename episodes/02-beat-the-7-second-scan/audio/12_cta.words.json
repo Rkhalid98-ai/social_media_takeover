@@ -1,0 +1,298 @@
+{
+ "clip": "12",
+ "title": "CTA",
+ "audio": "12_cta.mp3",
+ "text": "So tonight, bold your titles and write your headline. And if you want your résumé tailored to every job on auto, the Landed By waitlist is in our bio. Comment your new headline, and follow so you catch the next episode, where we take on boss number two: \"Tell me about yourself.\" Your arc continues.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "LzXSpTC1Eqye4E8XDjWv",
+ "note": "re-recorded with 'résumé' spelled with accents so the voice says the noun",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "So",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "text": "tonight,",
+   "start": 0.255,
+   "end": 0.743
+  },
+  {
+   "text": "bold",
+   "start": 0.871,
+   "end": 1.161
+  },
+  {
+   "text": "your",
+   "start": 1.207,
+   "end": 1.324
+  },
+  {
+   "text": "titles",
+   "start": 1.37,
+   "end": 1.811
+  },
+  {
+   "text": "and",
+   "start": 1.904,
+   "end": 2.078
+  },
+  {
+   "text": "write",
+   "start": 2.136,
+   "end": 2.368
+  },
+  {
+   "text": "your",
+   "start": 2.392,
+   "end": 2.508
+  },
+  {
+   "text": "headline.",
+   "start": 2.554,
+   "end": 3.111
+  },
+  {
+   "text": "And",
+   "start": 3.239,
+   "end": 3.355
+  },
+  {
+   "text": "if",
+   "start": 3.402,
+   "end": 3.46
+  },
+  {
+   "text": "you",
+   "start": 3.495,
+   "end": 3.564
+  },
+  {
+   "text": "want",
+   "start": 3.622,
+   "end": 3.785
+  },
+  {
+   "text": "your",
+   "start": 3.831,
+   "end": 3.959
+  },
+  {
+   "text": "résumé",
+   "start": 4.005,
+   "end": 4.47
+  },
+  {
+   "text": "tailored",
+   "start": 4.528,
+   "end": 4.899
+  },
+  {
+   "text": "to",
+   "start": 4.923,
+   "end": 4.992
+  },
+  {
+   "text": "every",
+   "start": 5.097,
+   "end": 5.329
+  },
+  {
+   "text": "job",
+   "start": 5.375,
+   "end": 5.596
+  },
+  {
+   "text": "on",
+   "start": 5.666,
+   "end": 5.735
+  },
+  {
+   "text": "auto,",
+   "start": 5.793,
+   "end": 6.223
+  },
+  {
+   "text": "the",
+   "start": 6.281,
+   "end": 6.385
+  },
+  {
+   "text": "Landed",
+   "start": 6.444,
+   "end": 6.78
+  },
+  {
+   "text": "By",
+   "start": 6.815,
+   "end": 6.92
+  },
+  {
+   "text": "waitlist",
+   "start": 7.012,
+   "end": 7.512
+  },
+  {
+   "text": "is",
+   "start": 7.581,
+   "end": 7.709
+  },
+  {
+   "text": "in",
+   "start": 7.767,
+   "end": 7.825
+  },
+  {
+   "text": "our",
+   "start": 7.872,
+   "end": 7.964
+  },
+  {
+   "text": "bio.",
+   "start": 8.022,
+   "end": 8.545
+  },
+  {
+   "text": "Comment",
+   "start": 8.673,
+   "end": 9.067
+  },
+  {
+   "text": "your",
+   "start": 9.114,
+   "end": 9.218
+  },
+  {
+   "text": "new",
+   "start": 9.265,
+   "end": 9.381
+  },
+  {
+   "text": "headline,",
+   "start": 9.439,
+   "end": 9.95
+  },
+  {
+   "text": "and",
+   "start": 9.985,
+   "end": 10.124
+  },
+  {
+   "text": "follow",
+   "start": 10.194,
+   "end": 10.542
+  },
+  {
+   "text": "so",
+   "start": 10.612,
+   "end": 10.704
+  },
+  {
+   "text": "you",
+   "start": 10.762,
+   "end": 10.844
+  },
+  {
+   "text": "catch",
+   "start": 10.89,
+   "end": 11.122
+  },
+  {
+   "text": "the",
+   "start": 11.18,
+   "end": 11.25
+  },
+  {
+   "text": "next",
+   "start": 11.296,
+   "end": 11.494
+  },
+  {
+   "text": "episode,",
+   "start": 11.54,
+   "end": 12.156
+  },
+  {
+   "text": "where",
+   "start": 12.214,
+   "end": 12.388
+  },
+  {
+   "text": "we",
+   "start": 12.423,
+   "end": 12.492
+  },
+  {
+   "text": "take",
+   "start": 12.538,
+   "end": 12.747
+  },
+  {
+   "text": "on",
+   "start": 12.794,
+   "end": 12.933
+  },
+  {
+   "text": "boss",
+   "start": 12.991,
+   "end": 13.27
+  },
+  {
+   "text": "number",
+   "start": 13.34,
+   "end": 13.549
+  },
+  {
+   "text": "two:",
+   "start": 13.595,
+   "end": 14.025
+  },
+  {
+   "text": "\"Tell",
+   "start": 14.048,
+   "end": 14.315
+  },
+  {
+   "text": "me",
+   "start": 14.361,
+   "end": 14.431
+  },
+  {
+   "text": "about",
+   "start": 14.466,
+   "end": 14.675
+  },
+  {
+   "text": "yourself.\"",
+   "start": 14.71,
+   "end": 15.394
+  },
+  {
+   "text": "Your",
+   "start": 15.615,
+   "end": 15.812
+  },
+  {
+   "text": "arc",
+   "start": 15.859,
+   "end": 15.998
+  },
+  {
+   "text": "continues.",
+   "start": 16.045,
+   "end": 16.997
+  }
+ ]
+}

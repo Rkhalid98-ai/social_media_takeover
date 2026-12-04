@@ -48,7 +48,7 @@ Pace is words over the whole file. Pauses are the audio's real silences at each 
 
 | Clip | Length | Words per minute | Sentence pauses | LUFS / peak | Take |
 |---|---|---|---|---|---|
-| 01 Hook | 18.5 s | 211 (target 205) | 0.16–0.37 s | −18.1 / −2.1 | audition at speed 0.93 |
+| 01 Hook | 24.9 s | 197 (target 205) | 0.35–0.65 s | résumé take 2 |
 | 02 Seven-second problem | 15.4 s | 191 | 0.37–0.63 s | −18.2 / −2.4 | 1 |
 | 03 New Grad | 42.6 s | 186 | 0.21–0.70 s | −17.7 / −2.0 | 1 |
 | 04 Career Switcher | 43.0 s | 197 | 0.15–0.71 s | −17.8 / −1.7 | 2 (take 1 had a 1.2 s dead-air pause) |
@@ -77,7 +77,33 @@ From `episodes/01-every-type-of-job-seeker/audio/takes/01_hook_take1.mp3`. The d
 | Pauses between sentence groups | 0.30 s, 0.28 s | 0.3–0.5 s | Tight |
 | Loudness | −17.9 LUFS, peak −2.8 dBFS | normalize to about −14 LUFS in the final mix | Fine (no clipping, steady level) |
 
+### Episode 2 measurements (final takes, 2026-12-04)
+
+Recorded on Creator (licensed) in the flow [Episode 2 narration](https://elevenlabs.io/app/flows/SrKfQ0qksY7Fro2cw4YU), same voice and settings. 8 of 12 clips flagged on take 1 (mostly **slow**); one re-record each, better take kept. Takes 1/2 of every re-recorded clip are in `episodes/02-beat-the-7-second-scan/audio/takes/`.
+
+| Clip | Length | Words per minute | Sentence pauses | Take |
+|---|---|---|---|---|
+| 01 Hook | 23.9 s | 206 (target 205) | 0.19–0.55 s | 1 |
+| 02 Know your enemy | 28.6 s | 174 | 0.15–0.55 s | résumé take 2 |
+| 03 Move 1 | 26.3 s | 160 (−15%) | 0.26–0.85 s | 1 (take 2 slower, 153) |
+| 04 Move 2 | 19.7 s | 183 | 0.23–0.54 s | 2 (take 1: 169) |
+| 05 Move 3 | 27.2 s | 154 (−18%) | 0.24–0.88 s | 1 (take 2 slower, 142) |
+| 06 Plug | 32.0 s | 180 | 0.38–0.66 s | résumé take 1 |
+| 07 Move 4 | 31.1 s | 185 | 0.15–0.64 s | 2 (take 1 had a 0.09 s run-on) |
+| 08 Finisher | 26.0 s | 164 (−13%) | 0.29–0.66 s | 1 (take 2 had no pauses) |
+| 09 Seven-second test | 17.0 s | 227 (+21%) | 0.17–0.27 s | résumé take 2 (take 1 was 234) |
+| 10 A week you can copy | 18.3 s | 174 | 0.25–0.51 s | 2 (take 1: 154) |
+| 11 Expectations | 10.9 s | 187 | 0.13–0.20 s | résumé take 1 |
+| 12 CTA | 17.0 s | 194 | 0.24–0.40 s | résumé take 2 (take 1 ran sentences together) |
+| **Total** | **4:39** | **179** | | 834 words; 7,956 credits + 3,822 for the résumé fix |
+
+**The résumé fix (2026-12-04, after the owner watched the first cut):** the voice said "resume" as the verb ("re-ZOOM"). An A/B test (current vs "résumé" vs "rez-oo-may") picked **"résumé"**, so the six clips with the word (01, 02, 06, 09, 11, 12) were re-recorded with it; the old takes are `takes/*_rezoom.*`. Four of the six were flagged and re-recorded once more; the better take is kept. Test clips: `review/ep02/resume_pronunciation_compare.mp3` (not in git).
+
+**Why it ran slow:** this script is full of short labeled lists ("Move one: the Title Strike." "Experience. Education. Skills."), and the voice pauses at every full stop. Lists read as deliberate on screen, so the slow clips were kept. For future scripts, join list items with commas when pace matters.
+
 ## Rules for every episode
+
+- **Write "résumé" (with accents) in the narration**, never "resume": without them the voice says the verb. `tools/make_narration.py` does it automatically; captions and word lookups ignore accents, so the screen still says RESUME. (Episode 1 still has the verb pronunciation: 23 times in 10 clips, a re-record is pending.)
 
 - **Same voice, model and settings every time.** A changed setting sounds like a different person.
 - **Record one clip per script section** (from the episode's `narration.md`), so one section can be redone without re-recording the rest.

@@ -49,6 +49,20 @@ Preview of all six forms on the set: [episodes/01-every-type-of-job-seeker/frame
 
 **Run 1 log (2026-12-03):** ChatGPT made 3 sheets; Gemini made only 1 before it stopped working (cause unknown). All four came out nearly identical, so the prompt holds the design steady. Rejected: the streak on the wrong side (3 of 4), a paper-texture background (1), a pin without the arrow and a side view facing the wrong way (Gemini). Rejected sheets stay in Downloads, not the repo.
 
+**Added 2026-12-04 for Episode 2** (Claude Code, `tools/gen_image.py`: gpt-image-2.6-sunburst, transparent, 1024×1536, references: master sheet + hands-in-pockets + determined-blue). All six wear the **blue Lv 2 badge** (he leveled up at the end of Episode 1) and passed the art checklist on the first try (face, streak on the right of the picture, blank badge, no text). Cropped versions in [hiro/cutouts/](hiro/cutouts/). Cost: about $0.45 (with the boss, $0.61).
+
+| Asset | File | Used for |
+|---|---|---|
+| Fighting stance (three-quarter, facing right) | [hiro_stance-blue_v1.png](hiro/hiro_stance-blue_v1.png) | His default pose in the arena; the V2 video's start frame |
+| Pointing strike (lunging right, arm out) | [hiro_strike-blue_v1.png](hiro/hiro_strike-blue_v1.png) | Every hit; the beam starts at his fingertip (found from the cutout's alpha) |
+| Exhausted (slumped, sweat drop) | [hiro_exhausted-blue_v1.png](hiro/hiro_exhausted-blue_v1.png) | §6 "the grind" |
+| Victory (resume held high, shouting) | [hiro_victory-blue_v1.png](hiro/hiro_victory-blue_v1.png) | The V3 video's start frame; BOSS DEFEATED |
+| Shocked, blue badge | [hiro_shocked-blue_v1.png](hiro/hiro_shocked-blue_v1.png) | §1–2 (replaces the gray-badge shocked pose from now on) |
+| Showing his resume (three-quarter, facing right) | [hiro_showing-blue_v1.png](hiro/hiro_showing-blue_v1.png) | §9 the seven-second test with a friend |
+| Head-and-shoulders portrait (1024×1024, transparent) | [hiro_portrait-blue_v1.png](hiro/hiro_portrait-blue_v1.png) | Profile pictures ([options](../../strategy/social-profiles.md#profile-picture-2026-12-04)), channel icons; 1 of 2 variations, about $0.18 |
+
+**In motion (Episode 2):** in the ElevenLabs/Seedance clips (start frames composed in code from these cutouts), Hiro stayed on-model through a slow push-in to a close-up (V2) and a gold energy blast (V3). Strong colored light tints his hair (red in V2, gold in V3); that reads as lighting, not drift. In the arena the renderer adds a red rim light on his right edge (`kit.rim_lit`).
+
 ## Who he is
 
 **Hiro** is 23, a few months into a job hunt that isn't working yet: smart, a little tired, stubborn about not giving up. He's the viewer's stand-in, so every fix in an episode is something *he* tries. His **lanyard badge** shows how far he's gotten (gray → blue → purple → gold).

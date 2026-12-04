@@ -1,0 +1,503 @@
+{
+ "clip": "06",
+ "title": "Product plug: LandedBy",
+ "audio": "06_product-plug.mp3",
+ "text": "Now, here's the catch. Those first three moves, you do once. But the best version of your résumé changes with every job: which skills lead, which wins go first, which words match the posting. Doing that for every application, every single day, is the grind. So we're building Landed By. It finds jobs that fit you, tailors your résumé and cover letter to every single one, and applies for you. You learn the moves; it does the grind. It's not open yet, so join the waitlist and be first in. The link is in our bio.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "C2RJyvREZigkjenlKXjn",
+ "note": "re-recorded with 'résumé' spelled with accents so the voice says the noun",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "Now,",
+   "start": 0.0,
+   "end": 0.395
+  },
+  {
+   "text": "here's",
+   "start": 0.453,
+   "end": 0.65
+  },
+  {
+   "text": "the",
+   "start": 0.685,
+   "end": 0.755
+  },
+  {
+   "text": "catch.",
+   "start": 0.789,
+   "end": 1.347
+  },
+  {
+   "text": "Those",
+   "start": 1.753,
+   "end": 1.985
+  },
+  {
+   "text": "first",
+   "start": 2.032,
+   "end": 2.252
+  },
+  {
+   "text": "three",
+   "start": 2.287,
+   "end": 2.485
+  },
+  {
+   "text": "moves,",
+   "start": 2.531,
+   "end": 3.019
+  },
+  {
+   "text": "you",
+   "start": 3.111,
+   "end": 3.228
+  },
+  {
+   "text": "do",
+   "start": 3.297,
+   "end": 3.39
+  },
+  {
+   "text": "once.",
+   "start": 3.495,
+   "end": 4.04
+  },
+  {
+   "text": "But",
+   "start": 4.447,
+   "end": 4.598
+  },
+  {
+   "text": "the",
+   "start": 4.632,
+   "end": 4.702
+  },
+  {
+   "text": "best",
+   "start": 4.76,
+   "end": 4.992
+  },
+  {
+   "text": "version",
+   "start": 5.05,
+   "end": 5.364
+  },
+  {
+   "text": "of",
+   "start": 5.41,
+   "end": 5.468
+  },
+  {
+   "text": "your",
+   "start": 5.515,
+   "end": 5.631
+  },
+  {
+   "text": "résumé",
+   "start": 5.677,
+   "end": 6.095
+  },
+  {
+   "text": "changes",
+   "start": 6.153,
+   "end": 6.56
+  },
+  {
+   "text": "with",
+   "start": 6.606,
+   "end": 6.734
+  },
+  {
+   "text": "every",
+   "start": 6.827,
+   "end": 7.129
+  },
+  {
+   "text": "job:",
+   "start": 7.175,
+   "end": 7.697
+  },
+  {
+   "text": "which",
+   "start": 7.86,
+   "end": 8.057
+  },
+  {
+   "text": "skills",
+   "start": 8.092,
+   "end": 8.406
+  },
+  {
+   "text": "lead,",
+   "start": 8.464,
+   "end": 8.8
+  },
+  {
+   "text": "which",
+   "start": 8.847,
+   "end": 9.044
+  },
+  {
+   "text": "wins",
+   "start": 9.091,
+   "end": 9.311
+  },
+  {
+   "text": "go",
+   "start": 9.369,
+   "end": 9.509
+  },
+  {
+   "text": "first,",
+   "start": 9.578,
+   "end": 10.089
+  },
+  {
+   "text": "which",
+   "start": 10.147,
+   "end": 10.356
+  },
+  {
+   "text": "words",
+   "start": 10.403,
+   "end": 10.635
+  },
+  {
+   "text": "match",
+   "start": 10.693,
+   "end": 10.89
+  },
+  {
+   "text": "the",
+   "start": 10.937,
+   "end": 11.006
+  },
+  {
+   "text": "posting.",
+   "start": 11.053,
+   "end": 11.668
+  },
+  {
+   "text": "Doing",
+   "start": 12.016,
+   "end": 12.283
+  },
+  {
+   "text": "that",
+   "start": 12.33,
+   "end": 12.469
+  },
+  {
+   "text": "for",
+   "start": 12.527,
+   "end": 12.632
+  },
+  {
+   "text": "every",
+   "start": 12.725,
+   "end": 12.945
+  },
+  {
+   "text": "application,",
+   "start": 13.003,
+   "end": 13.758
+  },
+  {
+   "text": "every",
+   "start": 13.816,
+   "end": 14.095
+  },
+  {
+   "text": "single",
+   "start": 14.141,
+   "end": 14.443
+  },
+  {
+   "text": "day,",
+   "start": 14.478,
+   "end": 14.849
+  },
+  {
+   "text": "is",
+   "start": 14.873,
+   "end": 15.047
+  },
+  {
+   "text": "the",
+   "start": 15.105,
+   "end": 15.174
+  },
+  {
+   "text": "grind.",
+   "start": 15.233,
+   "end": 15.859
+  },
+  {
+   "text": "So",
+   "start": 16.161,
+   "end": 16.301
+  },
+  {
+   "text": "we're",
+   "start": 16.359,
+   "end": 16.544
+  },
+  {
+   "text": "building",
+   "start": 16.579,
+   "end": 16.881
+  },
+  {
+   "text": "Landed",
+   "start": 16.951,
+   "end": 17.253
+  },
+  {
+   "text": "By.",
+   "start": 17.287,
+   "end": 17.763
+  },
+  {
+   "text": "It",
+   "start": 17.949,
+   "end": 18.089
+  },
+  {
+   "text": "finds",
+   "start": 18.123,
+   "end": 18.448
+  },
+  {
+   "text": "jobs",
+   "start": 18.541,
+   "end": 18.866
+  },
+  {
+   "text": "that",
+   "start": 18.901,
+   "end": 19.041
+  },
+  {
+   "text": "fit",
+   "start": 19.11,
+   "end": 19.296
+  },
+  {
+   "text": "you,",
+   "start": 19.354,
+   "end": 19.633
+  },
+  {
+   "text": "tailors",
+   "start": 19.726,
+   "end": 20.097
+  },
+  {
+   "text": "your",
+   "start": 20.144,
+   "end": 20.26
+  },
+  {
+   "text": "résumé",
+   "start": 20.329,
+   "end": 20.829
+  },
+  {
+   "text": "and",
+   "start": 20.875,
+   "end": 20.991
+  },
+  {
+   "text": "cover",
+   "start": 21.084,
+   "end": 21.328
+  },
+  {
+   "text": "letter",
+   "start": 21.386,
+   "end": 21.595
+  },
+  {
+   "text": "to",
+   "start": 21.653,
+   "end": 21.722
+  },
+  {
+   "text": "every",
+   "start": 21.827,
+   "end": 22.14
+  },
+  {
+   "text": "single",
+   "start": 22.187,
+   "end": 22.477
+  },
+  {
+   "text": "one,",
+   "start": 22.535,
+   "end": 22.837
+  },
+  {
+   "text": "and",
+   "start": 22.883,
+   "end": 23.034
+  },
+  {
+   "text": "applies",
+   "start": 23.069,
+   "end": 23.394
+  },
+  {
+   "text": "for",
+   "start": 23.452,
+   "end": 23.557
+  },
+  {
+   "text": "you.",
+   "start": 23.627,
+   "end": 24.056
+  },
+  {
+   "text": "You",
+   "start": 24.462,
+   "end": 24.59
+  },
+  {
+   "text": "learn",
+   "start": 24.683,
+   "end": 24.869
+  },
+  {
+   "text": "the",
+   "start": 24.904,
+   "end": 24.973
+  },
+  {
+   "text": "moves;",
+   "start": 25.02,
+   "end": 25.449
+  },
+  {
+   "text": "it",
+   "start": 25.473,
+   "end": 25.612
+  },
+  {
+   "text": "does",
+   "start": 25.681,
+   "end": 25.914
+  },
+  {
+   "text": "the",
+   "start": 25.96,
+   "end": 26.03
+  },
+  {
+   "text": "grind.",
+   "start": 26.076,
+   "end": 26.68
+  },
+  {
+   "text": "It's",
+   "start": 26.982,
+   "end": 27.179
+  },
+  {
+   "text": "not",
+   "start": 27.226,
+   "end": 27.377
+  },
+  {
+   "text": "open",
+   "start": 27.423,
+   "end": 27.632
+  },
+  {
+   "text": "yet,",
+   "start": 27.678,
+   "end": 28.073
+  },
+  {
+   "text": "so",
+   "start": 28.178,
+   "end": 28.305
+  },
+  {
+   "text": "join",
+   "start": 28.375,
+   "end": 28.549
+  },
+  {
+   "text": "the",
+   "start": 28.584,
+   "end": 28.654
+  },
+  {
+   "text": "waitlist",
+   "start": 28.688,
+   "end": 29.06
+  },
+  {
+   "text": "and",
+   "start": 29.106,
+   "end": 29.176
+  },
+  {
+   "text": "be",
+   "start": 29.234,
+   "end": 29.327
+  },
+  {
+   "text": "first",
+   "start": 29.385,
+   "end": 29.64
+  },
+  {
+   "text": "in.",
+   "start": 29.71,
+   "end": 30.128
+  },
+  {
+   "text": "The",
+   "start": 30.476,
+   "end": 30.593
+  },
+  {
+   "text": "link",
+   "start": 30.662,
+   "end": 30.871
+  },
+  {
+   "text": "is",
+   "start": 30.964,
+   "end": 31.057
+  },
+  {
+   "text": "in",
+   "start": 31.103,
+   "end": 31.15
+  },
+  {
+   "text": "our",
+   "start": 31.196,
+   "end": 31.278
+  },
+  {
+   "text": "bio.",
+   "start": 31.336,
+   "end": 32.044
+  }
+ ]
+}

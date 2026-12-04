@@ -50,6 +50,24 @@ Newest last. Each entry: what was decided, why, and where the details live. Open
 
 | 36 | **Two cuts of each episode:** the Instagram cut adds "COMMENT “LANDED” · WE'LL DM YOU THE LINK" (render with `--platform instagram`); TikTok and YouTube get the standard cut | Comment-to-DM only works where an auto-DM tool answers (Instagram); elsewhere the prompt would promise a DM that never comes. YouTube gets the clickable link in its description instead. | [strategy/social-profiles.md](strategy/social-profiles.md) |
 
+## 2026-12-04 (Episode 2)
+
+| # | Decision | Why | Details |
+|---|---|---|---|
+| 37 | **Episode 2: "Beat the 7-Second Scan (Boss Fight #1)"**: one boss fight, five moves, each takes 20 HP | Episode 1's end card promised it; the Ladders source was already checked; a fight frame justifies the extra animation and color the owner asked for | [script.md](episodes/02-beat-the-7-second-scan/script.md) |
+| 38 | **Arena mode**: teaching on grid paper, fighting in the dark arena; the plug, the bonus and the CTA return to the studio | More color and motion without losing the brand; contrast keeps the fight exciting | [style.md](brand/style.md#arena-mode-added-in-episode-2) |
+| 39 | **The Scan**, the first boss (an original stopwatch creature), design 1 of 2 | Matches Episode 1's teaser silhouette; the red rim segments read on the dark arena | [the-scan.md](brand/characters/the-scan.md) |
+| 40 | **AI video through ElevenLabs (Seedance 2.5)** for 4 big beats, at **720p**; start frames composed in code | Owner's choice to use ElevenLabs video. 1080p would have cost 150K credits (more than the balance); 720p cost 67K and scales cleanly. Code-made start frames keep the characters exact. | [PIPELINE.md](PIPELINE.md#episode-2-2026-12-04) |
+| 41 | **Ladders figures cited via HR Dive** (8 Nov 2018) | The PDF Episode 1 linked is gone (404) and the archive can't be fetched here; HR Dive quotes the findings directly. No sample size quoted. | [research.md](episodes/02-beat-the-7-second-scan/research.md) |
+| 42 | **One resume levels up through the episode** (each move fixes one thing on the same page) | The viewer sees progress accumulate; the final resume becomes the "loot" | [kit.py](render/kit.py) `fight_resume` |
+| 43 | **Battle music** (128 BPM, synthesized) under arena time; lo-fi elsewhere | Energy for the fight, calm for teaching; still $0 and license-free | [sound.py](render/sound.py) |
+| 44 | **A −3 dBFS limiter for Episode 2's mix** (`limit_db`); Episode 1 unchanged | AAC overshoot on sharp impacts put the export at +0.7 dBTP | [PIPELINE.md](PIPELINE.md#episode-2-2026-12-04) |
+| 45 | Hiro wears the **blue Lv 2 badge** in every Episode 2 pose; six new poses | Continuity with Episode 1's level-up; he doesn't level up again here (Lv 3 "Finalist" means interviews) | [hiro.md](brand/characters/hiro.md) |
+| 46 | Comment prompt: **"Comment your new headline"** (plus "LANDED" on the Instagram cut) | Easy, on-topic, and every comment shows the episode working | [captions](episodes/02-beat-the-7-second-scan/export/) |
+| 47 | Episode 2's CTA teases **Boss 2: "Tell me about yourself"** | Keeps the series promise going (plan topic #9) | [script.md](episodes/02-beat-the-7-second-scan/script.md) |
+| 48 | **Narration spells it "résumé"** (with accents); captions still show RESUME | The owner heard "re-ZOOM" (the verb) in the first cut. An A/B test (accents vs "rez-oo-may") picked the accents. `tools/make_narration.py` applies it to every episode; `kit.deaccent` keeps captions and word lookups working. Episode 2's six affected clips were re-recorded (3,822 credits with retakes). | [voice.md](brand/voice.md#rules-for-every-episode), [make_narration.py](tools/make_narration.py) |
+| 49 | **Episode 2's audio is encoded at 320 kbps AAC** (Episode 1 stays at 192k) | At 192k the encoder overshot one transient by 3 dB (+1.1 dBTP); 320k keeps the export at −1.9 dBTP with no other change | [ep02_full.py](render/ep02_full.py) |
+
 ## Still open
 
 | Decision | Blocks |
@@ -60,3 +78,6 @@ Newest last. Each entry: what was decided, why, and where the details live. Open
 | Hiro's final name ("Hiro" is also the *Big Hero 6* lead) | Trademark check, captions that mention him |
 | What the LandedBy waitlist offers beyond "be first in" (early access, a free batch, a founding price?) | A stronger reason to sign up now in Episode 2's plug |
 | Whether to launch before the service is live (a waitlist?) | Launch date |
+| A budget for AI video per episode (Episode 2 used 67K of the month's 122K ElevenLabs credits) | How many clips Episode 3 can have, or a plan upgrade |
+| Boss 2's design ("Tell me about yourself"), teased as an interviewer's chair | Episode 3 |
+| **Episode 1 says "re-ZOOM"** (23 times, clips 01–10): re-record those clips with "résumé" (~6,000 credits) | Publishing Episode 1. The owner chose to fix Episode 2 only for now (2026-12-04) |

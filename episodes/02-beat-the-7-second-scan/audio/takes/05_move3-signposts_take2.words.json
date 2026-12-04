@@ -1,0 +1,372 @@
+{
+ "clip": "05",
+ "title": "Move 3: Signposts",
+ "audio": "05_move3-signposts.mp3",
+ "text": "Move three: Signposts. A lack of section headers also turned recruiters off. So label every section with the name they expect: Experience. Education. Skills. Not \"My Journey.\" Not \"What I Bring.\" And keep the order simple: experience first, unless you're a new grad. Then education can lead. When the scan looks for your last job, it should land on it instantly. Hit three. The boss is down to forty percent.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "d6xBt7ETqMdTerGr2Km2",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "Move",
+   "start": 0,
+   "end": 0.395
+  },
+  {
+   "text": "three:",
+   "start": 0.43,
+   "end": 0.859
+  },
+  {
+   "text": "Signposts.",
+   "start": 1.126,
+   "end": 2.113
+  },
+  {
+   "text": "A",
+   "start": 2.276,
+   "end": 2.345
+  },
+  {
+   "text": "lack",
+   "start": 2.438,
+   "end": 2.624
+  },
+  {
+   "text": "of",
+   "start": 2.67,
+   "end": 2.717
+  },
+  {
+   "text": "section",
+   "start": 2.775,
+   "end": 3.065
+  },
+  {
+   "text": "headers",
+   "start": 3.111,
+   "end": 3.437
+  },
+  {
+   "text": "also",
+   "start": 3.495,
+   "end": 3.855
+  },
+  {
+   "text": "turned",
+   "start": 3.924,
+   "end": 4.145
+  },
+  {
+   "text": "recruiters",
+   "start": 4.18,
+   "end": 4.609
+  },
+  {
+   "text": "off.",
+   "start": 4.679,
+   "end": 5.155
+  },
+  {
+   "text": "So",
+   "start": 5.457,
+   "end": 5.654
+  },
+  {
+   "text": "label",
+   "start": 5.712,
+   "end": 6.014
+  },
+  {
+   "text": "every",
+   "start": 6.084,
+   "end": 6.293
+  },
+  {
+   "text": "section",
+   "start": 6.351,
+   "end": 6.676
+  },
+  {
+   "text": "with",
+   "start": 6.722,
+   "end": 6.85
+  },
+  {
+   "text": "the",
+   "start": 6.873,
+   "end": 6.943
+  },
+  {
+   "text": "name",
+   "start": 6.989,
+   "end": 7.163
+  },
+  {
+   "text": "they",
+   "start": 7.198,
+   "end": 7.326
+  },
+  {
+   "text": "expect:",
+   "start": 7.372,
+   "end": 8.022
+  },
+  {
+   "text": "Experience.",
+   "start": 8.185,
+   "end": 8.998
+  },
+  {
+   "text": "Education.",
+   "start": 9.16,
+   "end": 9.985
+  },
+  {
+   "text": "Skills.",
+   "start": 10.205,
+   "end": 10.913
+  },
+  {
+   "text": "Not",
+   "start": 11.053,
+   "end": 11.308
+  },
+  {
+   "text": "\"My",
+   "start": 11.343,
+   "end": 11.505
+  },
+  {
+   "text": "Journey.\"",
+   "start": 11.598,
+   "end": 12.156
+  },
+  {
+   "text": "Not",
+   "start": 12.318,
+   "end": 12.562
+  },
+  {
+   "text": "\"What",
+   "start": 12.585,
+   "end": 12.759
+  },
+  {
+   "text": "I",
+   "start": 12.806,
+   "end": 12.829
+  },
+  {
+   "text": "Bring.\"",
+   "start": 12.922,
+   "end": 13.456
+  },
+  {
+   "text": "And",
+   "start": 13.862,
+   "end": 14.002
+  },
+  {
+   "text": "keep",
+   "start": 14.071,
+   "end": 14.245
+  },
+  {
+   "text": "the",
+   "start": 14.28,
+   "end": 14.35
+  },
+  {
+   "text": "order",
+   "start": 14.408,
+   "end": 14.629
+  },
+  {
+   "text": "simple:",
+   "start": 14.698,
+   "end": 15.221
+  },
+  {
+   "text": "experience",
+   "start": 15.325,
+   "end": 16.033
+  },
+  {
+   "text": "first,",
+   "start": 16.08,
+   "end": 16.602
+  },
+  {
+   "text": "unless",
+   "start": 16.672,
+   "end": 16.962
+  },
+  {
+   "text": "you're",
+   "start": 16.997,
+   "end": 17.171
+  },
+  {
+   "text": "a",
+   "start": 17.194,
+   "end": 17.218
+  },
+  {
+   "text": "new",
+   "start": 17.276,
+   "end": 17.392
+  },
+  {
+   "text": "grad.",
+   "start": 17.438,
+   "end": 18.053
+  },
+  {
+   "text": "Then",
+   "start": 18.355,
+   "end": 18.634
+  },
+  {
+   "text": "education",
+   "start": 18.797,
+   "end": 19.47
+  },
+  {
+   "text": "can",
+   "start": 19.528,
+   "end": 19.656
+  },
+  {
+   "text": "lead.",
+   "start": 19.725,
+   "end": 20.178
+  },
+  {
+   "text": "When",
+   "start": 20.828,
+   "end": 21.002
+  },
+  {
+   "text": "the",
+   "start": 21.026,
+   "end": 21.095
+  },
+  {
+   "text": "scan",
+   "start": 21.119,
+   "end": 21.397
+  },
+  {
+   "text": "looks",
+   "start": 21.444,
+   "end": 21.629
+  },
+  {
+   "text": "for",
+   "start": 21.653,
+   "end": 21.757
+  },
+  {
+   "text": "your",
+   "start": 21.804,
+   "end": 21.896
+  },
+  {
+   "text": "last",
+   "start": 21.954,
+   "end": 22.198
+  },
+  {
+   "text": "job,",
+   "start": 22.256,
+   "end": 22.802
+  },
+  {
+   "text": "it",
+   "start": 22.93,
+   "end": 23.046
+  },
+  {
+   "text": "should",
+   "start": 23.081,
+   "end": 23.243
+  },
+  {
+   "text": "land",
+   "start": 23.29,
+   "end": 23.499
+  },
+  {
+   "text": "on",
+   "start": 23.568,
+   "end": 23.638
+  },
+  {
+   "text": "it",
+   "start": 23.684,
+   "end": 23.766
+  },
+  {
+   "text": "instantly.",
+   "start": 23.835,
+   "end": 24.648
+  },
+  {
+   "text": "Hit",
+   "start": 25.194,
+   "end": 25.449
+  },
+  {
+   "text": "three.",
+   "start": 25.495,
+   "end": 26.088
+  },
+  {
+   "text": "The",
+   "start": 26.738,
+   "end": 26.865
+  },
+  {
+   "text": "boss",
+   "start": 26.912,
+   "end": 27.179
+  },
+  {
+   "text": "is",
+   "start": 27.237,
+   "end": 27.307
+  },
+  {
+   "text": "down",
+   "start": 27.353,
+   "end": 27.527
+  },
+  {
+   "text": "to",
+   "start": 27.562,
+   "end": 27.62
+  },
+  {
+   "text": "forty",
+   "start": 27.725,
+   "end": 27.992
+  },
+  {
+   "text": "percent.",
+   "start": 28.05,
+   "end": 29.536
+  }
+ ]
+}

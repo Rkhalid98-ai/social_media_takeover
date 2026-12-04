@@ -7,6 +7,8 @@ Code that turns **voice clips + word timestamps + character art + the set** into
 | [kit.py](kit.py) | **Shared pieces**: colors, fonts, easing, word-timed captions (`Words`, `build_captions`), placement (`put`, `put_feet`), every device in style.md (below) and the ffmpeg `Encoder`. New episodes import from here. |
 | [ep01_full.py](ep01_full.py) | **Episode 1, the whole thing.** One `Scene` class per script section, timed by the clip's word timestamps; every graphic entrance registers a sound cue. Sections render in parallel, join, and get muxed with the soundtrack. → `episodes/01-…/export/ep01_v1.mp4` |
 | [sound.py](sound.py) | **Soundtrack**: 17 synthesized sound effects, a 16-bar lo-fi music loop (all original, made in code; saved in `brand/audio/`), and `build_mix`: voice + effects on every cue + music ducked under the voice, normalized to −14 LUFS, true peak under −1.5 dBTP |
+| [ep02_full.py](ep02_full.py) | **Episode 2, Boss Fight #1.** Same machinery plus the fight system: `arena_keys` (studio ↔ arena per section), `hp0`/`hit()` (beam, flash, shake, impact, −dmg, HP chip), `tick()` (move tracker), `video()` (ElevenLabs clips played full-frame, with HUD and captions on top), `MoveScene` (title card → teach with the boss in the corner → the hit). → `episodes/02-…/export/ep02_v1.mp4` |
+| [ep02_covers.py](ep02_covers.py), [ep02_contact_sheet.py](ep02_contact_sheet.py) | Episode 2's vertical cover, YouTube thumbnail and contact sheet |
 | [ep01_cover.py](ep01_cover.py) | The cover: "WHICH ONE ARE YOU?" over the six forms (`export/cover_v1.png`) |
 | [ep01_contact_sheet.py](ep01_contact_sheet.py) | A key-frame contact sheet taken from the exported mp4 (`export/ep01_v1_contact_sheet.jpg`) |
 | [ep01_hook_animatic.py](ep01_hook_animatic.py) | The first test: the hook from take 1, timed by pause detection ([hook_animatic_v1.mp4](../episodes/01-every-type-of-job-seeker/frames/hook_animatic_v1.mp4)). Superseded by ep01_full.py; kept as the simplest example. |
@@ -56,8 +58,15 @@ This is the look approved on 2026-12-03. New scenes should follow it.
 
 **Colors:** ink `#1B2333`; red `#E5484D`; caption green `#118C4F`; caption gold `#B07000`; card numbers in brand gold `#F2B33D`. See [../brand/style.md](../brand/style.md).
 
+## Added for Episode 2 (2026-12-04)
+
+**Kit:** `arena_background`, `studio_arena`, `outer_glow`, `boss`, `rim_lit`, `hp_bar`, `move_tracker`, `impact`, `focus_lines`, `dmg_text`, `big_text`, `shake`/`offset_frame`, `flash`, `camera` (zoom), `confetti`, `sparkles`, `breathing`/`put_char` (idle breathing and a squash-and-stretch landing, so Hiro is never a still cutout), `VideoClip` (decodes an AI clip once to 1080p/30 fps JPEGs in `build/clips/`), `fight_resume` (one resume, a flag per fix, with a layout dict so graphics can point at its rows), `heat_overlay`/`scan_path` (an illustrated skim path), and `calendar_image` now takes a custom week.
+
+**Sound:** `hit`, `slash`, `charge`, `glitch`, `shatter`, `victory`, and `battle_loop_v1.wav` (128 BPM, A minor). `build_mix(..., battle_spans=, limit_db=)`: the battle loop plays under arena time (computed from the scenes), and Episode 2 adds a −3 dBFS limiter because sharp impacts overshoot about 2 dB in the AAC encode (lesson in PIPELINE.md).
+
+**Video clips:** start frames are composed **in code** (arena + cutouts; `episodes/02-…/frames/v*_start.png`), so characters stay exact, then animated by Seedance 2.5 through ElevenLabs. Clips live in `episodes/02-…/video/` (committed; they cost credits). A clip can start mid-way (`video(name, t0, t1, start=1.0)`) to land its best moment on a beat.
+
 ## Next
 
-- When the service exists: add scenes for clips 06 and 12b (the plug's product screen and the badge pop that the script originally placed there), insert them in `SCENES`, re-render.
-- Episode 2: copy `ep01_full.py`'s structure, keep `kit.py` and `sound.py` as they are, and add new devices to the kit rather than to the episode file.
-- Hiro is still a cutout that slides; a few Veo/Seedance motion shots could replace key beats later.
+- Boss 2 ("Tell me about yourself", teased at the end of Episode 2): reuse `MoveScene`, `hit()` and the arena; design the boss (an interviewer's chair silhouette is the teaser).
+- Move `Scene`/`MoveScene` into the kit once a third episode uses them.

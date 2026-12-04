@@ -1,0 +1,372 @@
+{
+ "clip": "03",
+ "title": "Move 1: The Title Strike",
+ "audio": "03_move1-title-strike.mp3",
+ "text": "Move one: the Title Strike. In that study, recruiters looked hardest at job titles. So make yours impossible to miss. Give every job title its own line, in bold, above the company and the dates. And use the plain title people actually search for. If your company called you a \"Customer Happiness Ninja,\" and the job was customer support, write \"Customer Support Specialist.\" Bold every title. That's the first hit.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "w2NVfP8iUCXELK0fscS2",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "Move",
+   "start": 0,
+   "end": 0.29
+  },
+  {
+   "text": "one:",
+   "start": 0.348,
+   "end": 0.766
+  },
+  {
+   "text": "the",
+   "start": 0.929,
+   "end": 1.022
+  },
+  {
+   "text": "Title",
+   "start": 1.091,
+   "end": 1.405
+  },
+  {
+   "text": "Strike.",
+   "start": 1.428,
+   "end": 1.916
+  },
+  {
+   "text": "In",
+   "start": 2.392,
+   "end": 2.554
+  },
+  {
+   "text": "that",
+   "start": 2.612,
+   "end": 2.775
+  },
+  {
+   "text": "study,",
+   "start": 2.844,
+   "end": 3.344
+  },
+  {
+   "text": "recruiters",
+   "start": 3.564,
+   "end": 4.04
+  },
+  {
+   "text": "looked",
+   "start": 4.075,
+   "end": 4.284
+  },
+  {
+   "text": "hardest",
+   "start": 4.331,
+   "end": 4.702
+  },
+  {
+   "text": "at",
+   "start": 4.76,
+   "end": 4.841
+  },
+  {
+   "text": "job",
+   "start": 4.899,
+   "end": 5.143
+  },
+  {
+   "text": "titles.",
+   "start": 5.19,
+   "end": 5.677
+  },
+  {
+   "text": "So",
+   "start": 5.84,
+   "end": 5.991
+  },
+  {
+   "text": "make",
+   "start": 6.06,
+   "end": 6.211
+  },
+  {
+   "text": "yours",
+   "start": 6.246,
+   "end": 6.444
+  },
+  {
+   "text": "impossible",
+   "start": 6.49,
+   "end": 7.105
+  },
+  {
+   "text": "to",
+   "start": 7.14,
+   "end": 7.21
+  },
+  {
+   "text": "miss.",
+   "start": 7.279,
+   "end": 7.755
+  },
+  {
+   "text": "Give",
+   "start": 7.848,
+   "end": 8.046
+  },
+  {
+   "text": "every",
+   "start": 8.104,
+   "end": 8.406
+  },
+  {
+   "text": "job",
+   "start": 8.475,
+   "end": 8.742
+  },
+  {
+   "text": "title",
+   "start": 8.789,
+   "end": 9.079
+  },
+  {
+   "text": "its",
+   "start": 9.114,
+   "end": 9.242
+  },
+  {
+   "text": "own",
+   "start": 9.288,
+   "end": 9.451
+  },
+  {
+   "text": "line,",
+   "start": 9.509,
+   "end": 9.938
+  },
+  {
+   "text": "in",
+   "start": 10.008,
+   "end": 10.17
+  },
+  {
+   "text": "bold,",
+   "start": 10.275,
+   "end": 10.832
+  },
+  {
+   "text": "above",
+   "start": 10.879,
+   "end": 11.238
+  },
+  {
+   "text": "the",
+   "start": 11.262,
+   "end": 11.331
+  },
+  {
+   "text": "company",
+   "start": 11.378,
+   "end": 11.773
+  },
+  {
+   "text": "and",
+   "start": 11.865,
+   "end": 11.993
+  },
+  {
+   "text": "the",
+   "start": 12.04,
+   "end": 12.109
+  },
+  {
+   "text": "dates.",
+   "start": 12.156,
+   "end": 12.725
+  },
+  {
+   "text": "And",
+   "start": 13.073,
+   "end": 13.259
+  },
+  {
+   "text": "use",
+   "start": 13.363,
+   "end": 13.595
+  },
+  {
+   "text": "the",
+   "start": 13.63,
+   "end": 13.7
+  },
+  {
+   "text": "plain",
+   "start": 13.758,
+   "end": 14.002
+  },
+  {
+   "text": "title",
+   "start": 14.048,
+   "end": 14.385
+  },
+  {
+   "text": "people",
+   "start": 14.431,
+   "end": 14.733
+  },
+  {
+   "text": "actually",
+   "start": 14.791,
+   "end": 15.244
+  },
+  {
+   "text": "search",
+   "start": 15.302,
+   "end": 15.546
+  },
+  {
+   "text": "for.",
+   "start": 15.604,
+   "end": 16.033
+  },
+  {
+   "text": "If",
+   "start": 16.684,
+   "end": 16.834
+  },
+  {
+   "text": "your",
+   "start": 16.893,
+   "end": 17.02
+  },
+  {
+   "text": "company",
+   "start": 17.078,
+   "end": 17.403
+  },
+  {
+   "text": "called",
+   "start": 17.461,
+   "end": 17.717
+  },
+  {
+   "text": "you",
+   "start": 17.752,
+   "end": 17.833
+  },
+  {
+   "text": "a",
+   "start": 17.903,
+   "end": 17.937
+  },
+  {
+   "text": "\"Customer",
+   "start": 17.984,
+   "end": 18.495
+  },
+  {
+   "text": "Happiness",
+   "start": 18.588,
+   "end": 19.052
+  },
+  {
+   "text": "Ninja,\"",
+   "start": 19.11,
+   "end": 19.632
+  },
+  {
+   "text": "and",
+   "start": 19.737,
+   "end": 19.865
+  },
+  {
+   "text": "the",
+   "start": 19.899,
+   "end": 19.969
+  },
+  {
+   "text": "job",
+   "start": 20.027,
+   "end": 20.271
+  },
+  {
+   "text": "was",
+   "start": 20.329,
+   "end": 20.445
+  },
+  {
+   "text": "customer",
+   "start": 20.503,
+   "end": 20.921
+  },
+  {
+   "text": "support,",
+   "start": 20.979,
+   "end": 21.629
+  },
+  {
+   "text": "write",
+   "start": 21.815,
+   "end": 22.221
+  },
+  {
+   "text": "\"Customer",
+   "start": 22.245,
+   "end": 22.79
+  },
+  {
+   "text": "Support",
+   "start": 22.848,
+   "end": 23.208
+  },
+  {
+   "text": "Specialist.\"",
+   "start": 23.266,
+   "end": 24.102
+  },
+  {
+   "text": "Bold",
+   "start": 24.23,
+   "end": 24.602
+  },
+  {
+   "text": "every",
+   "start": 24.66,
+   "end": 24.845
+  },
+  {
+   "text": "title.",
+   "start": 24.903,
+   "end": 25.461
+  },
+  {
+   "text": "That's",
+   "start": 25.867,
+   "end": 26.134
+  },
+  {
+   "text": "the",
+   "start": 26.192,
+   "end": 26.262
+  },
+  {
+   "text": "first",
+   "start": 26.308,
+   "end": 26.54
+  },
+  {
+   "text": "hit.",
+   "start": 26.587,
+   "end": 27.4
+  }
+ ]
+}

@@ -20,6 +20,8 @@ The job hunt is an RPG and the viewer is the hero. Every video is an **episode**
 | Level up | Hired gold | `#F2B33D` | Gold badge, level-up bursts, final-form moments |
 | Data | Candidate blue | `#3B82F6` | Charts, the funnel gauge, blue badge |
 | Hero outfit | Blazer navy | `#26335C` | The hero's blazer |
+| Move 4, Lv 3 | Finalist purple | `#8B5CF6` | Move 4's hit color, the purple badge |
+| Arena wall / floor | Arena ink | `#13192A` / `#0C101C` | Arena mode (below) |
 
 ## Art style (for every Higgsfield prompt)
 
@@ -42,6 +44,17 @@ The hero always wears a lanyard ID badge. Its color shows where they are in the 
 
 Generate the badge **blank**, in the four colors; the label text goes on in the editor.
 
+## Arena mode (added in Episode 2)
+
+**Teaching happens on grid paper; fighting happens in the arena.** Whenever a boss is on screen, the studio goes dark: the same 48-px grid on an ink-navy wall, the grid lines glowing candidate blue, a glowing horizon line, a perspective grid on the floor, red light from the boss's side and a vignette (`kit.arena_background`). The two cross-fade (`kit.studio_arena`). The product plug, the bonus and the CTA go back to the light studio, which separates them from the fight.
+
+- **Colors carry the fight:** each move has its own hit color (green, blue, gold, purple, then gold for the finisher); the win floods the screen gold.
+- **Hit combo** (every landed move): a beam from Hiro's fingertip in the move's color, one white flash frame (fading over 0.14 s), screen shake (0.45 s), an impact star with a shock ring, focus lines, a floating "−20", and the HP bar draining with a white "chip" that catches up. The HUD (tracker, HP bar, captions) doesn't shake.
+- **HUD:** MOVES tracker top-left (five slots, the fifth a gold "?" FINISHER until it lands); the boss HP bar top-right (x 860–1900); source tags move under the HP bar.
+- **Music:** a 128 BPM battle loop replaces the lo-fi loop while the arena is up (0.6 s crossfades).
+- Hiro gets a red rim light from the boss's side (`kit.rim_lit`); in the light studio he doesn't.
+- Keep it to about half the runtime or less. Contrast is what makes it feel big.
+
 ## On-screen devices
 
 | Device | What it looks like | When |
@@ -55,6 +68,9 @@ Generate the badge **blank**, in the four colors; the label text goes on in the 
 | **Funnel gauge** | Applied → Screened → Interview → Offer, as a horizontal bar | Diagnosing where someone gets stuck |
 | **Resume heat map** | A resume with an eye-tracking glow over the titles | Recruiter-scan beats |
 | **Quest calendar** | A Mon–Sun grid that fills in | The copyable weekly plan |
+| **Boss HP bar** (Ep 2) | Ink bar with a gold frame, red fill, white damage chip, percentage | Arena mode, top-right |
+| **Move tracker** (Ep 2) | MOVES 1–5, ticks green, the 5th is a gold FINISHER "?" | Fight episodes, top-left |
+| **The resume that levels up** (Ep 2) | One resume fixed move by move: bold titles → one column → headers → bullets → headline | Any "fix your X" episode |
 | **Sticky-note captions** | 2–5 words at a time on a white rounded label with an ink outline; key word in green/red/gold | The whole video |
 
 ## Type

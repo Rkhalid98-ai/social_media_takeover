@@ -1,0 +1,287 @@
+{
+ "clip": "10",
+ "title": "A week you can copy",
+ "audio": "10_a-week-you-can-copy.mp3",
+ "text": "So here's a week you can copy. Monday: bold your titles and write your headline. Tuesday: clear the clutter and fix your headers. Wednesday: rewrite your bullets. Thursday: the seven-second test with a friend. Friday: start sending the new version. Busy week? Just do the titles and the headline. That's about ten minutes.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "x6mO2NHFLY2QEtF5yUsf",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "So",
+   "start": 0,
+   "end": 0.209
+  },
+  {
+   "text": "here's",
+   "start": 0.279,
+   "end": 0.511
+  },
+  {
+   "text": "a",
+   "start": 0.546,
+   "end": 0.569
+  },
+  {
+   "text": "week",
+   "start": 0.615,
+   "end": 0.778
+  },
+  {
+   "text": "you",
+   "start": 0.813,
+   "end": 0.882
+  },
+  {
+   "text": "can",
+   "start": 0.929,
+   "end": 1.033
+  },
+  {
+   "text": "copy.",
+   "start": 1.091,
+   "end": 1.637
+  },
+  {
+   "text": "Monday:",
+   "start": 1.8,
+   "end": 2.345
+  },
+  {
+   "text": "bold",
+   "start": 2.508,
+   "end": 2.786
+  },
+  {
+   "text": "your",
+   "start": 2.821,
+   "end": 2.926
+  },
+  {
+   "text": "titles",
+   "start": 2.972,
+   "end": 3.32
+  },
+  {
+   "text": "and",
+   "start": 3.367,
+   "end": 3.471
+  },
+  {
+   "text": "write",
+   "start": 3.518,
+   "end": 3.715
+  },
+  {
+   "text": "your",
+   "start": 3.738,
+   "end": 3.831
+  },
+  {
+   "text": "headline.",
+   "start": 3.878,
+   "end": 4.412
+  },
+  {
+   "text": "Tuesday:",
+   "start": 4.574,
+   "end": 5.236
+  },
+  {
+   "text": "clear",
+   "start": 5.399,
+   "end": 5.619
+  },
+  {
+   "text": "the",
+   "start": 5.666,
+   "end": 5.735
+  },
+  {
+   "text": "clutter",
+   "start": 5.759,
+   "end": 6.026
+  },
+  {
+   "text": "and",
+   "start": 6.095,
+   "end": 6.2
+  },
+  {
+   "text": "fix",
+   "start": 6.269,
+   "end": 6.444
+  },
+  {
+   "text": "your",
+   "start": 6.49,
+   "end": 6.594
+  },
+  {
+   "text": "headers.",
+   "start": 6.629,
+   "end": 7.094
+  },
+  {
+   "text": "Wednesday:",
+   "start": 7.256,
+   "end": 7.906
+  },
+  {
+   "text": "rewrite",
+   "start": 8.092,
+   "end": 8.498
+  },
+  {
+   "text": "your",
+   "start": 8.533,
+   "end": 8.626
+  },
+  {
+   "text": "bullets.",
+   "start": 8.661,
+   "end": 9.207
+  },
+  {
+   "text": "Thursday:",
+   "start": 9.334,
+   "end": 9.915
+  },
+  {
+   "text": "the",
+   "start": 10.019,
+   "end": 10.124
+  },
+  {
+   "text": "seven-second",
+   "start": 10.17,
+   "end": 10.728
+  },
+  {
+   "text": "test",
+   "start": 10.774,
+   "end": 10.995
+  },
+  {
+   "text": "with",
+   "start": 11.029,
+   "end": 11.134
+  },
+  {
+   "text": "a",
+   "start": 11.169,
+   "end": 11.192
+  },
+  {
+   "text": "friend.",
+   "start": 11.238,
+   "end": 11.691
+  },
+  {
+   "text": "Friday:",
+   "start": 11.854,
+   "end": 12.446
+  },
+  {
+   "text": "start",
+   "start": 12.608,
+   "end": 12.875
+  },
+  {
+   "text": "sending",
+   "start": 12.933,
+   "end": 13.223
+  },
+  {
+   "text": "the",
+   "start": 13.27,
+   "end": 13.339
+  },
+  {
+   "text": "new",
+   "start": 13.386,
+   "end": 13.49
+  },
+  {
+   "text": "version.",
+   "start": 13.548,
+   "end": 14.048
+  },
+  {
+   "text": "Busy",
+   "start": 14.396,
+   "end": 14.651
+  },
+  {
+   "text": "week?",
+   "start": 14.721,
+   "end": 15.069
+  },
+  {
+   "text": "Just",
+   "start": 15.209,
+   "end": 15.394
+  },
+  {
+   "text": "do",
+   "start": 15.429,
+   "end": 15.511
+  },
+  {
+   "text": "the",
+   "start": 15.569,
+   "end": 15.638
+  },
+  {
+   "text": "titles",
+   "start": 15.673,
+   "end": 16.01
+  },
+  {
+   "text": "and",
+   "start": 16.045,
+   "end": 16.114
+  },
+  {
+   "text": "the",
+   "start": 16.149,
+   "end": 16.219
+  },
+  {
+   "text": "headline.",
+   "start": 16.254,
+   "end": 16.788
+  },
+  {
+   "text": "That's",
+   "start": 16.927,
+   "end": 17.148
+  },
+  {
+   "text": "about",
+   "start": 17.171,
+   "end": 17.357
+  },
+  {
+   "text": "ten",
+   "start": 17.391,
+   "end": 17.531
+  },
+  {
+   "text": "minutes.",
+   "start": 17.577,
+   "end": 18.25
+  }
+ ]
+}

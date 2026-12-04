@@ -1,0 +1,377 @@
+{
+ "clip": "08",
+ "title": "Move 5: The finishing move",
+ "audio": "08_move5-the-finisher.mp3",
+ "text": "Now, the finishing move. Remember, it only changes one line. Right under your name, add a headline: the job you're going for, plus two or three of your strongest skills. Something like \"Account Manager. Software renewals. Client onboarding.\" That's the top of the page, where the scan begins. So before they read a single bullet, they already know who you are and what you're there for. And it takes thirty seconds.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "kFj1gficQE2AYGlTw22L",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "Now,",
+   "start": 0,
+   "end": 0.383
+  },
+  {
+   "text": "the",
+   "start": 0.511,
+   "end": 0.615
+  },
+  {
+   "text": "finishing",
+   "start": 0.662,
+   "end": 0.998
+  },
+  {
+   "text": "move.",
+   "start": 1.057,
+   "end": 1.428
+  },
+  {
+   "text": "Remember,",
+   "start": 1.533,
+   "end": 2.009
+  },
+  {
+   "text": "it",
+   "start": 2.067,
+   "end": 2.194
+  },
+  {
+   "text": "only",
+   "start": 2.252,
+   "end": 2.473
+  },
+  {
+   "text": "changes",
+   "start": 2.519,
+   "end": 2.902
+  },
+  {
+   "text": "one",
+   "start": 3.007,
+   "end": 3.228
+  },
+  {
+   "text": "line.",
+   "start": 3.274,
+   "end": 3.669
+  },
+  {
+   "text": "Right",
+   "start": 3.831,
+   "end": 4.04
+  },
+  {
+   "text": "under",
+   "start": 4.075,
+   "end": 4.226
+  },
+  {
+   "text": "your",
+   "start": 4.272,
+   "end": 4.389
+  },
+  {
+   "text": "name,",
+   "start": 4.435,
+   "end": 4.841
+  },
+  {
+   "text": "add",
+   "start": 4.911,
+   "end": 5.097
+  },
+  {
+   "text": "a",
+   "start": 5.132,
+   "end": 5.155
+  },
+  {
+   "text": "headline:",
+   "start": 5.213,
+   "end": 5.712
+  },
+  {
+   "text": "the",
+   "start": 5.782,
+   "end": 5.886
+  },
+  {
+   "text": "job",
+   "start": 5.979,
+   "end": 6.235
+  },
+  {
+   "text": "you're",
+   "start": 6.281,
+   "end": 6.444
+  },
+  {
+   "text": "going",
+   "start": 6.467,
+   "end": 6.676
+  },
+  {
+   "text": "for,",
+   "start": 6.734,
+   "end": 7.024
+  },
+  {
+   "text": "plus",
+   "start": 7.082,
+   "end": 7.407
+  },
+  {
+   "text": "two",
+   "start": 7.454,
+   "end": 7.581
+  },
+  {
+   "text": "or",
+   "start": 7.639,
+   "end": 7.721
+  },
+  {
+   "text": "three",
+   "start": 7.767,
+   "end": 7.964
+  },
+  {
+   "text": "of",
+   "start": 7.999,
+   "end": 8.046
+  },
+  {
+   "text": "your",
+   "start": 8.092,
+   "end": 8.208
+  },
+  {
+   "text": "strongest",
+   "start": 8.255,
+   "end": 8.684
+  },
+  {
+   "text": "skills.",
+   "start": 8.719,
+   "end": 9.288
+  },
+  {
+   "text": "Something",
+   "start": 9.334,
+   "end": 9.659
+  },
+  {
+   "text": "like",
+   "start": 9.718,
+   "end": 9.938
+  },
+  {
+   "text": "\"Account",
+   "start": 9.985,
+   "end": 10.379
+  },
+  {
+   "text": "Manager.",
+   "start": 10.426,
+   "end": 10.867
+  },
+  {
+   "text": "Software",
+   "start": 10.925,
+   "end": 11.401
+  },
+  {
+   "text": "renewals.",
+   "start": 11.436,
+   "end": 11.923
+  },
+  {
+   "text": "Client",
+   "start": 11.993,
+   "end": 12.411
+  },
+  {
+   "text": "onboarding.\"",
+   "start": 12.481,
+   "end": 13.201
+  },
+  {
+   "text": "That's",
+   "start": 13.329,
+   "end": 13.596
+  },
+  {
+   "text": "the",
+   "start": 13.654,
+   "end": 13.723
+  },
+  {
+   "text": "top",
+   "start": 13.77,
+   "end": 13.956
+  },
+  {
+   "text": "of",
+   "start": 14.014,
+   "end": 14.06
+  },
+  {
+   "text": "the",
+   "start": 14.095,
+   "end": 14.165
+  },
+  {
+   "text": "page,",
+   "start": 14.199,
+   "end": 14.641
+  },
+  {
+   "text": "where",
+   "start": 14.768,
+   "end": 14.942
+  },
+  {
+   "text": "the",
+   "start": 14.977,
+   "end": 15.047
+  },
+  {
+   "text": "scan",
+   "start": 15.07,
+   "end": 15.349
+  },
+  {
+   "text": "begins.",
+   "start": 15.407,
+   "end": 15.964
+  },
+  {
+   "text": "So",
+   "start": 16.127,
+   "end": 16.347
+  },
+  {
+   "text": "before",
+   "start": 16.417,
+   "end": 16.684
+  },
+  {
+   "text": "they",
+   "start": 16.719,
+   "end": 16.823
+  },
+  {
+   "text": "read",
+   "start": 16.881,
+   "end": 17.021
+  },
+  {
+   "text": "a",
+   "start": 17.055,
+   "end": 17.079
+  },
+  {
+   "text": "single",
+   "start": 17.125,
+   "end": 17.404
+  },
+  {
+   "text": "bullet,",
+   "start": 17.427,
+   "end": 17.74
+  },
+  {
+   "text": "they",
+   "start": 17.787,
+   "end": 17.926
+  },
+  {
+   "text": "already",
+   "start": 17.973,
+   "end": 18.205
+  },
+  {
+   "text": "know",
+   "start": 18.251,
+   "end": 18.391
+  },
+  {
+   "text": "who",
+   "start": 18.449,
+   "end": 18.565
+  },
+  {
+   "text": "you",
+   "start": 18.634,
+   "end": 18.716
+  },
+  {
+   "text": "are",
+   "start": 18.82,
+   "end": 19.029
+  },
+  {
+   "text": "and",
+   "start": 19.076,
+   "end": 19.203
+  },
+  {
+   "text": "what",
+   "start": 19.25,
+   "end": 19.377
+  },
+  {
+   "text": "you're",
+   "start": 19.412,
+   "end": 19.552
+  },
+  {
+   "text": "there",
+   "start": 19.575,
+   "end": 19.737
+  },
+  {
+   "text": "for.",
+   "start": 19.772,
+   "end": 20.109
+  },
+  {
+   "text": "And",
+   "start": 20.132,
+   "end": 20.26
+  },
+  {
+   "text": "it",
+   "start": 20.306,
+   "end": 20.364
+  },
+  {
+   "text": "takes",
+   "start": 20.387,
+   "end": 20.62
+  },
+  {
+   "text": "thirty",
+   "start": 20.666,
+   "end": 20.922
+  },
+  {
+   "text": "seconds.",
+   "start": 20.98,
+   "end": 21.734
+  }
+ ]
+}

@@ -35,6 +35,8 @@ def clips_from_narration(ep: Path):
 
 
 def norm(w):
+    import unicodedata
+    w = "".join(c for c in unicodedata.normalize("NFKD", w) if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9']", "", w.lower().replace("’", "'"))
 
 

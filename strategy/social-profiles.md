@@ -28,3 +28,16 @@ All lowercase. The site should store these on landing and send them with the wai
 - **Instagram and TikTok:** `cover_vertical_v1.png` (1080x1920). Upload it as the cover; Instagram's profile grid shows the middle 3:4, so everything important sits between y=240 and y=1680.
 - **YouTube:** `thumb_youtube_v1.png` (1280x720): a big reaction face, four words, six small faces. It has to read at thumbnail size.
 - Made with `render/ep01_covers.py` from approved art; text is added in code, never by the image model.
+
+## Profile picture (2026-12-04)
+
+Hiro's head-and-shoulders portrait ([hiro_portrait-blue_v1.png](../brand/characters/hiro/hiro_portrait-blue_v1.png), transparent) on three backgrounds, 1080×1080, composed for Instagram's circle crop (face centered, readable at 32 px):
+
+| Option | File | Note |
+|---|---|---|
+| **B: offer green (recommended)** | [avatar_b_v1.png](../brand/avatar/avatar_b_v1.png) | Strongest at feed size: black hair on green, the brand's "win" color |
+| A: arena navy, glowing grid | [avatar_a_v1.png](../brand/avatar/avatar_a_v1.png) | Matches Episode 2, but dark hair merges with the dark background when tiny |
+| C: grid paper, gold ring | [avatar_c_v1.png](../brand/avatar/avatar_c_v1.png) | Clean; blends into Instagram's white interface |
+
+Use the same picture on TikTok and YouTube so the page is recognizable everywhere.
+

@@ -1,0 +1,438 @@
+{
+ "clip": "02",
+ "title": "Know your enemy",
+ "audio": "02_know-your-enemy.mp3",
+ "text": "First, know your enemy. Ladders ran this study in twenty eighteen, and the first look took about seven point four seconds, up from about six in twenty twelve. But the time isn't the real lesson. What held their attention is. Résumés with simple layouts, clear sections, bold titles and bulleted wins did well. Résumés with cluttered layouts, no white space, multiple columns and long sentences didn't. So the boss isn't reading. It's skimming. And every move today makes your résumé easier to skim.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "generation_id": "AFP5qQ7TTI2gahC8aNTX",
+ "note": "re-recorded with 'résumé' spelled with accents so the voice says the noun",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "First,",
+   "start": 0.0,
+   "end": 0.546
+  },
+  {
+   "text": "know",
+   "start": 0.604,
+   "end": 0.824
+  },
+  {
+   "text": "your",
+   "start": 0.894,
+   "end": 1.01
+  },
+  {
+   "text": "enemy.",
+   "start": 1.057,
+   "end": 1.498
+  },
+  {
+   "text": "Ladders",
+   "start": 1.591,
+   "end": 1.939
+  },
+  {
+   "text": "ran",
+   "start": 1.997,
+   "end": 2.159
+  },
+  {
+   "text": "this",
+   "start": 2.218,
+   "end": 2.322
+  },
+  {
+   "text": "study",
+   "start": 2.357,
+   "end": 2.624
+  },
+  {
+   "text": "in",
+   "start": 2.67,
+   "end": 2.728
+  },
+  {
+   "text": "twenty",
+   "start": 2.775,
+   "end": 3.019
+  },
+  {
+   "text": "eighteen,",
+   "start": 3.065,
+   "end": 3.564
+  },
+  {
+   "text": "and",
+   "start": 3.587,
+   "end": 3.727
+  },
+  {
+   "text": "the",
+   "start": 3.773,
+   "end": 3.843
+  },
+  {
+   "text": "first",
+   "start": 3.889,
+   "end": 4.122
+  },
+  {
+   "text": "look",
+   "start": 4.18,
+   "end": 4.354
+  },
+  {
+   "text": "took",
+   "start": 4.4,
+   "end": 4.563
+  },
+  {
+   "text": "about",
+   "start": 4.609,
+   "end": 4.818
+  },
+  {
+   "text": "seven",
+   "start": 4.911,
+   "end": 5.236
+  },
+  {
+   "text": "point",
+   "start": 5.306,
+   "end": 5.515
+  },
+  {
+   "text": "four",
+   "start": 5.573,
+   "end": 5.77
+  },
+  {
+   "text": "seconds,",
+   "start": 5.828,
+   "end": 6.409
+  },
+  {
+   "text": "up",
+   "start": 6.536,
+   "end": 6.641
+  },
+  {
+   "text": "from",
+   "start": 6.687,
+   "end": 6.815
+  },
+  {
+   "text": "about",
+   "start": 6.861,
+   "end": 7.07
+  },
+  {
+   "text": "six",
+   "start": 7.129,
+   "end": 7.338
+  },
+  {
+   "text": "in",
+   "start": 7.396,
+   "end": 7.454
+  },
+  {
+   "text": "twenty",
+   "start": 7.488,
+   "end": 7.732
+  },
+  {
+   "text": "twelve.",
+   "start": 7.779,
+   "end": 8.255
+  },
+  {
+   "text": "But",
+   "start": 8.348,
+   "end": 8.499
+  },
+  {
+   "text": "the",
+   "start": 8.533,
+   "end": 8.603
+  },
+  {
+   "text": "time",
+   "start": 8.649,
+   "end": 8.975
+  },
+  {
+   "text": "isn't",
+   "start": 9.033,
+   "end": 9.3
+  },
+  {
+   "text": "the",
+   "start": 9.334,
+   "end": 9.404
+  },
+  {
+   "text": "real",
+   "start": 9.474,
+   "end": 9.648
+  },
+  {
+   "text": "lesson.",
+   "start": 9.706,
+   "end": 10.136
+  },
+  {
+   "text": "What",
+   "start": 10.194,
+   "end": 10.368
+  },
+  {
+   "text": "held",
+   "start": 10.414,
+   "end": 10.565
+  },
+  {
+   "text": "their",
+   "start": 10.6,
+   "end": 10.739
+  },
+  {
+   "text": "attention",
+   "start": 10.774,
+   "end": 11.157
+  },
+  {
+   "text": "is.",
+   "start": 11.215,
+   "end": 11.575
+  },
+  {
+   "text": "Résumés",
+   "start": 11.737,
+   "end": 12.248
+  },
+  {
+   "text": "with",
+   "start": 12.306,
+   "end": 12.445
+  },
+  {
+   "text": "simple",
+   "start": 12.515,
+   "end": 12.794
+  },
+  {
+   "text": "layouts,",
+   "start": 12.829,
+   "end": 13.363
+  },
+  {
+   "text": "clear",
+   "start": 13.432,
+   "end": 13.665
+  },
+  {
+   "text": "sections,",
+   "start": 13.723,
+   "end": 14.326
+  },
+  {
+   "text": "bold",
+   "start": 14.489,
+   "end": 14.733
+  },
+  {
+   "text": "titles",
+   "start": 14.779,
+   "end": 15.162
+  },
+  {
+   "text": "and",
+   "start": 15.22,
+   "end": 15.336
+  },
+  {
+   "text": "bulleted",
+   "start": 15.406,
+   "end": 15.754
+  },
+  {
+   "text": "wins",
+   "start": 15.801,
+   "end": 16.103
+  },
+  {
+   "text": "did",
+   "start": 16.195,
+   "end": 16.37
+  },
+  {
+   "text": "well.",
+   "start": 16.428,
+   "end": 16.915
+  },
+  {
+   "text": "Résumés",
+   "start": 17.322,
+   "end": 17.809
+  },
+  {
+   "text": "with",
+   "start": 17.856,
+   "end": 17.995
+  },
+  {
+   "text": "cluttered",
+   "start": 18.041,
+   "end": 18.378
+  },
+  {
+   "text": "layouts,",
+   "start": 18.413,
+   "end": 18.982
+  },
+  {
+   "text": "no",
+   "start": 19.11,
+   "end": 19.249
+  },
+  {
+   "text": "white",
+   "start": 19.307,
+   "end": 19.504
+  },
+  {
+   "text": "space,",
+   "start": 19.528,
+   "end": 20.05
+  },
+  {
+   "text": "multiple",
+   "start": 20.154,
+   "end": 20.561
+  },
+  {
+   "text": "columns",
+   "start": 20.596,
+   "end": 21.072
+  },
+  {
+   "text": "and",
+   "start": 21.199,
+   "end": 21.397
+  },
+  {
+   "text": "long",
+   "start": 21.466,
+   "end": 21.652
+  },
+  {
+   "text": "sentences",
+   "start": 21.722,
+   "end": 22.233
+  },
+  {
+   "text": "didn't.",
+   "start": 22.302,
+   "end": 22.825
+  },
+  {
+   "text": "So",
+   "start": 23.045,
+   "end": 23.324
+  },
+  {
+   "text": "the",
+   "start": 23.382,
+   "end": 23.487
+  },
+  {
+   "text": "boss",
+   "start": 23.533,
+   "end": 23.777
+  },
+  {
+   "text": "isn't",
+   "start": 23.835,
+   "end": 24.032
+  },
+  {
+   "text": "reading.",
+   "start": 24.079,
+   "end": 24.531
+  },
+  {
+   "text": "It's",
+   "start": 24.694,
+   "end": 24.903
+  },
+  {
+   "text": "skimming.",
+   "start": 24.926,
+   "end": 25.414
+  },
+  {
+   "text": "And",
+   "start": 25.576,
+   "end": 25.739
+  },
+  {
+   "text": "every",
+   "start": 25.797,
+   "end": 25.971
+  },
+  {
+   "text": "move",
+   "start": 26.029,
+   "end": 26.203
+  },
+  {
+   "text": "today",
+   "start": 26.238,
+   "end": 26.552
+  },
+  {
+   "text": "makes",
+   "start": 26.644,
+   "end": 26.842
+  },
+  {
+   "text": "your",
+   "start": 26.877,
+   "end": 26.981
+  },
+  {
+   "text": "résumé",
+   "start": 27.016,
+   "end": 27.434
+  },
+  {
+   "text": "easier",
+   "start": 27.527,
+   "end": 27.852
+  },
+  {
+   "text": "to",
+   "start": 27.91,
+   "end": 27.956
+  },
+  {
+   "text": "skim.",
+   "start": 28.003,
+   "end": 28.607
+  }
+ ]
+}
