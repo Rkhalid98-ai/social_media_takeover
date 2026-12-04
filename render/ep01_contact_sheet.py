@@ -1,7 +1,7 @@
 """Key-frame contact sheet of the exported Episode 1: a frame at every scene's still moments, taken from the mp4.
 
 usage:
-    python render/ep01_contact_sheet.py [out.jpg]   # default: export/ep01_v1_contact_sheet.jpg
+    python render/ep01_contact_sheet.py [out.jpg]   # default: export/ep01_v2_contact_sheet.jpg
 """
 import subprocess
 import sys
@@ -12,8 +12,8 @@ sys.path.insert(0, str(ROOT / "render"))
 from ep01_full import section_id, timeline  # noqa: E402
 from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 
-video = ROOT / "episodes/01-every-type-of-job-seeker/export/ep01_v1.mp4"
-out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "episodes/01-every-type-of-job-seeker/export/ep01_v1_contact_sheet.jpg"
+video = ROOT / "episodes/01-every-type-of-job-seeker/export/ep01_v2.mp4"
+out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "episodes/01-every-type-of-job-seeker/export/ep01_v2_contact_sheet.jpg"
 scenes, total = timeline()
 moments = []
 for sc in scenes:
@@ -25,7 +25,7 @@ rows = (len(moments) + cols - 1) // cols
 sheet = Image.new("RGB", (cols * (tw + 6) + 6, rows * (th + 30) + 70), (32, 36, 44))
 d = ImageDraw.Draw(sheet)
 f = ImageFont.truetype(str(ROOT / "brand/fonts/ArchivoBlack-Regular.ttf"), 18)
-d.text((8, 14), f"Episode 1 · Every Type of Job Seeker · ep01_v1.mp4 · {int(total // 60)}:{total % 60:04.1f} · "
+d.text((8, 14), f"Episode 1 · Every Type of Job Seeker · ep01_v2.mp4 · {int(total // 60)}:{total % 60:04.1f} · "
                 f"{len(moments)} key frames from the export", font=ImageFont.truetype(
     str(ROOT / "brand/fonts/ArchivoBlack-Regular.ttf"), 26), fill=(242, 179, 61))
 tmp = ROOT / "review/_frame.png"

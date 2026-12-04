@@ -1,0 +1,101 @@
+{
+ "clip": "12b",
+ "title": "CTA waitlist line",
+ "audio": "12b_cta-service-line.mp3",
+ "text": "And if you want the grind on auto, the Landed By waitlist is in our bio.",
+ "voice": "hiro scripts",
+ "voice_id": "HVPop0GtCmA4Mpst2MJu",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
+ "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
+ "words": [
+  {
+   "text": "And",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "text": "if",
+   "start": 0.197,
+   "end": 0.255
+  },
+  {
+   "text": "you",
+   "start": 0.302,
+   "end": 0.372
+  },
+  {
+   "text": "want",
+   "start": 0.43,
+   "end": 0.58
+  },
+  {
+   "text": "the",
+   "start": 0.615,
+   "end": 0.685
+  },
+  {
+   "text": "grind",
+   "start": 0.72,
+   "end": 0.964
+  },
+  {
+   "text": "on",
+   "start": 1.022,
+   "end": 1.091
+  },
+  {
+   "text": "auto,",
+   "start": 1.149,
+   "end": 1.556
+  },
+  {
+   "text": "the",
+   "start": 1.649,
+   "end": 1.753
+  },
+  {
+   "text": "Landed",
+   "start": 1.811,
+   "end": 2.078
+  },
+  {
+   "text": "By",
+   "start": 2.113,
+   "end": 2.229
+  },
+  {
+   "text": "waitlist",
+   "start": 2.299,
+   "end": 2.798
+  },
+  {
+   "text": "is",
+   "start": 2.844,
+   "end": 2.937
+  },
+  {
+   "text": "in",
+   "start": 2.995,
+   "end": 3.053
+  },
+  {
+   "text": "our",
+   "start": 3.1,
+   "end": 3.181
+  },
+  {
+   "text": "bio.",
+   "start": 3.228,
+   "end": 3.901
+  }
+ ]
+}

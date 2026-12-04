@@ -4,7 +4,7 @@ This repo is the working space for growing social media pages with AI-generated 
 
 **Current niche and product:** job seekers. The pages funnel to the owner's online service that applies to jobs on people's behalf. The working plan is [strategy/instagram-job-seeker-page.md](strategy/instagram-job-seeker-page.md): long 16:9 animated explainers with one original recurring character, modeled on the teardown in `research/instagram/animegainzofficial/`.
 
-**Status (2026-12-03):** Episode 1 is rendered as a "no-plug" draft (`episodes/01-every-type-of-job-seeker/export/`); its narration was recorded on ElevenLabs' Free plan and must be re-recorded on a paid plan before publishing. The website and the service are **not finalized**. The plan is a draft, and its §0 lists the open decisions. Don't invent service details (pricing, features, name); use `[Service]` placeholders and ask.
+**Status (2026-12-03):** Episode 1 is finished with the LandedBy waitlist plug (`episodes/01-every-type-of-job-seeker/export/ep01_v2.mp4`, licensed voice). The service is **LandedBy** (landedby.com, a waitlist landing page for now): it finds jobs that fit you, tailors your resume and cover letter to each, and applies for you. Claim nothing beyond that; no promises of jobs or interviews. The website and the service are **not finalized**. The plan is a draft, and its §0 lists the open decisions. Don't invent service details (pricing, features, name); use `[Service]` placeholders and ask.
 
 ## Direct access to generation tools
 

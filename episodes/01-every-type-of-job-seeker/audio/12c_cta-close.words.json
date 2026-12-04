@@ -13,8 +13,8 @@
   "use_speaker_boost": true,
   "speed": 0.93
  },
- "plan": "free (non-commercial draft)",
- "recorded": "2026-12-03",
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
  "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
  "words": [
   {
@@ -24,133 +24,133 @@
   },
   {
    "text": "which",
-   "start": 0.464,
-   "end": 0.662
+   "start": 0.453,
+   "end": 0.627
   },
   {
    "text": "type",
-   "start": 0.708,
-   "end": 0.94
+   "start": 0.673,
+   "end": 0.894
   },
   {
    "text": "you",
-   "start": 0.975,
-   "end": 1.057
+   "start": 0.929,
+   "end": 1.01
   },
   {
    "text": "are,",
-   "start": 1.184,
-   "end": 1.509
+   "start": 1.103,
+   "end": 1.37
   },
   {
    "text": "and",
-   "start": 1.579,
-   "end": 1.718
+   "start": 1.405,
+   "end": 1.544
   },
   {
    "text": "follow",
-   "start": 1.811,
-   "end": 2.136
+   "start": 1.614,
+   "end": 1.939
   },
   {
    "text": "so",
-   "start": 2.206,
-   "end": 2.299
+   "start": 2.067,
+   "end": 2.194
   },
   {
    "text": "you",
-   "start": 2.357,
-   "end": 2.426
+   "start": 2.252,
+   "end": 2.334
   },
   {
    "text": "catch",
-   "start": 2.496,
-   "end": 2.728
+   "start": 2.392,
+   "end": 2.659
   },
   {
    "text": "the",
-   "start": 2.786,
-   "end": 2.856
+   "start": 2.728,
+   "end": 2.798
   },
   {
    "text": "next",
-   "start": 2.902,
-   "end": 3.1
+   "start": 2.833,
+   "end": 3.007
   },
   {
    "text": "episode,",
-   "start": 3.146,
-   "end": 3.715
+   "start": 3.053,
+   "end": 3.634
   },
   {
    "text": "where",
-   "start": 3.75,
-   "end": 3.936
+   "start": 3.704,
+   "end": 3.889
   },
   {
    "text": "we",
-   "start": 3.971,
-   "end": 4.052
+   "start": 3.913,
+   "end": 3.982
   },
   {
    "text": "take",
-   "start": 4.11,
-   "end": 4.296
+   "start": 4.04,
+   "end": 4.226
   },
   {
    "text": "on",
-   "start": 4.342,
-   "end": 4.423
+   "start": 4.272,
+   "end": 4.377
   },
   {
    "text": "the",
-   "start": 4.47,
-   "end": 4.54
+   "start": 4.412,
+   "end": 4.481
   },
   {
    "text": "first",
-   "start": 4.574,
-   "end": 4.795
+   "start": 4.528,
+   "end": 4.76
   },
   {
    "text": "boss:",
-   "start": 4.841,
-   "end": 5.329
+   "start": 4.818,
+   "end": 5.422
   },
   {
    "text": "the",
-   "start": 5.468,
-   "end": 5.573
+   "start": 5.584,
+   "end": 5.7
   },
   {
    "text": "seven-second",
-   "start": 5.619,
-   "end": 6.235
+   "start": 5.759,
+   "end": 6.455
   },
   {
    "text": "scan.",
-   "start": 6.281,
-   "end": 6.815
+   "start": 6.513,
+   "end": 7.082
   },
   {
    "text": "Your",
-   "start": 6.943,
-   "end": 7.117
+   "start": 7.628,
+   "end": 7.825
   },
   {
    "text": "arc",
-   "start": 7.175,
-   "end": 7.384
+   "start": 7.872,
+   "end": 8.046
   },
   {
    "text": "starts",
-   "start": 7.43,
-   "end": 7.755
+   "start": 8.092,
+   "end": 8.371
   },
   {
    "text": "now.",
-   "start": 7.814,
-   "end": 8.359
+   "start": 8.429,
+   "end": 9.009
   }
  ]
 }

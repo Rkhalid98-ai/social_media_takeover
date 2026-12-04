@@ -13,629 +13,629 @@
   "use_speaker_boost": true,
   "speed": 0.93
  },
- "plan": "free (non-commercial draft)",
- "recorded": "2026-12-03",
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
  "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
  "words": [
   {
    "text": "Type",
    "start": 0.0,
-   "end": 0.313
+   "end": 0.279
   },
   {
    "text": "three,",
-   "start": 0.348,
-   "end": 0.813
+   "start": 0.302,
+   "end": 0.72
   },
   {
    "text": "the",
-   "start": 0.94,
-   "end": 1.057
+   "start": 0.906,
+   "end": 1.01
   },
   {
    "text": "Laid-Off",
-   "start": 1.126,
-   "end": 1.486
+   "start": 1.08,
+   "end": 1.405
   },
   {
    "text": "Pro.",
-   "start": 1.556,
-   "end": 2.09
+   "start": 1.474,
+   "end": 1.904
   },
   {
    "text": "You",
-   "start": 2.74,
-   "end": 2.868
+   "start": 2.31,
+   "end": 2.426
   },
   {
    "text": "were",
-   "start": 2.902,
-   "end": 3.019
+   "start": 2.461,
+   "end": 2.577
   },
   {
    "text": "doing",
-   "start": 3.042,
-   "end": 3.239
+   "start": 2.612,
+   "end": 2.821
   },
   {
    "text": "good",
-   "start": 3.286,
-   "end": 3.448
+   "start": 2.879,
+   "end": 3.03
   },
   {
    "text": "work,",
-   "start": 3.495,
-   "end": 3.982
+   "start": 3.077,
+   "end": 3.495
   },
   {
    "text": "and",
-   "start": 4.087,
-   "end": 4.238
+   "start": 3.541,
+   "end": 3.68
   },
   {
    "text": "then",
-   "start": 4.284,
-   "end": 4.412
+   "start": 3.727,
+   "end": 3.843
   },
   {
    "text": "the",
-   "start": 4.458,
-   "end": 4.528
+   "start": 3.889,
+   "end": 3.959
   },
   {
    "text": "company",
-   "start": 4.574,
-   "end": 4.876
+   "start": 4.005,
+   "end": 4.307
   },
   {
    "text": "cut",
-   "start": 4.923,
-   "end": 5.062
+   "start": 4.354,
+   "end": 4.493
   },
   {
    "text": "your",
-   "start": 5.108,
-   "end": 5.201
+   "start": 4.528,
+   "end": 4.644
   },
   {
    "text": "team.",
-   "start": 5.248,
-   "end": 5.712
+   "start": 4.679,
+   "end": 5.05
   },
   {
    "text": "You've",
-   "start": 6.188,
-   "end": 6.409
+   "start": 5.457,
+   "end": 5.677
   },
   {
    "text": "got",
-   "start": 6.432,
-   "end": 6.583
+   "start": 5.7,
+   "end": 5.84
   },
   {
    "text": "real",
-   "start": 6.641,
-   "end": 6.803
+   "start": 5.909,
+   "end": 6.095
   },
   {
    "text": "experience,",
-   "start": 6.861,
-   "end": 7.605
+   "start": 6.153,
+   "end": 6.734
   },
   {
    "text": "but",
-   "start": 7.697,
-   "end": 7.837
+   "start": 6.757,
+   "end": 6.861
   },
   {
    "text": "you",
-   "start": 7.86,
-   "end": 7.93
+   "start": 6.896,
+   "end": 6.966
   },
   {
    "text": "haven't",
-   "start": 7.988,
-   "end": 8.22
+   "start": 7.036,
+   "end": 7.268
   },
   {
    "text": "job",
-   "start": 8.266,
-   "end": 8.522
+   "start": 7.326,
+   "end": 7.605
   },
   {
    "text": "hunted",
-   "start": 8.58,
-   "end": 8.835
+   "start": 7.663,
+   "end": 7.895
   },
   {
    "text": "in",
-   "start": 8.87,
-   "end": 8.928
+   "start": 7.93,
+   "end": 7.999
   },
   {
    "text": "years.",
-   "start": 8.998,
-   "end": 9.509
+   "start": 8.057,
+   "end": 8.638
   },
   {
    "text": "The",
-   "start": 9.985,
-   "end": 10.101
+   "start": 8.905,
+   "end": 9.009
   },
   {
    "text": "big",
-   "start": 10.147,
-   "end": 10.286
+   "start": 9.067,
+   "end": 9.207
   },
   {
    "text": "thing",
-   "start": 10.333,
-   "end": 10.507
+   "start": 9.253,
+   "end": 9.416
   },
   {
    "text": "here",
-   "start": 10.577,
-   "end": 10.797
+   "start": 9.485,
+   "end": 9.671
   },
   {
    "text": "is",
-   "start": 10.867,
-   "end": 11.029
+   "start": 9.741,
+   "end": 9.845
   },
   {
    "text": "speed.",
-   "start": 11.088,
-   "end": 11.703
+   "start": 9.903,
+   "end": 10.461
   },
   {
    "text": "Researchers",
-   "start": 12.179,
-   "end": 12.713
+   "start": 10.809,
+   "end": 11.32
   },
   {
    "text": "sent",
-   "start": 12.748,
-   "end": 12.934
+   "start": 11.355,
+   "end": 11.529
   },
   {
    "text": "about",
-   "start": 12.968,
-   "end": 13.177
+   "start": 11.564,
+   "end": 11.773
   },
   {
    "text": "twelve",
-   "start": 13.212,
-   "end": 13.491
+   "start": 11.796,
+   "end": 12.109
   },
   {
    "text": "thousand",
-   "start": 13.526,
-   "end": 13.874
+   "start": 12.144,
+   "end": 12.48
   },
   {
    "text": "fake",
-   "start": 13.932,
-   "end": 14.176
+   "start": 12.55,
+   "end": 12.817
   },
   {
    "text": "resumes",
-   "start": 14.211,
-   "end": 14.698
+   "start": 12.852,
+   "end": 13.316
   },
   {
    "text": "to",
-   "start": 14.756,
-   "end": 14.826
+   "start": 13.374,
+   "end": 13.432
   },
   {
    "text": "real",
-   "start": 14.931,
-   "end": 15.105
+   "start": 13.525,
+   "end": 13.711
   },
   {
    "text": "job",
-   "start": 15.174,
-   "end": 15.383
+   "start": 13.781,
+   "end": 14.013
   },
   {
    "text": "postings,",
-   "start": 15.43,
-   "end": 15.999
+   "start": 14.083,
+   "end": 14.756
   },
   {
    "text": "and",
-   "start": 16.022,
-   "end": 16.138
+   "start": 14.802,
+   "end": 14.965
   },
   {
    "text": "the",
-   "start": 16.184,
-   "end": 16.254
+   "start": 15.011,
+   "end": 15.081
   },
   {
    "text": "longer",
-   "start": 16.301,
-   "end": 16.602
+   "start": 15.128,
+   "end": 15.406
   },
   {
    "text": "a",
-   "start": 16.66,
-   "end": 16.684
+   "start": 15.441,
+   "end": 15.464
   },
   {
    "text": "resume",
-   "start": 16.753,
-   "end": 17.218
+   "start": 15.534,
+   "end": 15.882
   },
   {
    "text": "showed",
-   "start": 17.264,
-   "end": 17.508
+   "start": 15.917,
+   "end": 16.126
   },
   {
    "text": "someone",
-   "start": 17.566,
-   "end": 17.845
+   "start": 16.161,
+   "end": 16.428
   },
   {
    "text": "out",
-   "start": 17.868,
-   "end": 17.961
+   "start": 16.451,
+   "end": 16.544
   },
   {
    "text": "of",
-   "start": 17.996,
-   "end": 18.042
+   "start": 16.567,
+   "end": 16.614
   },
   {
    "text": "work,",
-   "start": 18.1,
-   "end": 18.402
+   "start": 16.683,
+   "end": 17.078
   },
   {
    "text": "the",
-   "start": 18.437,
-   "end": 18.53
+   "start": 17.136,
+   "end": 17.241
   },
   {
    "text": "fewer",
-   "start": 18.588,
-   "end": 18.808
+   "start": 17.299,
+   "end": 17.542
   },
   {
    "text": "callbacks",
-   "start": 18.878,
-   "end": 19.284
+   "start": 17.6,
+   "end": 18.053
   },
   {
    "text": "it",
-   "start": 19.319,
-   "end": 19.389
+   "start": 18.088,
+   "end": 18.158
   },
   {
    "text": "got,",
-   "start": 19.435,
-   "end": 19.702
+   "start": 18.204,
+   "end": 18.599
   },
   {
    "text": "with",
-   "start": 19.725,
-   "end": 19.865
+   "start": 18.645,
+   "end": 18.819
   },
   {
    "text": "most",
-   "start": 19.923,
-   "end": 20.097
+   "start": 18.878,
+   "end": 19.087
   },
   {
    "text": "of",
-   "start": 20.132,
-   "end": 20.178
+   "start": 19.121,
+   "end": 19.179
   },
   {
    "text": "that",
-   "start": 20.213,
-   "end": 20.341
+   "start": 19.226,
+   "end": 19.365
   },
   {
    "text": "drop",
-   "start": 20.387,
-   "end": 20.608
+   "start": 19.412,
+   "end": 19.702
   },
   {
    "text": "in",
-   "start": 20.654,
-   "end": 20.712
+   "start": 19.748,
+   "end": 19.806
   },
   {
    "text": "the",
-   "start": 20.747,
-   "end": 20.817
+   "start": 19.841,
+   "end": 19.911
   },
   {
    "text": "first",
-   "start": 20.863,
-   "end": 21.084
+   "start": 19.957,
+   "end": 20.213
   },
   {
    "text": "eight",
-   "start": 21.119,
-   "end": 21.27
+   "start": 20.259,
+   "end": 20.41
   },
   {
    "text": "months.",
-   "start": 21.304,
-   "end": 21.804
+   "start": 20.445,
+   "end": 20.921
   },
   {
    "text": "So",
-   "start": 22.28,
-   "end": 22.593
+   "start": 21.327,
+   "end": 21.467
   },
   {
    "text": "start",
-   "start": 22.814,
-   "end": 23.104
+   "start": 21.536,
+   "end": 21.803
   },
   {
    "text": "now,",
-   "start": 23.15,
-   "end": 23.51
+   "start": 21.861,
+   "end": 22.244
   },
   {
    "text": "before",
-   "start": 23.673,
-   "end": 23.952
+   "start": 22.279,
+   "end": 22.57
   },
   {
    "text": "you",
-   "start": 23.986,
-   "end": 24.056
+   "start": 22.604,
+   "end": 22.674
   },
   {
    "text": "feel",
-   "start": 24.102,
-   "end": 24.265
+   "start": 22.732,
+   "end": 22.883
   },
   {
    "text": "ready.",
-   "start": 24.323,
-   "end": 24.787
+   "start": 22.941,
+   "end": 23.405
   },
   {
    "text": "Tell",
-   "start": 25.194,
-   "end": 25.368
+   "start": 23.626,
+   "end": 23.823
   },
   {
    "text": "your",
-   "start": 25.414,
-   "end": 25.519
+   "start": 23.87,
+   "end": 23.974
   },
   {
    "text": "old",
-   "start": 25.565,
-   "end": 25.681
+   "start": 24.009,
+   "end": 24.125
   },
   {
    "text": "coworkers",
-   "start": 25.739,
-   "end": 26.239
+   "start": 24.183,
+   "end": 24.706
   },
   {
    "text": "first,",
-   "start": 26.285,
-   "end": 26.761
+   "start": 24.764,
+   "end": 25.205
   },
   {
    "text": "because",
-   "start": 26.831,
-   "end": 27.133
+   "start": 25.252,
+   "end": 25.507
   },
   {
    "text": "they",
-   "start": 27.156,
-   "end": 27.272
+   "start": 25.53,
+   "end": 25.646
   },
   {
    "text": "already",
-   "start": 27.319,
-   "end": 27.586
+   "start": 25.704,
+   "end": 26.018
   },
   {
    "text": "know",
-   "start": 27.621,
-   "end": 27.748
+   "start": 26.053,
+   "end": 26.18
   },
   {
    "text": "your",
-   "start": 27.806,
-   "end": 27.911
+   "start": 26.239,
+   "end": 26.366
   },
   {
    "text": "work.",
-   "start": 27.957,
-   "end": 28.34
+   "start": 26.424,
+   "end": 26.889
   },
   {
    "text": "And",
-   "start": 28.433,
-   "end": 28.573
+   "start": 27.237,
+   "end": 27.388
   },
   {
    "text": "explain",
-   "start": 28.631,
-   "end": 29.014
+   "start": 27.446,
+   "end": 27.783
   },
   {
    "text": "the",
-   "start": 29.06,
-   "end": 29.13
+   "start": 27.817,
+   "end": 27.887
   },
   {
    "text": "layoff",
-   "start": 29.176,
-   "end": 29.559
+   "start": 27.945,
+   "end": 28.259
   },
   {
    "text": "in",
-   "start": 29.618,
-   "end": 29.699
+   "start": 28.317,
+   "end": 28.375
   },
   {
    "text": "one",
-   "start": 29.792,
-   "end": 29.989
+   "start": 28.468,
+   "end": 28.63
   },
   {
    "text": "calm",
-   "start": 30.047,
-   "end": 30.326
+   "start": 28.677,
+   "end": 28.886
   },
   {
    "text": "sentence:",
-   "start": 30.395,
-   "end": 30.999
+   "start": 28.944,
+   "end": 29.513
   },
   {
    "text": "\"My",
-   "start": 31.301,
-   "end": 31.545
+   "start": 29.861,
+   "end": 30.116
   },
   {
    "text": "team",
-   "start": 31.603,
-   "end": 31.777
+   "start": 30.174,
+   "end": 30.348
   },
   {
    "text": "was",
-   "start": 31.823,
-   "end": 31.928
+   "start": 30.395,
+   "end": 30.499
   },
   {
    "text": "cut",
-   "start": 31.986,
-   "end": 32.125
+   "start": 30.546,
+   "end": 30.685
   },
   {
    "text": "in",
-   "start": 32.16,
-   "end": 32.207
+   "start": 30.72,
+   "end": 30.766
   },
   {
    "text": "a",
-   "start": 32.253,
-   "end": 32.276
+   "start": 30.813,
+   "end": 30.836
   },
   {
    "text": "restructuring.",
-   "start": 32.334,
-   "end": 33.1
+   "start": 30.894,
+   "end": 31.66
   },
   {
    "text": "Here's",
-   "start": 33.24,
-   "end": 33.46
+   "start": 31.881,
+   "end": 32.125
   },
   {
    "text": "what",
-   "start": 33.484,
-   "end": 33.6
+   "start": 32.16,
+   "end": 32.276
   },
   {
    "text": "I",
-   "start": 33.635,
-   "end": 33.658
+   "start": 32.322,
+   "end": 32.345
   },
   {
    "text": "built",
-   "start": 33.716,
-   "end": 33.878
+   "start": 32.438,
+   "end": 32.636
   },
   {
    "text": "before",
-   "start": 33.925,
-   "end": 34.157
+   "start": 32.682,
+   "end": 32.972
   },
   {
    "text": "that.\"",
-   "start": 34.192,
-   "end": 34.587
+   "start": 33.007,
+   "end": 33.402
   },
   {
    "text": "Your",
-   "start": 34.993,
-   "end": 35.155
+   "start": 33.808,
+   "end": 33.982
   },
   {
    "text": "quest",
-   "start": 35.214,
-   "end": 35.446
+   "start": 34.04,
+   "end": 34.273
   },
   {
    "text": "this",
-   "start": 35.481,
-   "end": 35.62
+   "start": 34.319,
+   "end": 34.458
   },
   {
    "text": "week:",
-   "start": 35.666,
-   "end": 36.061
+   "start": 34.505,
+   "end": 34.934
   },
   {
    "text": "send",
-   "start": 36.247,
-   "end": 36.456
+   "start": 35.283,
+   "end": 35.526
   },
   {
    "text": "that",
-   "start": 36.502,
-   "end": 36.618
+   "start": 35.573,
+   "end": 35.712
   },
   {
    "text": "sentence",
-   "start": 36.676,
-   "end": 37.001
+   "start": 35.759,
+   "end": 36.13
   },
   {
    "text": "to",
-   "start": 37.048,
-   "end": 37.118
+   "start": 36.165,
+   "end": 36.235
   },
   {
    "text": "ten",
-   "start": 37.187,
-   "end": 37.361
+   "start": 36.304,
+   "end": 36.49
   },
   {
    "text": "people",
-   "start": 37.431,
-   "end": 37.721
+   "start": 36.548,
+   "end": 36.815
   },
   {
    "text": "from",
-   "start": 37.768,
-   "end": 37.895
+   "start": 36.85,
+   "end": 36.966
   },
   {
    "text": "your",
-   "start": 37.942,
-   "end": 38.058
+   "start": 37.013,
+   "end": 37.117
   },
   {
    "text": "last",
-   "start": 38.104,
-   "end": 38.325
+   "start": 37.164,
+   "end": 37.349
   },
   {
    "text": "two",
-   "start": 38.348,
-   "end": 38.476
+   "start": 37.372,
+   "end": 37.489
   },
   {
    "text": "jobs.",
-   "start": 38.546,
-   "end": 39.289
+   "start": 37.558,
+   "end": 38.22
   }
  ]
 }

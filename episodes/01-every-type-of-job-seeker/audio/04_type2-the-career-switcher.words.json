@@ -13,714 +13,714 @@
   "use_speaker_boost": true,
   "speed": 0.93
  },
- "plan": "free (non-commercial draft)",
- "recorded": "2026-12-03",
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
  "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
  "words": [
   {
    "text": "Type",
    "start": 0.0,
-   "end": 0.313
+   "end": 0.267
   },
   {
    "text": "two,",
-   "start": 0.337,
-   "end": 0.766
+   "start": 0.29,
+   "end": 0.685
   },
   {
    "text": "the",
-   "start": 0.859,
-   "end": 0.964
+   "start": 0.813,
+   "end": 0.917
   },
   {
    "text": "Career",
-   "start": 1.01,
-   "end": 1.324
+   "start": 0.975,
+   "end": 1.242
   },
   {
    "text": "Switcher.",
-   "start": 1.382,
-   "end": 1.892
+   "start": 1.289,
+   "end": 1.8
   },
   {
    "text": "You're",
-   "start": 2.02,
-   "end": 2.206
+   "start": 1.985,
+   "end": 2.171
   },
   {
    "text": "good",
-   "start": 2.229,
-   "end": 2.357
+   "start": 2.194,
+   "end": 2.322
   },
   {
    "text": "at",
-   "start": 2.392,
-   "end": 2.438
+   "start": 2.345,
+   "end": 2.392
   },
   {
    "text": "your",
-   "start": 2.473,
-   "end": 2.577
+   "start": 2.426,
+   "end": 2.519
   },
   {
    "text": "job.",
-   "start": 2.624,
-   "end": 3.053
+   "start": 2.566,
+   "end": 2.961
   },
   {
    "text": "You",
-   "start": 3.111,
-   "end": 3.216
+   "start": 3.088,
+   "end": 3.204
   },
   {
    "text": "just",
-   "start": 3.286,
-   "end": 3.437
+   "start": 3.274,
+   "end": 3.402
   },
   {
    "text": "don't",
-   "start": 3.471,
-   "end": 3.646
+   "start": 3.437,
+   "end": 3.599
   },
   {
    "text": "want",
-   "start": 3.68,
-   "end": 3.843
+   "start": 3.634,
+   "end": 3.796
   },
   {
    "text": "it",
-   "start": 3.878,
-   "end": 3.936
+   "start": 3.831,
+   "end": 3.889
   },
   {
    "text": "anymore.",
-   "start": 3.971,
-   "end": 4.447
+   "start": 3.936,
+   "end": 4.4
   },
   {
    "text": "The",
-   "start": 4.574,
-   "end": 4.69
+   "start": 4.667,
+   "end": 4.783
   },
   {
    "text": "problem",
-   "start": 4.737,
-   "end": 5.097
+   "start": 4.818,
+   "end": 5.132
   },
   {
    "text": "is",
-   "start": 5.166,
-   "end": 5.352
+   "start": 5.19,
+   "end": 5.317
   },
   {
    "text": "that",
-   "start": 5.422,
-   "end": 5.55
+   "start": 5.387,
+   "end": 5.515
   },
   {
    "text": "recruiters",
-   "start": 5.608,
-   "end": 6.049
+   "start": 5.561,
+   "end": 5.979
   },
   {
    "text": "search",
-   "start": 6.095,
-   "end": 6.339
+   "start": 6.002,
+   "end": 6.211
   },
   {
    "text": "by",
-   "start": 6.385,
-   "end": 6.49
+   "start": 6.246,
+   "end": 6.351
   },
   {
    "text": "job",
-   "start": 6.583,
-   "end": 6.815
+   "start": 6.42,
+   "end": 6.664
   },
   {
    "text": "title",
-   "start": 6.873,
-   "end": 7.175
+   "start": 6.722,
+   "end": 7.001
   },
   {
    "text": "and",
-   "start": 7.21,
-   "end": 7.279
+   "start": 7.024,
+   "end": 7.105
   },
   {
    "text": "keywords,",
-   "start": 7.326,
-   "end": 7.895
+   "start": 7.163,
+   "end": 7.767
   },
   {
    "text": "so",
-   "start": 7.999,
-   "end": 8.127
+   "start": 7.814,
+   "end": 7.953
   },
   {
    "text": "a",
-   "start": 8.197,
-   "end": 8.22
+   "start": 8.022,
+   "end": 8.046
   },
   {
    "text": "resume",
-   "start": 8.29,
-   "end": 8.673
+   "start": 8.115,
+   "end": 8.533
   },
   {
    "text": "full",
-   "start": 8.731,
-   "end": 8.893
+   "start": 8.58,
+   "end": 8.731
   },
   {
    "text": "of",
-   "start": 8.94,
-   "end": 8.986
+   "start": 8.777,
+   "end": 8.824
   },
   {
    "text": "your",
-   "start": 9.033,
-   "end": 9.149
+   "start": 8.87,
+   "end": 8.975
   },
   {
    "text": "old",
-   "start": 9.207,
-   "end": 9.358
+   "start": 9.033,
+   "end": 9.172
   },
   {
    "text": "field's",
-   "start": 9.404,
-   "end": 9.671
+   "start": 9.23,
+   "end": 9.532
   },
   {
    "text": "words",
-   "start": 9.718,
-   "end": 10.054
+   "start": 9.567,
+   "end": 9.938
   },
   {
    "text": "never",
-   "start": 10.24,
-   "end": 10.472
+   "start": 10.008,
+   "end": 10.205
   },
   {
    "text": "shows",
-   "start": 10.519,
-   "end": 10.739
+   "start": 10.252,
+   "end": 10.484
   },
   {
    "text": "up",
-   "start": 10.797,
-   "end": 10.879
+   "start": 10.542,
+   "end": 10.646
   },
   {
    "text": "in",
-   "start": 10.937,
-   "end": 10.983
+   "start": 10.693,
+   "end": 10.751
   },
   {
    "text": "a",
-   "start": 11.029,
-   "end": 11.053
+   "start": 10.786,
+   "end": 10.809
   },
   {
    "text": "search",
-   "start": 11.111,
-   "end": 11.355
+   "start": 10.867,
+   "end": 11.099
   },
   {
    "text": "for",
-   "start": 11.401,
-   "end": 11.506
+   "start": 11.134,
+   "end": 11.227
   },
   {
    "text": "your",
-   "start": 11.564,
-   "end": 11.668
+   "start": 11.273,
+   "end": 11.378
   },
   {
    "text": "new",
-   "start": 11.726,
-   "end": 11.843
+   "start": 11.424,
+   "end": 11.54
   },
   {
    "text": "one.",
-   "start": 11.912,
-   "end": 12.168
+   "start": 11.598,
+   "end": 11.877
   },
   {
    "text": "Rewrite",
-   "start": 12.353,
-   "end": 12.783
+   "start": 12.063,
+   "end": 12.411
   },
   {
    "text": "your",
-   "start": 12.806,
-   "end": 12.922
+   "start": 12.434,
+   "end": 12.527
   },
   {
    "text": "headline",
-   "start": 12.969,
-   "end": 13.421
+   "start": 12.574,
+   "end": 12.957
   },
   {
    "text": "and",
-   "start": 13.468,
-   "end": 13.584
+   "start": 12.992,
+   "end": 13.061
   },
   {
    "text": "summary",
-   "start": 13.654,
-   "end": 14.025
+   "start": 13.119,
+   "end": 13.456
   },
   {
    "text": "for",
-   "start": 14.118,
-   "end": 14.223
+   "start": 13.514,
+   "end": 13.607
   },
   {
    "text": "the",
-   "start": 14.269,
-   "end": 14.339
+   "start": 13.642,
+   "end": 13.711
   },
   {
    "text": "job",
-   "start": 14.397,
-   "end": 14.629
+   "start": 13.758,
+   "end": 13.99
   },
   {
    "text": "you",
-   "start": 14.675,
-   "end": 14.757
+   "start": 14.036,
+   "end": 14.106
   },
   {
    "text": "want,",
-   "start": 14.826,
-   "end": 15.209
+   "start": 14.176,
+   "end": 14.512
   },
   {
    "text": "not",
-   "start": 15.314,
-   "end": 15.511
+   "start": 14.617,
+   "end": 14.779
   },
   {
    "text": "the",
-   "start": 15.546,
-   "end": 15.616
+   "start": 14.814,
+   "end": 14.884
   },
   {
    "text": "job",
-   "start": 15.662,
-   "end": 15.894
+   "start": 14.93,
+   "end": 15.151
   },
   {
    "text": "you",
-   "start": 15.941,
-   "end": 16.022
+   "start": 15.209,
+   "end": 15.29
   },
   {
    "text": "had,",
-   "start": 16.092,
-   "end": 16.463
+   "start": 15.383,
+   "end": 15.755
   },
   {
    "text": "and",
-   "start": 16.487,
-   "end": 16.626
+   "start": 15.813,
+   "end": 15.952
   },
   {
    "text": "translate",
-   "start": 16.672,
-   "end": 17.137
+   "start": 15.999,
+   "end": 16.451
   },
   {
    "text": "your",
-   "start": 17.171,
-   "end": 17.288
+   "start": 16.486,
+   "end": 16.602
   },
   {
    "text": "wins",
-   "start": 17.346,
-   "end": 17.671
+   "start": 16.649,
+   "end": 16.939
   },
   {
    "text": "into",
-   "start": 17.729,
-   "end": 17.891
+   "start": 16.985,
+   "end": 17.148
   },
   {
    "text": "the",
-   "start": 17.949,
-   "end": 18.019
+   "start": 17.206,
+   "end": 17.276
   },
   {
    "text": "new",
-   "start": 18.065,
-   "end": 18.193
+   "start": 17.345,
+   "end": 17.473
   },
   {
    "text": "field's",
-   "start": 18.251,
-   "end": 18.565
+   "start": 17.543,
+   "end": 17.856
   },
   {
    "text": "language.",
-   "start": 18.623,
-   "end": 19.203
+   "start": 17.903,
+   "end": 18.483
   },
   {
    "text": "A",
-   "start": 19.296,
-   "end": 19.389
+   "start": 18.553,
+   "end": 18.622
   },
   {
    "text": "teacher",
-   "start": 19.459,
-   "end": 19.761
+   "start": 18.692,
+   "end": 18.982
   },
   {
    "text": "who",
-   "start": 19.819,
-   "end": 20.004
+   "start": 19.04,
+   "end": 19.156
   },
   {
    "text": "\"managed",
-   "start": 20.051,
-   "end": 20.562
+   "start": 19.203,
+   "end": 19.609
   },
   {
    "text": "thirty",
-   "start": 20.631,
-   "end": 20.933
+   "start": 19.644,
+   "end": 19.888
   },
   {
    "text": "students\"",
-   "start": 20.991,
-   "end": 21.456
+   "start": 19.946,
+   "end": 20.387
   },
   {
    "text": "becomes",
-   "start": 21.49,
-   "end": 21.85
+   "start": 20.434,
+   "end": 20.747
   },
   {
    "text": "someone",
-   "start": 21.885,
-   "end": 22.245
+   "start": 20.782,
+   "end": 21.072
   },
   {
    "text": "who",
-   "start": 22.268,
-   "end": 22.396
+   "start": 21.095,
+   "end": 21.2
   },
   {
    "text": "\"trained",
-   "start": 22.442,
-   "end": 22.872
+   "start": 21.246,
+   "end": 21.629
   },
   {
    "text": "and",
-   "start": 22.93,
-   "end": 23.023
+   "start": 21.699,
+   "end": 21.815
   },
   {
    "text": "assessed",
-   "start": 23.069,
-   "end": 23.464
+   "start": 21.873,
+   "end": 22.198
   },
   {
    "text": "thirty",
-   "start": 23.533,
-   "end": 23.835
+   "start": 22.221,
+   "end": 22.453
   },
   {
    "text": "people",
-   "start": 23.893,
-   "end": 24.195
+   "start": 22.511,
+   "end": 22.802
   },
   {
    "text": "every",
-   "start": 24.23,
-   "end": 24.439
+   "start": 22.86,
+   "end": 23.057
   },
   {
    "text": "week.\"",
-   "start": 24.497,
-   "end": 24.985
+   "start": 23.104,
+   "end": 23.568
   },
   {
    "text": "Then",
-   "start": 25.112,
-   "end": 25.321
+   "start": 23.731,
+   "end": 23.951
   },
   {
    "text": "lean",
-   "start": 25.414,
-   "end": 25.635
+   "start": 24.044,
+   "end": 24.253
   },
   {
    "text": "on",
-   "start": 25.693,
-   "end": 25.786
+   "start": 24.323,
+   "end": 24.416
   },
   {
    "text": "people.",
-   "start": 25.844,
-   "end": 26.343
+   "start": 24.485,
+   "end": 24.973
   },
   {
    "text": "When",
-   "start": 26.889,
-   "end": 27.075
+   "start": 25.321,
+   "end": 25.495
   },
   {
    "text": "New",
-   "start": 27.121,
-   "end": 27.202
+   "start": 25.53,
+   "end": 25.623
   },
   {
    "text": "York",
-   "start": 27.237,
-   "end": 27.411
+   "start": 25.658,
+   "end": 25.82
   },
   {
    "text": "Fed",
-   "start": 27.469,
-   "end": 27.632
+   "start": 25.878,
+   "end": 26.076
   },
   {
    "text": "economists",
-   "start": 27.678,
-   "end": 28.224
+   "start": 26.111,
+   "end": 26.679
   },
   {
    "text": "studied",
-   "start": 28.247,
-   "end": 28.584
+   "start": 26.714,
+   "end": 27.028
   },
   {
    "text": "one",
-   "start": 28.653,
-   "end": 28.897
+   "start": 27.097,
+   "end": 27.26
   },
   {
    "text": "large",
-   "start": 28.955,
-   "end": 29.211
+   "start": 27.318,
+   "end": 27.585
   },
   {
    "text": "company's",
-   "start": 29.246,
-   "end": 29.629
+   "start": 27.631,
+   "end": 28.015
   },
   {
    "text": "hiring,",
-   "start": 29.687,
-   "end": 30.198
+   "start": 28.049,
+   "end": 28.653
   },
   {
    "text": "referred",
-   "start": 30.29,
-   "end": 30.662
+   "start": 28.781,
+   "end": 29.129
   },
   {
    "text": "candidates",
-   "start": 30.697,
-   "end": 31.15
+   "start": 29.176,
+   "end": 29.594
   },
   {
    "text": "were",
-   "start": 31.184,
-   "end": 31.335
+   "start": 29.64,
+   "end": 29.779
   },
   {
    "text": "more",
-   "start": 31.382,
-   "end": 31.556
+   "start": 29.826,
+   "end": 29.977
   },
   {
    "text": "likely",
-   "start": 31.602,
-   "end": 31.893
+   "start": 30.012,
+   "end": 30.279
   },
   {
    "text": "to",
-   "start": 31.939,
-   "end": 31.986
+   "start": 30.337,
+   "end": 30.383
   },
   {
    "text": "be",
-   "start": 32.032,
-   "end": 32.113
+   "start": 30.441,
+   "end": 30.522
   },
   {
    "text": "hired",
-   "start": 32.171,
-   "end": 32.531
+   "start": 30.58,
+   "end": 30.882
   },
   {
    "text": "than",
-   "start": 32.578,
-   "end": 32.705
+   "start": 30.905,
+   "end": 31.022
   },
   {
    "text": "people",
-   "start": 32.763,
-   "end": 33.054
+   "start": 31.068,
+   "end": 31.312
   },
   {
    "text": "who",
-   "start": 33.077,
-   "end": 33.17
+   "start": 31.347,
+   "end": 31.44
   },
   {
    "text": "applied",
-   "start": 33.216,
-   "end": 33.634
+   "start": 31.486,
+   "end": 31.834
   },
   {
    "text": "without",
-   "start": 33.669,
-   "end": 33.948
+   "start": 31.857,
+   "end": 32.125
   },
   {
    "text": "a",
-   "start": 33.982,
-   "end": 34.006
+   "start": 32.148,
+   "end": 32.171
   },
   {
    "text": "referral.",
-   "start": 34.064,
-   "end": 34.714
+   "start": 32.241,
+   "end": 32.821
   },
   {
    "text": "For",
-   "start": 35.19,
-   "end": 35.352
+   "start": 33.297,
+   "end": 33.46
   },
   {
    "text": "a",
-   "start": 35.399,
-   "end": 35.422
+   "start": 33.506,
+   "end": 33.529
   },
   {
    "text": "switcher,",
-   "start": 35.492,
-   "end": 36.119
+   "start": 33.576,
+   "end": 34.133
   },
   {
    "text": "someone",
-   "start": 36.281,
-   "end": 36.641
+   "start": 34.261,
+   "end": 34.597
   },
   {
    "text": "vouching",
-   "start": 36.687,
-   "end": 37.047
+   "start": 34.632,
+   "end": 34.946
   },
   {
    "text": "for",
-   "start": 37.117,
-   "end": 37.221
+   "start": 35.004,
+   "end": 35.12
   },
   {
    "text": "you",
-   "start": 37.291,
-   "end": 37.5
+   "start": 35.178,
+   "end": 35.282
   },
   {
    "text": "does",
-   "start": 37.686,
-   "end": 37.93
+   "start": 35.387,
+   "end": 35.584
   },
   {
    "text": "what",
-   "start": 37.965,
-   "end": 38.069
+   "start": 35.619,
+   "end": 35.735
   },
   {
    "text": "your",
-   "start": 38.104,
-   "end": 38.208
+   "start": 35.782,
+   "end": 35.898
   },
   {
    "text": "resume",
-   "start": 38.243,
-   "end": 38.615
+   "start": 35.944,
+   "end": 36.316
   },
   {
    "text": "can't.",
-   "start": 38.65,
-   "end": 39.102
+   "start": 36.351,
+   "end": 36.885
   },
   {
    "text": "Your",
-   "start": 39.172,
-   "end": 39.346
+   "start": 37.361,
+   "end": 37.523
   },
   {
    "text": "quest",
-   "start": 39.404,
-   "end": 39.66
+   "start": 37.581,
+   "end": 37.825
   },
   {
    "text": "this",
-   "start": 39.706,
-   "end": 39.857
+   "start": 37.871,
+   "end": 38.011
   },
   {
    "text": "week:",
-   "start": 39.927,
-   "end": 40.24
+   "start": 38.069,
+   "end": 38.533
   },
   {
    "text": "message",
-   "start": 40.298,
-   "end": 40.635
+   "start": 38.8,
+   "end": 39.183
   },
   {
    "text": "three",
-   "start": 40.67,
-   "end": 40.867
+   "start": 39.218,
+   "end": 39.485
   },
   {
    "text": "people",
-   "start": 40.902,
-   "end": 41.215
+   "start": 39.532,
+   "end": 39.845
   },
   {
    "text": "who",
-   "start": 41.25,
-   "end": 41.366
+   "start": 39.88,
+   "end": 40.008
   },
   {
    "text": "already",
-   "start": 41.424,
-   "end": 41.715
+   "start": 40.112,
+   "end": 40.437
   },
   {
    "text": "do",
-   "start": 41.784,
-   "end": 41.877
+   "start": 40.495,
+   "end": 40.588
   },
   {
    "text": "the",
-   "start": 41.935,
-   "end": 42.005
+   "start": 40.646,
+   "end": 40.716
   },
   {
    "text": "job",
-   "start": 42.051,
-   "end": 42.283
+   "start": 40.762,
+   "end": 40.983
   },
   {
    "text": "you",
-   "start": 42.33,
-   "end": 42.411
+   "start": 41.029,
+   "end": 41.111
   },
   {
    "text": "want.",
-   "start": 42.469,
-   "end": 42.957
+   "start": 41.18,
+   "end": 42.399
   }
  ]
 }

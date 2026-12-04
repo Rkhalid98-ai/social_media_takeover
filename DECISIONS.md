@@ -44,12 +44,16 @@ Newest last. Each entry: what was decided, why, and where the details live. Open
 | 31 | Section changes are whip pans in the hold after each clip; holds are 0.6 s, 1.1 s after a type (so the quest tick reads), 3.6 s after type 6 (level-up) and 3.2 s on the end card | In the first stills the quest tick landed 0.2 s before the whip and was invisible. | [render/README.md](render/README.md) |
 | 32 | Exported videos (`episodes/*/export/*.mp4`) and render intermediates (`episodes/*/build/`) are git-ignored | ep01_v1.mp4 is 25.1 MB, over the 25 MB limit, and each version would add that again; it's rebuilt from the repo with one command (`render/ep01_full.py`). The cover, caption and contact sheet are committed. | [.gitignore](.gitignore) |
 
+| 33 | **The LandedBy plug: "the grind on AUTO"** (clip 06 at the halfway mark, 12b in the CTA, end card, caption) | Owner's choice (2026-12-04) to drive waitlist signups: a red APPLICATIONS SENT counter crawls through types 1–3 so the viewer feels the grind, then an AUTO-APPLY toggle flips it and the counter races; FIND → TAILOR → APPLY ticks; "JOIN THE WAITLIST · LANDEDBY.COM" stays on screen while it's said. Only claims the owner confirmed (finds jobs, tailors resume and cover letter, applies); no promise of jobs or interviews; "be first in" is the only waitlist benefit claimed. | [script.md](episodes/01-every-type-of-job-seeker/script.md) |
+| 34 | **Episode 1 re-recorded on ElevenLabs Creator** (all 14 clips, licensed); the Free-plan draft and ep01_v1 export deleted | Commercial license for publishing. Same voice and settings; 6 flagged clips re-recorded once, better takes kept. | [voice.md](brand/voice.md) |
+| 35 | The voice says "Landed By" (two words); screen and caption say "LandedBy" | Spelled as one word, the voice could run it together. | [narration.md](episodes/01-every-type-of-job-seeker/narration.md) |
+
 ## Still open
 
 | Decision | Blocks |
 |---|---|
-| How the service works, its free offer and its name | The product plug (clips 06 and 12b), CTA, landing page, caption |
+| The landing page (landedby.com) going live, and a tagged bio link (`?utm_source=instagram&utm_campaign=ep01`) | Measuring this video's conversion |
 | The page's name and handle | Covers, bio, channels |
 | Hiro's final name ("Hiro" is also the *Big Hero 6* lead) | Trademark check, captions that mention him |
-| Upgrading ElevenLabs to a paid plan (Starter or higher) and re-recording Episode 1's narration | Publishing Episode 1 commercially |
+| What the LandedBy waitlist offers beyond "be first in" (early access, a free batch, a founding price?) | A stronger reason to sign up now in Episode 2's plug |
 | Whether to launch before the service is live (a waitlist?) | Launch date |

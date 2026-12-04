@@ -1125,3 +1125,38 @@ class Encoder:
         self.p.stdin.close()
         if self.p.wait():
             raise RuntimeError("ffmpeg failed")
+
+
+@lru_cache(None)
+def toggle_image(on, label="AUTO-APPLY"):
+    """A game settings toggle: label on an ink panel, a switch that's gray (off) or green (on)."""
+    f = font(56)
+    tw = int(f.getlength(label))
+    w, h = tw + 330, 170
+    img = Image.new("RGBA", (w + 14, h + 14), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((10, 12, w + 10, h + 12), radius=36, fill=(0, 0, 0, 70))
+    d.rounded_rectangle((0, 0, w, h), radius=36, fill=INK, outline=GREEN if on else GOLD, width=8)
+    d.text((50, h / 2), label, font=f, fill=WHITE, anchor="lm")
+    tx0, ty0, tx1, ty1 = w - 230, h / 2 - 44, w - 40, h / 2 + 44
+    d.rounded_rectangle((tx0, ty0, tx1, ty1), radius=44, fill=GREEN if on else GRAY, outline=WHITE, width=5)
+    kx = tx1 - 44 if on else tx0 + 44
+    d.ellipse((kx - 34, h / 2 - 34, kx + 34, h / 2 + 34), fill=WHITE, outline=INK, width=4)
+    d.text(((tx0 + kx - 34) / 2 if on else (kx + 34 + tx1) / 2, h / 2), "ON" if on else "OFF", font=font(30),
+           fill=WHITE if on else INK, anchor="mm")
+    return img
+
+
+@lru_cache(None)
+def step_pill(text, done):
+    f = font(36)
+    tw = int(f.getlength(text))
+    w, h = tw + 120, 86
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((2, 2, w - 2, h - 2), radius=24, fill=WHITE, outline=GREEN if done else INK, width=6)
+    d.ellipse((22, 22, 64, 64), fill=GREEN if done else PAPER, outline=INK, width=4)
+    if done:
+        check_mark(d, 43, 43, 28, WHITE)
+    d.text((84, h / 2), text, font=f, fill=INK, anchor="lm")
+    return img

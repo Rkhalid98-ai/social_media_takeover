@@ -13,258 +13,258 @@
   "use_speaker_boost": true,
   "speed": 0.93
  },
- "plan": "free (non-commercial draft)",
- "recorded": "2026-12-03",
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
  "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
  "words": [
   {
    "text": "So",
    "start": 0.0,
-   "end": 0.163
+   "end": 0.151
   },
   {
    "text": "here's",
-   "start": 0.232,
-   "end": 0.441
+   "start": 0.209,
+   "end": 0.395
   },
   {
    "text": "a",
-   "start": 0.476,
-   "end": 0.499
+   "start": 0.43,
+   "end": 0.453
   },
   {
    "text": "week",
-   "start": 0.546,
-   "end": 0.697
+   "start": 0.499,
+   "end": 0.65
   },
   {
    "text": "you",
-   "start": 0.731,
-   "end": 0.801
+   "start": 0.685,
+   "end": 0.755
   },
   {
    "text": "can",
-   "start": 0.848,
-   "end": 0.952
+   "start": 0.801,
+   "end": 0.906
   },
   {
    "text": "copy.",
-   "start": 0.998,
-   "end": 1.544
+   "start": 0.952,
+   "end": 1.498
   },
   {
    "text": "Monday,",
-   "start": 1.765,
-   "end": 2.241
+   "start": 1.718,
+   "end": 2.252
   },
   {
    "text": "do",
-   "start": 2.334,
+   "start": 2.345,
    "end": 2.438
   },
   {
    "text": "your",
-   "start": 2.508,
-   "end": 2.612
+   "start": 2.496,
+   "end": 2.589
   },
   {
    "text": "type's",
-   "start": 2.647,
-   "end": 2.891
+   "start": 2.635,
+   "end": 2.868
   },
   {
    "text": "quest.",
-   "start": 2.937,
-   "end": 3.471
+   "start": 2.902,
+   "end": 3.425
   },
   {
    "text": "Tuesday",
-   "start": 3.657,
-   "end": 4.098
+   "start": 3.727,
+   "end": 4.145
   },
   {
    "text": "to",
-   "start": 4.145,
-   "end": 4.203
+   "start": 4.203,
+   "end": 4.261
   },
   {
    "text": "Thursday,",
-   "start": 4.261,
-   "end": 4.865
+   "start": 4.319,
+   "end": 4.934
   },
   {
    "text": "send",
-   "start": 4.957,
-   "end": 5.166
+   "start": 5.097,
+   "end": 5.283
   },
   {
    "text": "your",
-   "start": 5.213,
-   "end": 5.329
+   "start": 5.329,
+   "end": 5.433
   },
   {
    "text": "applications",
-   "start": 5.375,
-   "end": 5.968
+   "start": 5.48,
+   "end": 6.118
   },
   {
    "text": "plus",
-   "start": 6.026,
-   "end": 6.258
+   "start": 6.177,
+   "end": 6.42
   },
   {
    "text": "two",
-   "start": 6.327,
-   "end": 6.455
+   "start": 6.478,
+   "end": 6.606
   },
   {
    "text": "messages",
-   "start": 6.513,
-   "end": 6.943
+   "start": 6.664,
+   "end": 7.059
   },
   {
    "text": "a",
-   "start": 6.989,
-   "end": 7.012
+   "start": 7.105,
+   "end": 7.14
   },
   {
    "text": "day",
-   "start": 7.07,
-   "end": 7.291
+   "start": 7.198,
+   "end": 7.384
   },
   {
    "text": "to",
-   "start": 7.361,
-   "end": 7.43
+   "start": 7.454,
+   "end": 7.512
   },
   {
    "text": "real",
-   "start": 7.523,
-   "end": 7.709
+   "start": 7.605,
+   "end": 7.779
   },
   {
    "text": "people.",
-   "start": 7.767,
-   "end": 8.243
+   "start": 7.837,
+   "end": 8.29
   },
   {
    "text": "Friday,",
-   "start": 8.429,
-   "end": 8.963
+   "start": 8.591,
+   "end": 9.172
   },
   {
    "text": "check",
-   "start": 9.033,
-   "end": 9.253
+   "start": 9.276,
+   "end": 9.474
   },
   {
    "text": "your",
-   "start": 9.3,
-   "end": 9.392
+   "start": 9.52,
+   "end": 9.625
   },
   {
    "text": "numbers",
-   "start": 9.439,
-   "end": 9.822
+   "start": 9.66,
+   "end": 9.985
   },
   {
    "text": "and",
-   "start": 9.868,
-   "end": 10.019
+   "start": 10.031,
+   "end": 10.136
   },
   {
    "text": "adjust.",
-   "start": 10.077,
-   "end": 10.704
+   "start": 10.182,
+   "end": 10.774
   },
   {
    "text": "Busy",
-   "start": 10.925,
-   "end": 11.169
+   "start": 10.995,
+   "end": 11.262
   },
   {
    "text": "week?",
-   "start": 11.227,
-   "end": 11.656
+   "start": 11.32,
+   "end": 11.703
   },
   {
    "text": "Just",
-   "start": 11.877,
-   "end": 12.098
+   "start": 11.97,
+   "end": 12.167
   },
   {
    "text": "do",
-   "start": 12.144,
-   "end": 12.225
+   "start": 12.214,
+   "end": 12.283
   },
   {
    "text": "your",
-   "start": 12.295,
-   "end": 12.399
+   "start": 12.353,
+   "end": 12.469
   },
   {
    "text": "quest",
-   "start": 12.446,
-   "end": 12.748
+   "start": 12.516,
+   "end": 12.829
   },
   {
    "text": "and",
-   "start": 12.806,
-   "end": 12.899
+   "start": 12.887,
+   "end": 12.98
   },
   {
    "text": "the",
-   "start": 12.934,
-   "end": 13.003
+   "start": 13.026,
+   "end": 13.096
   },
   {
    "text": "two",
-   "start": 13.026,
-   "end": 13.154
+   "start": 13.119,
+   "end": 13.259
   },
   {
    "text": "messages",
-   "start": 13.224,
-   "end": 13.665
-  },
-  {
-   "text": "a",
-   "start": 13.711,
+   "start": 13.328,
    "end": 13.746
   },
   {
+   "text": "a",
+   "start": 13.793,
+   "end": 13.816
+  },
+  {
    "text": "day.",
-   "start": 13.804,
-   "end": 14.199
+   "start": 13.874,
+   "end": 14.245
   },
   {
    "text": "That's",
-   "start": 14.303,
-   "end": 14.547
+   "start": 14.466,
+   "end": 14.675
   },
   {
    "text": "about",
-   "start": 14.571,
-   "end": 14.768
+   "start": 14.71,
+   "end": 14.896
   },
   {
    "text": "twenty",
-   "start": 14.803,
-   "end": 15.058
+   "start": 14.919,
+   "end": 15.151
   },
   {
    "text": "minutes",
-   "start": 15.093,
-   "end": 15.348
+   "start": 15.186,
+   "end": 15.418
   },
   {
    "text": "a",
-   "start": 15.383,
-   "end": 15.406
+   "start": 15.453,
+   "end": 15.488
   },
   {
    "text": "day.",
-   "start": 15.464,
+   "start": 15.534,
    "end": 16.022
   }
  ]

@@ -44,11 +44,16 @@ def save_words(ep: Path, raw_dir: Path, meta: dict):
         if not raw.exists():
             continue
         words = []
-        for line in raw.read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                w, s, e = line.rsplit(" ", 2)
-                words.append({"text": w, "start": float(s), "end": float(e)})
         expected = text.split()
+        lines = [l for l in raw.read_text(encoding="utf-8").split("\n") if l.strip()]
+        if len(lines) == 1 and len(expected) > 1:  # compact form: "s e s e ..." (or "s,e s,e"), words from narration.md
+            nums = [float(x) for x in lines[0].replace(",", " ").split()]
+            lines = [f"{w} {a} {b}" for w, a, b in zip(expected, nums[0::2], nums[1::2])]
+            if len(nums) != 2 * len(expected):
+                sys.exit(f"{cid}: {len(nums) // 2} timings for {len(expected)} words")
+        for line in lines:
+            w, s, e = line.rsplit(" ", 2)
+            words.append({"text": w, "start": float(s), "end": float(e)})
         got = [w["text"] for w in words]
         if [norm(x) for x in expected] != [norm(x) for x in got]:
             bad = next(i for i, (a, b) in enumerate(zip(expected + [""] * 999, got + [""] * 999)) if norm(a) != norm(b))

@@ -13,669 +13,669 @@
   "use_speaker_boost": true,
   "speed": 0.93
  },
- "plan": "free (non-commercial draft)",
- "recorded": "2026-12-03",
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
  "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
  "words": [
   {
    "text": "Now,",
    "start": 0.0,
-   "end": 0.499
+   "end": 0.313
   },
   {
    "text": "remember",
-   "start": 0.848,
-   "end": 1.149
+   "start": 0.36,
+   "end": 0.697
   },
   {
    "text": "how",
-   "start": 1.196,
-   "end": 1.277
+   "start": 0.743,
+   "end": 0.848
   },
   {
    "text": "I",
-   "start": 1.335,
-   "end": 1.358
+   "start": 0.906,
+   "end": 0.929
   },
   {
    "text": "said",
-   "start": 1.451,
-   "end": 1.73
+   "start": 1.022,
+   "end": 1.207
   },
   {
    "text": "the",
-   "start": 1.834,
-   "end": 1.962
+   "start": 1.242,
+   "end": 1.312
   },
   {
    "text": "hardest",
-   "start": 2.032,
-   "end": 2.345
+   "start": 1.382,
+   "end": 1.718
   },
   {
    "text": "type",
-   "start": 2.38,
-   "end": 2.682
+   "start": 1.753,
+   "end": 2.032
   },
   {
    "text": "looks",
-   "start": 2.752,
-   "end": 2.984
+   "start": 2.067,
+   "end": 2.252
   },
   {
    "text": "perfect",
-   "start": 3.042,
-   "end": 3.355
+   "start": 2.299,
+   "end": 2.612
   },
   {
    "text": "on",
-   "start": 3.402,
-   "end": 3.471
+   "start": 2.659,
+   "end": 2.728
   },
   {
    "text": "paper?",
-   "start": 3.529,
-   "end": 4.029
+   "start": 2.786,
+   "end": 3.251
   },
   {
    "text": "This",
-   "start": 4.296,
-   "end": 4.481
+   "start": 3.599,
+   "end": 3.785
   },
   {
    "text": "is",
-   "start": 4.54,
-   "end": 4.621
+   "start": 3.843,
+   "end": 3.924
   },
   {
    "text": "it.",
-   "start": 4.679,
-   "end": 5.062
+   "start": 4.017,
+   "end": 4.296
   },
   {
    "text": "Type",
-   "start": 5.329,
-   "end": 5.608
+   "start": 4.4,
+   "end": 4.702
   },
   {
    "text": "six,",
-   "start": 5.642,
-   "end": 6.165
+   "start": 4.748,
+   "end": 5.271
   },
   {
    "text": "the",
-   "start": 6.258,
-   "end": 6.351
+   "start": 5.399,
+   "end": 5.503
   },
   {
    "text": "Perfect-on-Paper.",
-   "start": 6.409,
-   "end": 7.465
+   "start": 5.561,
+   "end": 6.536
   },
   {
    "text": "Great",
-   "start": 7.732,
-   "end": 7.953
+   "start": 6.757,
+   "end": 6.989
   },
   {
    "text": "experience,",
-   "start": 7.999,
-   "end": 8.684
+   "start": 7.036,
+   "end": 7.767
   },
   {
    "text": "clean",
-   "start": 8.812,
-   "end": 9.067
+   "start": 7.825,
+   "end": 8.069
   },
   {
    "text": "resume,",
-   "start": 9.137,
-   "end": 9.694
+   "start": 8.127,
+   "end": 8.626
   },
   {
    "text": "the",
-   "start": 9.752,
-   "end": 9.857
+   "start": 8.684,
+   "end": 8.777
   },
   {
    "text": "right",
-   "start": 9.915,
-   "end": 10.089
+   "start": 8.847,
+   "end": 9.021
   },
   {
    "text": "skills,",
-   "start": 10.136,
-   "end": 10.553
+   "start": 9.056,
+   "end": 9.567
   },
   {
    "text": "and",
-   "start": 10.588,
-   "end": 10.704
+   "start": 9.613,
+   "end": 9.764
   },
   {
    "text": "almost",
-   "start": 10.762,
-   "end": 11.076
+   "start": 9.822,
+   "end": 10.101
   },
   {
    "text": "no",
-   "start": 11.262,
-   "end": 11.447
+   "start": 10.17,
+   "end": 10.31
   },
   {
    "text": "callbacks.",
-   "start": 11.517,
-   "end": 12.26
+   "start": 10.379,
+   "end": 11.122
   },
   {
    "text": "It's",
-   "start": 12.527,
-   "end": 12.736
+   "start": 11.424,
+   "end": 11.61
   },
   {
    "text": "the",
-   "start": 12.783,
-   "end": 12.852
+   "start": 11.645,
+   "end": 11.714
   },
   {
    "text": "hardest",
-   "start": 12.91,
-   "end": 13.363
+   "start": 11.784,
+   "end": 12.121
   },
   {
    "text": "because",
-   "start": 13.456,
-   "end": 13.746
+   "start": 12.179,
+   "end": 12.469
   },
   {
    "text": "nothing",
-   "start": 13.804,
-   "end": 14.106
+   "start": 12.539,
+   "end": 12.852
   },
   {
    "text": "looks",
-   "start": 14.153,
-   "end": 14.338
+   "start": 12.91,
+   "end": 13.108
   },
   {
    "text": "broken.",
-   "start": 14.373,
-   "end": 14.895
+   "start": 13.154,
+   "end": 13.712
   },
   {
    "text": "Usually,",
-   "start": 15.197,
-   "end": 15.766
+   "start": 13.932,
+   "end": 14.478
   },
   {
    "text": "you're",
-   "start": 15.859,
-   "end": 16.044
+   "start": 14.524,
+   "end": 14.698
   },
   {
    "text": "just",
-   "start": 16.091,
-   "end": 16.288
+   "start": 14.733,
+   "end": 14.907
   },
   {
    "text": "invisible.",
-   "start": 16.335,
-   "end": 16.927
+   "start": 14.954,
+   "end": 15.604
   },
   {
    "text": "Your",
-   "start": 17.403,
-   "end": 17.565
+   "start": 15.952,
+   "end": 16.115
   },
   {
    "text": "resume",
-   "start": 17.6,
-   "end": 17.96
+   "start": 16.161,
+   "end": 16.568
   },
   {
    "text": "says",
-   "start": 18.007,
-   "end": 18.239
+   "start": 16.602,
+   "end": 16.916
   },
   {
    "text": "\"Client",
-   "start": 18.401,
-   "end": 18.993
+   "start": 17.02,
+   "end": 17.496
   },
   {
    "text": "Success",
-   "start": 19.051,
-   "end": 19.435
+   "start": 17.543,
+   "end": 17.961
   },
   {
    "text": "Lead\"",
-   "start": 19.493,
-   "end": 19.887
+   "start": 18.019,
+   "end": 18.402
   },
   {
    "text": "when",
-   "start": 19.934,
-   "end": 20.12
+   "start": 18.46,
+   "end": 18.623
   },
   {
    "text": "every",
-   "start": 20.212,
-   "end": 20.503
+   "start": 18.669,
+   "end": 18.866
   },
   {
    "text": "posting",
-   "start": 20.561,
-   "end": 20.932
+   "start": 18.924,
+   "end": 19.331
   },
   {
    "text": "says",
-   "start": 20.99,
-   "end": 21.269
+   "start": 19.389,
+   "end": 19.702
   },
   {
    "text": "\"Account",
-   "start": 21.455,
-   "end": 21.896
+   "start": 19.83,
+   "end": 20.213
   },
   {
    "text": "Manager,\"",
-   "start": 21.942,
-   "end": 22.488
+   "start": 20.26,
+   "end": 20.759
   },
   {
    "text": "so",
-   "start": 22.546,
-   "end": 22.662
+   "start": 20.828,
+   "end": 20.945
   },
   {
    "text": "you",
-   "start": 22.72,
-   "end": 22.79
+   "start": 21.014,
+   "end": 21.095
   },
   {
    "text": "never",
-   "start": 22.883,
-   "end": 23.08
+   "start": 21.188,
+   "end": 21.386
   },
   {
    "text": "show",
-   "start": 23.138,
-   "end": 23.312
+   "start": 21.444,
+   "end": 21.618
   },
   {
    "text": "up",
-   "start": 23.37,
-   "end": 23.475
+   "start": 21.676,
+   "end": 21.746
   },
   {
    "text": "when",
-   "start": 23.521,
-   "end": 23.637
+   "start": 21.78,
+   "end": 21.885
   },
   {
    "text": "they",
-   "start": 23.661,
-   "end": 23.765
+   "start": 21.908,
+   "end": 22.013
   },
   {
    "text": "search.",
-   "start": 23.823,
-   "end": 24.322
+   "start": 22.059,
+   "end": 22.57
   },
   {
    "text": "Jobscan,",
-   "start": 24.973,
-   "end": 25.681
+   "start": 22.918,
+   "end": 23.685
   },
   {
    "text": "a",
-   "start": 25.727,
-   "end": 25.774
+   "start": 23.719,
+   "end": 23.789
   },
   {
    "text": "resume",
-   "start": 25.867,
-   "end": 26.203
+   "start": 23.859,
+   "end": 24.219
   },
   {
    "text": "software",
-   "start": 26.25,
-   "end": 26.656
+   "start": 24.265,
+   "end": 24.683
   },
   {
    "text": "company,",
-   "start": 26.691,
-   "end": 27.19
+   "start": 24.718,
+   "end": 25.217
   },
   {
    "text": "found",
-   "start": 27.283,
-   "end": 27.492
+   "start": 25.31,
+   "end": 25.519
   },
   {
    "text": "that",
-   "start": 27.527,
-   "end": 27.643
+   "start": 25.554,
+   "end": 25.67
   },
   {
    "text": "applicants",
-   "start": 27.713,
-   "end": 28.212
+   "start": 25.728,
+   "end": 26.274
   },
   {
    "text": "whose",
-   "start": 28.235,
-   "end": 28.409
+   "start": 26.308,
+   "end": 26.506
   },
   {
    "text": "resume",
-   "start": 28.455,
-   "end": 28.873
+   "start": 26.552,
+   "end": 26.982
   },
   {
    "text": "used",
-   "start": 28.943,
-   "end": 29.152
+   "start": 27.051,
+   "end": 27.295
   },
   {
    "text": "the",
-   "start": 29.175,
-   "end": 29.256
+   "start": 27.33,
+   "end": 27.4
   },
   {
    "text": "exact",
-   "start": 29.314,
-   "end": 29.721
+   "start": 27.493,
+   "end": 27.887
   },
   {
    "text": "job",
-   "start": 29.779,
-   "end": 30.023
+   "start": 27.945,
+   "end": 28.212
   },
   {
    "text": "title",
-   "start": 30.081,
-   "end": 30.348
+   "start": 28.271,
+   "end": 28.572
   },
   {
    "text": "from",
-   "start": 30.371,
-   "end": 30.475
+   "start": 28.596,
+   "end": 28.723
   },
   {
    "text": "the",
-   "start": 30.51,
-   "end": 30.58
+   "start": 28.77,
+   "end": 28.839
   },
   {
    "text": "posting",
-   "start": 30.615,
-   "end": 31.021
+   "start": 28.886,
+   "end": 29.304
   },
   {
    "text": "got",
-   "start": 31.16,
-   "end": 31.358
+   "start": 29.373,
+   "end": 29.559
   },
   {
    "text": "about",
-   "start": 31.393,
-   "end": 31.578
+   "start": 29.594,
+   "end": 29.826
   },
   {
    "text": "ten",
-   "start": 31.625,
-   "end": 31.845
+   "start": 29.884,
+   "end": 30.163
   },
   {
    "text": "times",
-   "start": 31.915,
-   "end": 32.217
+   "start": 30.256,
+   "end": 30.627
   },
   {
    "text": "the",
-   "start": 32.252,
-   "end": 32.321
+   "start": 30.685,
+   "end": 30.767
   },
   {
    "text": "interview",
-   "start": 32.368,
-   "end": 32.646
+   "start": 30.825,
+   "end": 31.15
   },
   {
    "text": "rate.",
-   "start": 32.693,
-   "end": 33.018
+   "start": 31.208,
+   "end": 31.533
   },
   {
    "text": "That's",
-   "start": 33.088,
-   "end": 33.378
+   "start": 31.568,
+   "end": 31.835
   },
   {
    "text": "a",
-   "start": 33.413,
-   "end": 33.436
+   "start": 31.87,
+   "end": 31.893
   },
   {
    "text": "link,",
-   "start": 33.506,
-   "end": 33.877
+   "start": 31.951,
+   "end": 32.334
   },
   {
    "text": "not",
-   "start": 34.005,
-   "end": 34.167
+   "start": 32.369,
+   "end": 32.531
   },
   {
    "text": "a",
-   "start": 34.202,
-   "end": 34.225
+   "start": 32.566,
+   "end": 32.589
   },
   {
    "text": "guarantee,",
-   "start": 34.272,
-   "end": 34.876
+   "start": 32.636,
+   "end": 33.263
   },
   {
    "text": "but",
-   "start": 34.922,
-   "end": 35.061
+   "start": 33.332,
+   "end": 33.472
   },
   {
    "text": "it",
-   "start": 35.096,
-   "end": 35.154
+   "start": 33.507,
+   "end": 33.565
   },
   {
    "text": "costs",
-   "start": 35.201,
-   "end": 35.479
+   "start": 33.611,
+   "end": 33.983
   },
   {
    "text": "you",
-   "start": 35.514,
-   "end": 35.595
+   "start": 34.029,
+   "end": 34.122
   },
   {
    "text": "nothing.",
-   "start": 35.665,
-   "end": 36.106
+   "start": 34.192,
+   "end": 34.679
   },
   {
    "text": "So",
-   "start": 36.292,
-   "end": 36.478
+   "start": 34.865,
+   "end": 35.062
   },
   {
    "text": "mirror",
-   "start": 36.605,
-   "end": 36.884
+   "start": 35.167,
+   "end": 35.469
   },
   {
    "text": "the",
-   "start": 36.931,
-   "end": 37.0
+   "start": 35.527,
+   "end": 35.596
   },
   {
    "text": "title",
-   "start": 37.047,
-   "end": 37.488
+   "start": 35.643,
+   "end": 36.026
   },
   {
    "text": "and",
-   "start": 37.511,
-   "end": 37.662
+   "start": 36.084,
+   "end": 36.258
   },
   {
    "text": "the",
-   "start": 37.708,
-   "end": 37.778
+   "start": 36.316,
+   "end": 36.386
   },
   {
    "text": "top",
-   "start": 37.813,
-   "end": 38.045
+   "start": 36.421,
+   "end": 36.676
   },
   {
    "text": "keywords",
-   "start": 38.115,
-   "end": 38.533
+   "start": 36.746,
+   "end": 37.152
   },
   {
    "text": "from",
-   "start": 38.556,
-   "end": 38.672
+   "start": 37.187,
+   "end": 37.303
   },
   {
    "text": "each",
-   "start": 38.765,
-   "end": 38.962
+   "start": 37.361,
+   "end": 37.5
   },
   {
    "text": "posting,",
-   "start": 39.02,
-   "end": 39.554
+   "start": 37.559,
+   "end": 38.139
   },
   {
    "text": "as",
-   "start": 39.601,
-   "end": 39.775
+   "start": 38.209,
+   "end": 38.371
   },
   {
    "text": "long",
-   "start": 39.868,
-   "end": 40.088
+   "start": 38.429,
+   "end": 38.603
   },
   {
    "text": "as",
-   "start": 40.135,
-   "end": 40.205
+   "start": 38.638,
+   "end": 38.708
   },
   {
    "text": "they're",
-   "start": 40.239,
-   "end": 40.425
+   "start": 38.743,
+   "end": 38.928
   },
   {
    "text": "true",
-   "start": 40.448,
-   "end": 40.657
+   "start": 38.951,
+   "end": 39.207
   },
   {
    "text": "for",
-   "start": 40.692,
-   "end": 40.797
+   "start": 39.242,
+   "end": 39.346
   },
   {
    "text": "you.",
-   "start": 40.866,
-   "end": 41.25
+   "start": 39.404,
+   "end": 39.787
   },
   {
    "text": "Your",
-   "start": 41.412,
-   "end": 41.609
+   "start": 40.008,
+   "end": 40.159
   },
   {
    "text": "quest",
-   "start": 41.679,
-   "end": 41.958
+   "start": 40.217,
+   "end": 40.472
   },
   {
    "text": "this",
-   "start": 42.004,
-   "end": 42.143
+   "start": 40.519,
+   "end": 40.67
   },
   {
    "text": "week:",
-   "start": 42.202,
-   "end": 42.515
+   "start": 40.739,
+   "end": 41.099
   },
   {
    "text": "put",
-   "start": 42.561,
-   "end": 42.747
+   "start": 41.146,
+   "end": 41.32
   },
   {
    "text": "the",
-   "start": 42.794,
-   "end": 42.863
+   "start": 41.355,
+   "end": 41.424
   },
   {
    "text": "exact",
-   "start": 42.956,
-   "end": 43.351
+   "start": 41.494,
+   "end": 41.924
   },
   {
    "text": "title",
-   "start": 43.386,
-   "end": 43.688
+   "start": 41.958,
+   "end": 42.249
   },
   {
    "text": "you're",
-   "start": 43.722,
-   "end": 43.873
+   "start": 42.272,
+   "end": 42.446
   },
   {
    "text": "applying",
-   "start": 43.897,
-   "end": 44.257
+   "start": 42.469,
+   "end": 42.864
   },
   {
    "text": "for",
-   "start": 44.303,
-   "end": 44.442
+   "start": 42.922,
+   "end": 43.166
   },
   {
    "text": "at",
-   "start": 44.489,
-   "end": 44.547
+   "start": 43.27,
+   "end": 43.421
   },
   {
    "text": "the",
-   "start": 44.582,
-   "end": 44.651
+   "start": 43.456,
+   "end": 43.526
   },
   {
    "text": "top",
-   "start": 44.698,
-   "end": 44.93
+   "start": 43.572,
+   "end": 43.816
   },
   {
    "text": "of",
-   "start": 44.976,
-   "end": 45.023
+   "start": 43.862,
+   "end": 43.909
   },
   {
    "text": "your",
-   "start": 45.081,
-   "end": 45.185
+   "start": 43.955,
+   "end": 44.06
   },
   {
    "text": "resume.",
-   "start": 45.243,
-   "end": 45.882
+   "start": 44.118,
+   "end": 44.814
   }
  ]
 }

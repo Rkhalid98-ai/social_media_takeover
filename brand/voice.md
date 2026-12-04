@@ -40,7 +40,7 @@ The preview text for all four is Episode 1's hook. A female narrator alongside a
 | How it's recorded | By Claude Code through the ElevenLabs plugin: one **flow** per episode ([Episode 1 narration](https://elevenlabs.io/app/flows/uwoEGqIZ4YsIhPQtp3M6)), one text-to-speech node per clip with the settings above, one take per run. The speech call returns **word timestamps**, saved as `<clip>.words.json` next to each mp3 with [tools/narration_qc.py](../tools/narration_qc.py), which also measures pace, pauses and levels. |
 | Cost | About 1 credit per character: Episode 1's 12 clips were 5,730 credits, plus auditions (682) and five re-records (2,610). |
 
-> **Episode 1's narration is a draft.** It was recorded on the **Free plan** (owner's choice, 2026-12-03), so it can't be used commercially, and upgrading later doesn't license it. Before publishing: upgrade to Starter or higher, re-run the same nodes in the flow (about 5,730 credits), re-save the words with `narration_qc.py`, and re-render. Nothing else changes.
+> **Update 2026-12-04: re-recorded on the Creator plan (licensed), all 14 clips including the LandedBy plug; the Free draft is gone.** Earlier note: It was recorded on the **Free plan** (owner's choice, 2026-12-03), so it can't be used commercially, and upgrading later doesn't license it. Before publishing: upgrade to Starter or higher, re-run the same nodes in the flow (about 5,730 credits), re-save the words with `narration_qc.py`, and re-render. Nothing else changes.
 
 ### Episode 1 measurements (final takes, 2026-12-03)
 

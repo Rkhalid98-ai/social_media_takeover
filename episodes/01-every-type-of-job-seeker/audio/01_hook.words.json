@@ -13,334 +13,334 @@
   "use_speaker_boost": true,
   "speed": 0.93
  },
- "plan": "free (non-commercial draft)",
- "recorded": "2026-12-03",
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
  "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
  "words": [
   {
    "text": "A",
    "start": 0.0,
-   "end": 0.081
+   "end": 0.07
   },
   {
    "text": "new",
-   "start": 0.174,
-   "end": 0.29
+   "start": 0.163,
+   "end": 0.267
   },
   {
    "text": "grad's",
-   "start": 0.337,
-   "end": 0.604
+   "start": 0.302,
+   "end": 0.557
   },
   {
    "text": "resume",
-   "start": 0.662,
-   "end": 1.057
+   "start": 0.592,
+   "end": 0.952
   },
   {
    "text": "looks",
-   "start": 1.103,
-   "end": 1.3
+   "start": 0.998,
+   "end": 1.184
   },
   {
    "text": "empty.",
-   "start": 1.347,
-   "end": 1.823
+   "start": 1.219,
+   "end": 1.683
   },
   {
    "text": "A",
-   "start": 1.858,
-   "end": 1.927
+   "start": 1.811,
+   "end": 1.904
   },
   {
    "text": "career",
-   "start": 1.997,
-   "end": 2.276
+   "start": 1.974,
+   "end": 2.241
   },
   {
    "text": "switcher's",
-   "start": 2.334,
-   "end": 2.705
+   "start": 2.287,
+   "end": 2.624
   },
   {
    "text": "resume",
-   "start": 2.763,
-   "end": 3.17
+   "start": 2.67,
+   "end": 3.135
   },
   {
    "text": "looks",
    "start": 3.204,
-   "end": 3.39
+   "end": 3.402
   },
   {
    "text": "like",
-   "start": 3.425,
-   "end": 3.576
+   "start": 3.437,
+   "end": 3.564
   },
   {
    "text": "the",
-   "start": 3.599,
-   "end": 3.669
+   "start": 3.587,
+   "end": 3.657
   },
   {
    "text": "wrong",
-   "start": 3.704,
-   "end": 3.936
+   "start": 3.68,
+   "end": 3.878
   },
   {
    "text": "job.",
-   "start": 4.005,
-   "end": 4.493
+   "start": 3.936,
+   "end": 4.481
   },
   {
    "text": "Same",
-   "start": 4.679,
-   "end": 4.992
+   "start": 4.748,
+   "end": 5.004
   },
   {
    "text": "job",
    "start": 5.039,
-   "end": 5.306
+   "end": 5.259
   },
   {
    "text": "hunt,",
-   "start": 5.364,
+   "start": 5.306,
    "end": 5.666
   },
   {
    "text": "opposite",
    "start": 5.759,
-   "end": 6.2
+   "end": 6.153
   },
   {
    "text": "problems.",
-   "start": 6.223,
-   "end": 6.85
+   "start": 6.177,
+   "end": 6.803
   },
   {
    "text": "There",
-   "start": 7.036,
-   "end": 7.221
+   "start": 7.024,
+   "end": 7.187
   },
   {
    "text": "are",
-   "start": 7.256,
-   "end": 7.372
+   "start": 7.21,
+   "end": 7.303
   },
   {
    "text": "six",
-   "start": 7.43,
-   "end": 7.651
+   "start": 7.338,
+   "end": 7.523
   },
   {
    "text": "types",
-   "start": 7.721,
-   "end": 7.999
+   "start": 7.581,
+   "end": 7.837
   },
   {
    "text": "of",
-   "start": 8.034,
-   "end": 8.092
+   "start": 7.872,
+   "end": 7.93
   },
   {
    "text": "job",
-   "start": 8.15,
-   "end": 8.382
+   "start": 7.988,
+   "end": 8.197
   },
   {
    "text": "seeker,",
-   "start": 8.44,
-   "end": 8.893
+   "start": 8.255,
+   "end": 8.673
   },
   {
    "text": "and",
-   "start": 8.916,
-   "end": 9.067
+   "start": 8.707,
+   "end": 8.847
   },
   {
    "text": "each",
-   "start": 9.125,
-   "end": 9.3
+   "start": 8.905,
+   "end": 9.079
   },
   {
    "text": "one",
-   "start": 9.358,
-   "end": 9.509
+   "start": 9.125,
+   "end": 9.242
   },
   {
    "text": "is",
-   "start": 9.543,
-   "end": 9.613
+   "start": 9.276,
+   "end": 9.346
   },
   {
    "text": "stuck",
-   "start": 9.648,
-   "end": 9.892
+   "start": 9.381,
+   "end": 9.613
   },
   {
    "text": "for",
-   "start": 9.95,
-   "end": 10.077
+   "start": 9.671,
+   "end": 9.776
   },
   {
    "text": "a",
-   "start": 10.124,
-   "end": 10.147
+   "start": 9.822,
+   "end": 9.845
   },
   {
    "text": "different",
-   "start": 10.205,
-   "end": 10.495
+   "start": 9.892,
+   "end": 10.17
   },
   {
    "text": "reason.",
-   "start": 10.542,
-   "end": 11.076
+   "start": 10.205,
+   "end": 10.658
   },
   {
    "text": "So",
-   "start": 11.343,
-   "end": 11.471
+   "start": 10.797,
+   "end": 10.925
   },
   {
    "text": "find",
-   "start": 11.54,
-   "end": 11.738
+   "start": 10.995,
+   "end": 11.18
   },
   {
    "text": "the",
-   "start": 11.773,
-   "end": 11.842
+   "start": 11.215,
+   "end": 11.285
   },
   {
    "text": "one",
-   "start": 11.9,
-   "end": 12.028
+   "start": 11.343,
+   "end": 11.482
   },
   {
    "text": "that",
-   "start": 12.051,
-   "end": 12.167
+   "start": 11.517,
+   "end": 11.622
   },
   {
    "text": "sounds",
-   "start": 12.225,
-   "end": 12.562
+   "start": 11.656,
+   "end": 11.889
   },
   {
    "text": "most",
-   "start": 12.655,
-   "end": 12.864
+   "start": 11.947,
+   "end": 12.121
   },
   {
    "text": "like",
-   "start": 12.922,
-   "end": 13.108
+   "start": 12.168,
+   "end": 12.342
   },
   {
    "text": "you.",
-   "start": 13.143,
-   "end": 13.491
+   "start": 12.377,
+   "end": 12.69
   },
   {
    "text": "And",
-   "start": 13.631,
-   "end": 13.77
+   "start": 12.818,
+   "end": 12.957
   },
   {
    "text": "stay",
-   "start": 13.828,
-   "end": 14.014
+   "start": 13.015,
+   "end": 13.189
   },
   {
    "text": "for",
-   "start": 14.06,
-   "end": 14.153
+   "start": 13.236,
+   "end": 13.317
   },
   {
    "text": "the",
-   "start": 14.188,
-   "end": 14.257
+   "start": 13.352,
+   "end": 13.422
   },
   {
    "text": "last",
-   "start": 14.304,
-   "end": 14.559
+   "start": 13.468,
+   "end": 13.712
   },
   {
    "text": "one,",
-   "start": 14.629,
-   "end": 14.954
+   "start": 13.781,
+   "end": 14.06
   },
   {
    "text": "because",
-   "start": 15.012,
-   "end": 15.279
+   "start": 14.118,
+   "end": 14.408
   },
   {
    "text": "the",
-   "start": 15.314,
-   "end": 15.384
+   "start": 14.443,
+   "end": 14.513
   },
   {
    "text": "hardest",
-   "start": 15.442,
-   "end": 15.767
+   "start": 14.583,
+   "end": 14.908
   },
   {
    "text": "type",
-   "start": 15.79,
-   "end": 15.999
+   "start": 14.942,
+   "end": 15.151
   },
   {
    "text": "to",
-   "start": 16.034,
-   "end": 16.08
+   "start": 15.175,
+   "end": 15.221
   },
   {
    "text": "fix",
-   "start": 16.15,
-   "end": 16.417
+   "start": 15.291,
+   "end": 15.604
   },
   {
    "text": "is",
-   "start": 16.487,
-   "end": 16.568
+   "start": 15.709,
+   "end": 15.883
   },
   {
    "text": "the",
-   "start": 16.614,
-   "end": 16.684
+   "start": 15.941,
+   "end": 16.011
   },
   {
    "text": "one",
-   "start": 16.742,
-   "end": 16.881
+   "start": 16.08,
+   "end": 16.208
   },
   {
    "text": "who",
-   "start": 16.905,
-   "end": 17.009
+   "start": 16.231,
+   "end": 16.301
   },
   {
    "text": "looks",
-   "start": 17.056,
-   "end": 17.253
+   "start": 16.347,
+   "end": 16.521
   },
   {
    "text": "perfect",
-   "start": 17.311,
-   "end": 17.659
+   "start": 16.591,
+   "end": 17.021
   },
   {
    "text": "on",
-   "start": 17.717,
-   "end": 17.799
+   "start": 17.079,
+   "end": 17.172
   },
   {
    "text": "paper.",
-   "start": 17.857,
-   "end": 18.484
+   "start": 17.241,
+   "end": 17.88
   }
  ]
 }

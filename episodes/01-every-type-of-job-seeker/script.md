@@ -1,6 +1,6 @@
 # Episode 1: Every Type of Job Seeker (and How to Get Hired as Each)
 
-Status: **rendered as the "no-plug" cut (2026-12-03)**: [export/ep01_v1.mp4](export/) (5:38), without beat 6 and the CTA's service line, which wait on the service decisions in the [plan's §0](../../strategy/instagram-job-seeker-page.md). The level-badge pop moved from the plug to the end of type 6 (decision 27). The narration is a Free-plan draft: re-record on a paid plan before publishing (decision 22).
+Status: **full cut with the LandedBy waitlist plug (2026-12-03)**, recorded on ElevenLabs Creator (licensed). Export: [export/ep01_v2.mp4](export/).
 
 - **Modeled on:** AnimeGainz's "Every Body Type" (2.5M views) structure: sorting into types, a "hardest one" open loop, the plug in the middle, a copyable plan at the end. The words, character and devices are our own.
 - **Facts:** every statistic comes from [research.md](research.md), using its allowed wording.
@@ -102,16 +102,20 @@ Narration lines start with `>`; that's all the voiceover reads. Everything else 
 
 - D: Quest banner "QUEST: 10 messages". A counter 0 → 10.
 
-## 6. Product plug (2:42) ⚠ placeholder
+## 6. Product plug: LandedBy (2:42)
 
-> Now, here's what every type has in common. While you're fixing your resume, messaging people and prepping for interviews, you still have to find and apply to new jobs every single day, and that alone can eat hours.
+> Now, here's what every type has in common. Whatever your type, you still have to find new jobs every day, rewrite your resume and cover letter for each one, and hit apply. Again. And again. That's the grind, and it's the part that burns people out.
 
-- B: Montage of all three forms so far at 2 a.m. desks (expression: exhausted); a clock spins.
+- Planted since the hook: a red **APPLICATIONS SENT** counter in the corner has been crawling up through types 1–3. Here it takes center stage: Hiro (exhausted), a clock spinning, the counter crawling, "AGAIN." / "AND AGAIN." stamps.
 
-> So we built [Service]. It applies to jobs for you, so your time goes to the parts only you can do. And every application it sends moves your arc forward.
+> So we're building LandedBy. It finds jobs that fit you, tailors your resume and cover letter to every single one, and applies for you. You do the quests; it does the grind.
 
-- E: The product screen in a laptop frame on the grid set, with applications ticking up. Hiro's badge pops from gray to blue (Lv 2 CANDIDATE) with a gold burst.
-- **To finalize:** rewrite these two lines once the service's features, free offer and name are decided. They must be true of the product and must not promise jobs or interviews.
+- D: A game **AUTO-APPLY** toggle tagged "LANDEDBY" flips ON (level-up sound); the counter races. Three steps tick in order: **FIND JOBS → TAILOR RESUME + COVER LETTER → APPLY**; a job card goes in and a resume comes out with its title matched to the posting (the type-6 trick, automated). Hiro returns to his quest tracker, determined.
+
+> It's not open yet, so join the waitlist now and be first in when it is. The link is in our bio.
+
+- D: **"JOIN THE WAITLIST · LANDEDBY.COM"** stays on screen through these lines.
+- Rules: true of the planned product (owner, 2026-12-03: it finds jobs, tailors resumes and cover letters, applies); a waitlist, not a launch; no promise of jobs or interviews. Narration spells it "Landed By" so the voice says it as two words.
 
 ## 7. Type 4: The Gap Returner (3:04)
 
@@ -194,9 +198,9 @@ Narration lines start with `>`; that's all the voiceover reads. Everything else 
 
 - A: Hiro (normal outfit, blue badge) nods, determined.
 
-> So tonight, find your type and start its quest. Then let [Service] send your first applications; the link is in our bio. Comment which type you are, and follow so you catch the next episode, where we take on the first boss: the seven-second scan. Your arc starts now.
+> So tonight, find your type and start its quest. And if you want the grind on auto, the LandedBy waitlist is in our bio. Comment which type you are, and follow so you catch the next episode, where we take on the first boss: the seven-second scan. Your arc starts now.
 
-- D: Character select grid with all six revealed; the cursor blinks. Then a **boss health bar** teaser with a stopwatch silhouette ("NEXT: THE 7-SECOND SCAN"). End on a "COMMENT YOUR TYPE" speech bubble.
+- D: Character select grid with all six revealed; the cursor blinks. Then a **boss health bar** teaser with a stopwatch silhouette ("NEXT: THE 7-SECOND SCAN"). End on a "COMMENT YOUR TYPE" speech bubble beside **"JOIN THE WAITLIST · LANDEDBY.COM"**.
 
 ---
 
@@ -207,13 +211,13 @@ Every Type of Job Seeker (and How to Get Hired as Each)
 
 New grad, career switcher, laid off, back from a break, overqualified, or perfect on paper with no callbacks: each one is stuck for a different reason, and each one has a different fix. Which one are you? 👇
 
-Want help with the grind? We built [Service]: it applies to jobs for you, so you can focus on interviews. Start free with the link in our bio.
-#jobsearch #careertips #resumetips #[servicebrand]
+Tired of the daily application grind? We're building LandedBy: it finds jobs that fit you, tailors your resume and cover letter to each one, and applies for you. Join the waitlist at the link in our bio.
+#jobsearch #careertips #resumetips #landedby
 ```
 
 ## Before recording
 
-- [ ] Finalize the `[Service]` lines (beat 6, beat 12 and the caption) once the service is defined.
+- [x] The LandedBy lines (beat 6, beat 12 and the caption), approved 2026-12-03.
 - [ ] Every statistic still matches research.md's allowed wording.
 - [ ] Read the narration aloud once. Aim for about 5–6 minutes at a natural pace.
 - [ ] Episode 2 exists (or is scheduled), since the CTA promises "the seven-second scan".

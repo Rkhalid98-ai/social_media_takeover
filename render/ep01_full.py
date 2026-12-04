@@ -1,6 +1,6 @@
 """Episode 1, "Every Type of Job Seeker": the whole episode, every section from script.md's directions.
 
-The no-plug cut (decision 23): clips 06 and 12b are left out until the service exists.
+With the LandedBy waitlist plug (clip 06) and its CTA line (12b), decision 33.
 
 Each section is a Scene: it reads its clip's word timestamps (<clip>.words.json), places every
 graphic on the words the script ties it to, and registers a sound cue on every graphic entrance.
@@ -94,7 +94,16 @@ class Scene:
         return []
 
     # HUD: tracker, sources, captions
+    grind = False        # show the crawling APPLICATIONS SENT counter (sections 3-5)
+    grind_t0 = 0.0       # global time the counter starts (set by timeline())
+
+    def grind_count(self, t):
+        return 1 + int((self.start + t - Scene.grind_t0) / 8)
+
     def hud(self, f, t):
+        if self.grind:
+            k = ease_back(prog(self.start + t - Scene.grind_t0, 1.5, 0.4)) if self.type_n == 1 else 1.0
+            put(f, counter_image(self.grind_count(t), None, "APPLICATIONS SENT", RED), W - 150, 970, s=0.5 * k)
         if self.type_n:
             done = tuple(self.done_before) + ((self.type_n,) if self.t_done is not None and t >= self.t_done else ())
             k = 1.0 if self.type_n > 1 or t > 1.5 else ease(prog(t, 1.2, 0.3))
@@ -342,6 +351,7 @@ class S02Seven(Scene):
 # ---------- 3. Type 1: The New Grad ----------
 
 class S03NewGrad(TypeScene):
+    grind = True
     clip = "03_type1-the-new-grad"
     gap = 0.15
     whip_out = False
@@ -447,6 +457,7 @@ class S03NewGrad(TypeScene):
 # ---------- 4. Type 2: The Career Switcher ----------
 
 class S04Switcher(TypeScene):
+    grind = True
     clip = "04_type2-the-career-switcher"
     whip_in = False
     gap = 1.1
@@ -553,6 +564,7 @@ class S04Switcher(TypeScene):
 # ---------- 5. Type 3: The Laid-Off Pro ----------
 
 class S05LaidOff(TypeScene):
+    grind = True
     clip = "05_type3-the-laid-off-pro"
     gap = 1.1
     type_n, title, face = 3, "THE LAID-OFF PRO", "laidoff"
@@ -625,6 +637,119 @@ class S05LaidOff(TypeScene):
     def stills(self):
         return [1.9, self.t_speed + 0.4, self.t_12k + 1.0, self.t_eight + 0.8, self.t_tell + 0.5, self.end("before that") + 0.1,
                 self.t_done + 0.4]
+
+
+# ---------- 6. The plug: LandedBy ----------
+
+WAITLIST = "JOIN THE WAITLIST · LANDEDBY.COM"
+
+
+class S06Plug(Scene):
+    clip = "06_product-plug"
+    gap = 0.8
+    highlights = (("again", "*"), ("and again", "*"), ("the grind", "*"), ("burns people out", "*"),
+                  ("landed by", "^"), ("applies for you", "+"), ("you do the quests", "+"), ("it does the grind", "+"),
+                  ("join the waitlist now", "+"))
+    subs = (("landed by", ("LANDEDBY", "")),)
+
+    def setup(self):
+        self.t_find = self.t("find new jobs")
+        self.t_rewrite = self.t("rewrite your resume")
+        self.t_hit = self.t("hit apply")
+        self.t_again = [self.t("again."), self.t("and again")]
+        self.t_grind = self.t("that's the grind")
+        self.t_build = self.t("so we're building")
+        self.t_on = self.end("landed by") - 0.05
+        self.t_steps = [self.t("it finds jobs"), self.t("tailors your resume"), self.t("and applies for you")]
+        self.t_quests = self.t("you do the quests")
+        self.t_wait = self.t("it's not open yet")
+        self.n0 = None
+        for t, k in [(0.0, "whoosh"), (self.t_find, "pop"), (self.t_rewrite, "pop"), (self.t_hit, "click"),
+                     (self.t_again[0], "stamp"), (self.t_again[1], "stamp"), (self.t_grind, "error"),
+                     (self.t_build - 0.1, "whoosh"), (self.t_build + 0.2, "pop"), (self.t_on, "levelup"),
+                     (self.t_quests, "whoosh"), (self.t_wait, "pop"), (self.t("join the waitlist"), "ding")]:
+            self.cue(t, k)
+        for i, ts in enumerate(self.t_steps):
+            self.cue(ts, "pop")
+            self.cue(ts + 0.45, "tick", 0.7)
+        for i in range(10):
+            self.cue(self.t_on + 0.25 + 0.12 * i, "tick", 0.35)
+
+    def count(self, t):
+        base = self.grind_count(0)
+        if t < self.t_on:
+            return base + int(t / 4)
+        return base + int(self.t_on / 4) + int(min(t - self.t_on, 6) ** 1.6 * 25)
+
+    def draw(self, f, t):
+        # Hiro: worn out by the grind, then back on his quests
+        if t < self.t_quests:
+            put_feet(f, character("shocked" if t >= self.t_grind else "thinking"), lerp(-320, 380, ease(prog(t, 0, 0.45))))
+        else:
+            put_feet(f, character("hands-in-pockets"), 380, FEET_Y - math.sin(math.pi * prog(t, self.t_quests, 0.3)) * 20)
+        # the counter: from the corner to center stage
+        k = ease_io(prog(t, 0.0, 0.5))
+        cx, cy, sc = lerp(W - 150, 1250, k), lerp(970, 230, k), lerp(0.5, 1.0, k)
+        if t >= self.t_on:
+            sc *= 1 + 0.06 * math.sin(min(t - self.t_on, 6) * 12) * (1 - prog(t, self.t_on + 5, 1))
+        racing = t >= self.t_on
+        put(f, counter_image(self.count(t), None, "APPLICATIONS SENT", GREEN_TEXT if racing else RED), cx, cy, s=sc)
+        # the grind: the steps you repeat by hand, again and again
+        if t < self.t_build:
+            out = ease_in(prog(t, self.t_build - 0.25, 0.25))
+            for i, (ts, txt) in enumerate(zip((self.t_find, self.t_rewrite, self.t_hit),
+                                              ("FIND JOBS", "REWRITE RESUME + COVER LETTER", "HIT APPLY"))):
+                if t >= ts:
+                    put(f, step_pill(txt, False), 1250, 430 + i * 110 + 900 * out, s=ease_back(prog(t, ts, 0.3)))
+            spin = int(((t * 3) % 7) * 10)
+            put(f, stopwatch(spin), 760, 300 + 900 * out, s=0.5)
+            for j, (ta, txt) in enumerate(zip(self.t_again, ("AGAIN.", "AND AGAIN."))):
+                if t >= ta:
+                    kk = ease(prog(t, ta, 0.12))
+                    put(f, stamp_image(txt, RED, 64, [-8, 7][j]), 1700, [420, 560][j] + 900 * out,
+                        s=1.8 - 0.8 * kk, alpha=kk)
+            if t >= self.t_grind:
+                kk = ease(prog(t, self.t_grind, 0.12))
+                put(f, stamp_image("THE GRIND", RED, 90, -6), 1250, 790 + 900 * out, s=1.8 - 0.8 * kk, alpha=kk)
+        # LandedBy: the AUTO-APPLY toggle flips on, the three steps tick themselves
+        if t >= self.t_build:
+            kin = ease_back(prog(t, self.t_build + 0.2, 0.35))
+            put(f, tag_pill("LANDEDBY", GOLD, 40, INK), 1250, 350, s=kin)
+            put(f, toggle_image(t >= self.t_on), 1250, 455, s=kin)
+            for i, (ts, txt) in enumerate(zip(self.t_steps, ("FIND JOBS THAT FIT", "TAILOR RESUME + COVER LETTER",
+                                                             "APPLY FOR YOU"))):
+                if t >= ts:
+                    put(f, step_pill(txt, t >= ts + 0.45), 1250, 590 + i * 82, s=ease_back(prog(t, ts, 0.3)) * 0.85)
+        if t >= self.t_wait:
+            k2 = ease_back(prog(t, self.t_wait, 0.35))
+            put(f, banner_image(WAITLIST, 46), 1250, 870 - 60 * (1 - k2), alpha=min(1.0, k2 + 0.0))
+
+    def hud(self, f, t):  # the steps sit where the corner counter would; captions as usual
+        Scene.hud(self, f, t)
+
+    def stills(self):
+        return [self.t_rewrite + 0.6, self.t_grind + 0.5, self.t_on + 0.6, self.t_steps[2] + 0.8, self.t_wait + 1.0,
+                self.span - 0.4]
+
+
+class S12bWaitlist(Scene):
+    clip = "12b_cta-service-line"
+    gap = 0.4
+    highlights = (("grind on auto", "+"), ("landed by", "^"), ("waitlist", "+"))
+    subs = (("landed by", ("LANDEDBY", "")),)
+
+    def setup(self):
+        self.cue(0.0, "pop")
+        self.cue(0.35, "levelup", 0.6)
+        self.cue(self.t("waitlist"), "pop")
+
+    def draw(self, f, t):
+        put_feet(f, character("determined-blue"), 520)
+        put(f, toggle_image(t >= 0.35), 1250, 380, s=ease_back(prog(t, 0.0, 0.3)))
+        put(f, banner_image(WAITLIST, 46), 1250, 600, s=ease_back(prog(t, self.t("waitlist"), 0.3)))
+
+    def stills(self):
+        return [1.0, self.span - 0.3]
 
 
 # ---------- 7. Type 4: The Gap Returner ----------
@@ -1049,14 +1174,14 @@ class S12cClose(Scene):
         if t >= self.t_arc:
             put_feet(f, character("determined-blue"), lerp(2300, 1480, ease(prog(t, self.t_arc, 0.45))))
             put(f, speech_bubble("COMMENT YOUR TYPE", 64, tail="right"), 760, 380, s=ease_back(prog(t, self.t_arc + 0.3, 0.35)))
-            put(f, tag_pill("THE LINK IS IN OUR BIO", INK, 36, WHITE), 760, 600, s=ease_back(prog(t, self.t_arc + 0.7, 0.35)))
+            put(f, banner_image(WAITLIST, 40), 760, 600, s=ease_back(prog(t, self.t_arc + 0.7, 0.35)))
 
     def stills(self):
         return [1.2, self.t_scan + 0.8, self.span - 1.0]
 
 
-SCENES = [S01Hook, S02Seven, S03NewGrad, S04Switcher, S05LaidOff, S07Returner, S08Overqualified, S09Perfect,
-          S10Numbers, S11Week, S12aExpect, S12cClose]
+SCENES = [S01Hook, S02Seven, S03NewGrad, S04Switcher, S05LaidOff, S06Plug, S07Returner, S08Overqualified, S09Perfect,
+          S10Numbers, S11Week, S12aExpect, S12bWaitlist, S12cClose]
 
 
 def timeline():
@@ -1067,6 +1192,7 @@ def timeline():
         sc.start = t
         scenes.append(sc)
         t += sc.span
+    Scene.grind_t0 = next(sc.start for sc in scenes if isinstance(sc, S03NewGrad))
     return scenes, t
 
 
@@ -1092,7 +1218,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--sections", help="comma-separated section ids (01,02,…,12c); default all")
     ap.add_argument("--stills", help="save key-frame PNGs here instead of rendering video")
-    ap.add_argument("--out", default=str(EP / "export/ep01_v1.mp4"))
+    ap.add_argument("--out", default=str(EP / "export/ep01_v2.mp4"))
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--audio-only", action="store_true", help="rebuild the soundtrack and re-mux build/video.mp4")
     args = ap.parse_args()

@@ -13,8 +13,8 @@
   "use_speaker_boost": true,
   "speed": 0.93
  },
- "plan": "free (non-commercial draft)",
- "recorded": "2026-12-03",
+ "plan": "creator (commercial license)",
+ "recorded": "2026-12-04",
  "source": "ElevenLabs text-to-speech alignment (returned with the speech call)",
  "words": [
   {
@@ -25,242 +25,242 @@
   {
    "text": "first,",
    "start": 0.221,
-   "end": 0.697
+   "end": 0.731
   },
   {
    "text": "here's",
-   "start": 0.801,
-   "end": 1.01
+   "start": 0.917,
+   "end": 1.126
   },
   {
    "text": "what",
-   "start": 1.033,
-   "end": 1.149
+   "start": 1.161,
+   "end": 1.289
   },
   {
    "text": "every",
-   "start": 1.207,
-   "end": 1.428
+   "start": 1.347,
+   "end": 1.567
   },
   {
    "text": "type",
-   "start": 1.486,
-   "end": 1.73
+   "start": 1.614,
+   "end": 1.834
   },
   {
    "text": "is",
-   "start": 1.765,
-   "end": 1.846
+   "start": 1.869,
+   "end": 1.95
   },
   {
    "text": "up",
-   "start": 1.904,
-   "end": 1.985
+   "start": 1.997,
+   "end": 2.101
   },
   {
    "text": "against.",
-   "start": 2.032,
-   "end": 2.519
+   "start": 2.148,
+   "end": 2.74
   },
   {
    "text": "In",
-   "start": 2.995,
-   "end": 3.158
+   "start": 3.216,
+   "end": 3.379
   },
   {
    "text": "one",
-   "start": 3.228,
-   "end": 3.448
+   "start": 3.448,
+   "end": 3.646
   },
   {
    "text": "eye-tracking",
-   "start": 3.506,
-   "end": 4.122
+   "start": 3.704,
+   "end": 4.261
   },
   {
    "text": "study",
-   "start": 4.18,
-   "end": 4.47
+   "start": 4.331,
+   "end": 4.586
   },
   {
    "text": "by",
-   "start": 4.528,
-   "end": 4.644
+   "start": 4.644,
+   "end": 4.748
   },
   {
    "text": "the",
-   "start": 4.69,
-   "end": 4.76
+   "start": 4.807,
+   "end": 4.876
   },
   {
    "text": "job",
-   "start": 4.83,
-   "end": 5.062
+   "start": 4.934,
+   "end": 5.166
   },
   {
    "text": "site",
-   "start": 5.12,
-   "end": 5.375
+   "start": 5.236,
+   "end": 5.492
   },
   {
    "text": "Ladders,",
-   "start": 5.422,
-   "end": 5.944
+   "start": 5.526,
+   "end": 6.084
   },
   {
    "text": "recruiters",
-   "start": 6.072,
-   "end": 6.502
+   "start": 6.211,
+   "end": 6.722
   },
   {
    "text": "spent",
-   "start": 6.525,
-   "end": 6.745
+   "start": 6.745,
+   "end": 6.989
   },
   {
    "text": "about",
-   "start": 6.792,
-   "end": 7.001
+   "start": 7.024,
+   "end": 7.245
   },
   {
    "text": "seven",
-   "start": 7.07,
-   "end": 7.372
+   "start": 7.314,
+   "end": 7.616
   },
   {
    "text": "seconds",
-   "start": 7.442,
-   "end": 7.837
+   "start": 7.686,
+   "end": 8.057
   },
   {
    "text": "on",
-   "start": 7.883,
-   "end": 7.964
+   "start": 8.104,
+   "end": 8.185
   },
   {
    "text": "their",
-   "start": 7.999,
-   "end": 8.15
+   "start": 8.22,
+   "end": 8.359
   },
   {
    "text": "first",
-   "start": 8.208,
-   "end": 8.452
+   "start": 8.417,
+   "end": 8.649
   },
   {
    "text": "look",
-   "start": 8.51,
-   "end": 8.684
+   "start": 8.707,
+   "end": 8.87
   },
   {
    "text": "at",
-   "start": 8.731,
-   "end": 8.777
+   "start": 8.916,
+   "end": 8.963
   },
   {
    "text": "a",
-   "start": 8.8,
-   "end": 8.824
+   "start": 9.009,
+   "end": 9.033
   },
   {
    "text": "resume,",
-   "start": 8.882,
-   "end": 9.404
+   "start": 9.091,
+   "end": 9.694
   },
   {
    "text": "and",
-   "start": 9.474,
-   "end": 9.601
+   "start": 9.799,
+   "end": 9.938
   },
   {
    "text": "they",
-   "start": 9.636,
-   "end": 9.729
+   "start": 9.985,
+   "end": 10.089
   },
   {
    "text": "looked",
-   "start": 9.764,
-   "end": 9.961
+   "start": 10.136,
+   "end": 10.333
   },
   {
    "text": "hardest",
-   "start": 10.019,
-   "end": 10.437
+   "start": 10.368,
+   "end": 10.728
   },
   {
    "text": "at",
-   "start": 10.484,
-   "end": 10.553
+   "start": 10.774,
+   "end": 10.855
   },
   {
    "text": "job",
-   "start": 10.612,
-   "end": 10.832
+   "start": 10.913,
+   "end": 11.122
   },
   {
    "text": "titles.",
-   "start": 10.89,
-   "end": 11.355
+   "start": 11.18,
+   "end": 11.773
   },
   {
    "text": "So",
-   "start": 11.656,
-   "end": 11.796
+   "start": 12.04,
+   "end": 12.167
   },
   {
    "text": "whatever",
-   "start": 11.854,
-   "end": 12.132
+   "start": 12.214,
+   "end": 12.516
   },
   {
    "text": "your",
-   "start": 12.179,
-   "end": 12.283
+   "start": 12.574,
+   "end": 12.69
   },
   {
    "text": "type,",
-   "start": 12.33,
-   "end": 12.725
+   "start": 12.748,
+   "end": 13.235
   },
   {
    "text": "your",
-   "start": 12.852,
-   "end": 12.98
-  },
-  {
-   "text": "resume",
-   "start": 13.026,
-   "end": 13.433
-  },
-  {
-   "text": "has",
-   "start": 13.479,
+   "start": 13.456,
    "end": 13.607
   },
   {
-   "text": "seven",
+   "text": "resume",
    "start": 13.665,
-   "end": 13.955
+   "end": 14.129
+  },
+  {
+   "text": "has",
+   "start": 14.187,
+   "end": 14.327
+  },
+  {
+   "text": "seven",
+   "start": 14.396,
+   "end": 14.687
   },
   {
    "text": "seconds",
-   "start": 14.025,
-   "end": 14.42
+   "start": 14.756,
+   "end": 15.128
   },
   {
    "text": "to",
-   "start": 14.466,
-   "end": 14.524
+   "start": 15.174,
+   "end": 15.232
   },
   {
    "text": "make",
-   "start": 14.582,
-   "end": 14.745
+   "start": 15.29,
+   "end": 15.453
   },
   {
    "text": "sense.",
-   "start": 14.779,
-   "end": 15.372
+   "start": 15.488,
+   "end": 16.161
   }
  ]
 }

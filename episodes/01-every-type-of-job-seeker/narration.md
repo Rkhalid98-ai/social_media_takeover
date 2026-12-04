@@ -2,8 +2,7 @@
 
 Generated from [script.md](script.md): only the narration lines, cut into clips. Numbers are spelled out so the voice reads them naturally (thirty, twelve thousand, sixty-two percent). **If the script changes, regenerate this file. Don't edit it by hand.**
 
-- Clips to record now: **12**, 5,730 characters
-- Clips to record later (they mention the service): **2**, 440 characters. Record them with the **same voice, model and settings** once the service is defined.
+- Clips: **14**, 6,320 characters. "LandedBy" is spelled "Landed By" so the voice says two words.
 - Audio files go in [audio/](audio/) with the file names below.
 
 ## 01 · Hook
@@ -36,11 +35,11 @@ File: `05_type3-the-laid-off-pro.mp3` · 690 characters
 
 Type three, the Laid-Off Pro. You were doing good work, and then the company cut your team. You've got real experience, but you haven't job hunted in years. The big thing here is speed. Researchers sent about twelve thousand fake resumes to real job postings, and the longer a resume showed someone out of work, the fewer callbacks it got, with most of that drop in the first eight months. So start now, before you feel ready. Tell your old coworkers first, because they already know your work. And explain the layoff in one calm sentence: "My team was cut in a restructuring. Here's what I built before that." Your quest this week: send that sentence to ten people from your last two jobs.
 
-## 06 · Product plug  ⏸ record later
+## 06 · Product plug
 
-File: `06_product-plug.mp3` · 368 characters
+File: `06_product-plug.mp3` · 518 characters
 
-Now, here's what every type has in common. While you're fixing your resume, messaging people and prepping for interviews, you still have to find and apply to new jobs every single day, and that alone can eat hours. So we built [Service]. It applies to jobs for you, so your time goes to the parts only you can do. And every application it sends moves your arc forward.
+Now, here's what every type has in common. Whatever your type, you still have to find new jobs every day, rewrite your resume and cover letter for each one, and hit apply. Again. And again. That's the grind, and it's the part that burns people out. So we're building Landed By. It finds jobs that fit you, tailors your resume and cover letter to every single one, and applies for you. You do the quests; it does the grind. It's not open yet, so join the waitlist now and be first in when it is. The link is in our bio.
 
 ## 07 · Type 4: The Gap Returner
 
@@ -78,11 +77,11 @@ File: `12a_expectations.mp3` · 127 characters
 
 And give it a few weeks before you judge it. Job hunts move in weeks, not days. So tonight, find your type and start its quest.
 
-## 12b · CTA service line  ⏸ record later
+## 12b · CTA waitlist line
 
 File: `12b_cta-service-line.mp3` · 72 characters
 
-Then let [Service] send your first applications; the link is in our bio.
+And if you want the grind on auto, the Landed By waitlist is in our bio.
 
 ## 12c · CTA close
 
